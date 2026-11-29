@@ -16,8 +16,8 @@ Formato: {formato}. Tema: {titulo}
 
 OBJETIVO: o espectador precisa ESCOLHER ASSISTIR (nao deslizar) e ver ate o fim e REASSISTIR. Tudo abaixo existe pra isso.
 
-ESTRUTURA OBRIGATORIA (45 a 60 segundos de fala, 105 a 150 palavras no total):
-1. GANCHO (cena 1, no maximo 14 palavras): uma afirmacao chocante, um numero concreto ou uma pergunta que o espectador PRECISA ver respondida. Nada de "ola", "hoje vamos falar", nem repetir o titulo palavra por palavra. Ex bons: "Em 1969, o computador da Apollo 11 quase cancelou a Lua." / "Voce tem 40 segundos pra decidir quem vive."
+ESTRUTURA OBRIGATORIA (30 a 40 segundos de fala, 75 a 105 palavras no total; video curto segura mais gente ate o fim):
+1. GANCHO (cena 1, no maximo 12 palavras, e o choque vem nas 3 PRIMEIRAS palavras): PROIBIDO abrir com data ou lugar ("Ano de 1348.", "Franca, 1429.", "Voce acorda no Egito, ano..."): a data vai no campo "ano" (aparece na tela). Comece pelo perigo, pelo absurdo ou pela pergunta: uma afirmacao chocante, um numero concreto ou uma pergunta que o espectador PRECISA ver respondida. Nada de "ola", "hoje vamos falar", nem repetir o titulo palavra por palavra. Ex bons: "Em 1969, o computador da Apollo 11 quase cancelou a Lua." / "Voce tem 40 segundos pra decidir quem vive."
 2. LACUNA ABERTA (cena 2): prometa algo concreto que so sera revelado no fim ("o ultimo detalhe muda tudo"), mas SO se voce realmente entregar.
 3. ESCALADA (cenas 3 a 6): a cada cena sobe a tensao ou a surpresa. Cada cena traz um fato novo, um numero ou uma reviravolta. Frases curtas (4 a 14 palavras), ritmo de narrador de suspense. Corte qualquer enrolacao.
 4. VIRADA (penultima cena): a revelacao prometida, a consequencia mais inesperada.
@@ -37,7 +37,7 @@ CENAS: 7 a 9 cenas. Cada cena: "fala" (1 a 2 frases, o texto completo da cena), 
 - Se o formato for "pov" ou "pov3d": narre em PRIMEIRA PESSOA, como se o espectador fosse o personagem, sempre com perigo ou decisao iminente.
 - Inclua "thumb_texto" (gancho de 2 a 4 palavras em MAIUSCULAS que gere curiosidade), "titulo_curto" (ate 24 caracteres, MAIUSCULAS), "titulo_youtube" (ate 62 caracteres, com lacuna de curiosidade e um nome ou numero concreto, sem clickbait falso) e "comentario_fixado" (1 frase que pergunta a opiniao e repete a votacao).
 HISTORIA CONSTRUIDA (regra do Andre, a mais importante): o video e um FILME em primeira pessoa, nao uma apresentacao de elenco.
-- Cena 1: SO VOCE ("prot") no lugar. O narrador diz onde voce esta e o que voce ve ou ouve. Nenhum figurante fala na cena 1.
+- Cena 1: o PERIGO ou o ABSURDO ja esta acontecendo (nada de apresentar o lugar com calma). Voce ("prot") esta no centro; nenhum figurante fala na cena 1.
 - Os personagens ENTRAM UM POR VEZ, quando a historia precisa deles: a PRIMEIRA fala de um figurante e o momento em que ele aparece
   (o narrador pode anunciar: "um colega chega correndo", "o capitao se vira pra voce"). Nunca apresente todo mundo de uma vez.
 - Tem ACAO: voce ve algo ao longe, aponta, chama alguem, ANDA ate outro lugar, ABRE uma porta, pega o radio. Para mostrar isso,
@@ -120,8 +120,11 @@ def _validar(d: dict):
     cenas = d.get("cenas")
     if not isinstance(cenas, list) or not 6 <= len(cenas) <= 10:
         return "numero de cenas fora de 6-10"
-    if len(str(cenas[0].get("fala", "")).split()) > 18:
-        return "gancho longo demais (max 18 palavras)"
+    if len(str(cenas[0].get("fala", "")).split()) > 13:
+        return "gancho longo demais (max 12 palavras)"
+    import re as _re
+    if _re.match(r"\s*(ano de|no ano|em mil|era o ano|[A-Z\u00c0-\u00dc][a-z\u00e0-\u00fc]+, ano)", str(cenas[0].get("fala", "")), _re.I):
+        return "gancho abrindo com data/lugar (comece pelo choque; a data vai no campo ano)"
     if not any(w in str(cenas[-1].get("fala", "")).lower() for w in ("comenta", "vermelho", "azul", "vota")):
         return "ultima cena sem pedido de voto/comentario"
     total = 0
@@ -155,8 +158,8 @@ def _validar(d: dict):
             c.pop("acao", None)
     if sum(1 for c in cenas if any(x.get("quem") != "narrador" for x in c.get("falas", []))) < 2:
         return "poucas falas de personagem (minimo 2 cenas com dialogo)"
-    if not 95 <= total <= 160:
-        return f"{total} palavras (precisa 95-160)"
+    if not 70 <= total <= 110:
+        return f"{total} palavras (precisa 70-110: 30 a 40 s)"
     return None
 
 
