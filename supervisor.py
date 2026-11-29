@@ -45,20 +45,27 @@ def auditar() -> tuple:
             alertas.append(f"CENARIO repetido: '{c}' aparece em {n} dos ultimos {len(rec)} Shorts.")
     elenco = Counter(e for r in rec for e in r["elenco"])
     for e, n in elenco.items():
+        if e == "jorginho" and getattr(config, "CANAL_HUMOR", False):
+            continue                       # Jorginho e o protagonista fixo do Nao Faca Isso
         if n >= max(4, len(rec) // 2 + 1):
             alertas.append(f"MODELO repetido: '{e}' aparece em {n} dos ultimos {len(rec)} Shorts.")
     motores = Counter(r["motor"] for r in rec)
-    if rec and (motores["2d"] == 0 or motores["3d"] == 0):
+    import programador                 # so cobra os motores que o canal realmente usa (Plano B e Nao Faca Isso: 100% 3D)
+    usa = set(programador.ORDEM_MOTOR)
+    if rec and len(usa) > 1 and (motores["2d"] == 0 or motores["3d"] == 0):
         alertas.append(f"Rodizio 2D/3D quebrado nos ultimos {len(rec)} Shorts: {dict(motores)}.")
     # estoque
     fila = publish.pendentes()
     import coerencia
     ok = [c for c in fila if not coerencia.validar(c)["erros"]]
     est = Counter(diversidade.motor(c) for c in ok)
-    for m in ("2d", "3d"):
+    for m in sorted(usa):
         if est[m] < 3:
             alertas.append(f"ESTOQUE baixo de Shorts {m.upper()} liberados: {est[m]} (meta >= 3).")
             tarefas.append(f"Escrever mais Shorts {m.upper()} (temas novos, cenarios novos).")
+    if len(ok) < 8:
+        alertas.append(f"ESTOQUE total de roteiros liberados: {len(ok)} (meta >= 8).")
+        tarefas.append("Escrever mais roteiros (temas novos, cenarios novos) ate ter pelo menos 8 liberados.")
     tem_est = Counter(diversidade.tema(c) for c in ok)
     # direcao do filme (qualidade.py): o que o espectador vai VER em cada roteiro da fila
     import qualidade
@@ -138,7 +145,7 @@ def main() -> int:
     alertas, tarefas, est, tem_est = auditar()
     tp, fp, med = foco()
     agora = datetime.now(timezone.utc).strftime("%d/%m/%Y %H:%M UTC")
-    L = [f"# Supervisor geral - Plano B ({agora})", ""]
+    L = [f"# Supervisor geral - {getattr(config, 'CANAL_NOME', 'Plano B')} ({agora})", ""]
     L += ["## Alertas", ""] + ([f"- {a}" for a in alertas] or ["- Nenhum alerta de repeticao ou estoque."]) + [""]
     L += ["## O que fazer", ""] + ([f"- {t}" for t in dict.fromkeys(tarefas)] or ["- Nada urgente."]) + [""]
     L += ["## Estoque liberado (fila)", "", f"- 2D: {est['2d']} | 3D: {est['3d']}",
