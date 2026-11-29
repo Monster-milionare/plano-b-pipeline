@@ -1,25 +1,19 @@
 {
- "data": "2026-11-28",
+ "data": "2026-11-29",
  "shorts": [
   {
-   "slot": 1,
-   "id": "63-lisboa-corte-foge",
-   "motor": "3d",
-   "publicar_em": "2026-11-28T18:10:00Z"
-  },
-  {
    "slot": 2,
-   "id": "64-japao-navios-negros",
+   "id": "905-e-se-os-dinossauros-nunca-tivessem-sido-",
    "motor": "3d",
-   "publicar_em": "2026-11-28T21:05:00Z"
+   "publicar_em": "2026-11-29T19:05:00Z"
   },
   {
    "slot": 3,
-   "id": "65-gengis-ultimo-golpe",
+   "id": "10-napoleao-waterloo",
    "motor": "3d",
-   "publicar_em": "2026-11-28T23:15:00Z"
+   "publicar_em": "2026-11-29T22:15:00Z"
   }
  ],
  "longo": null,
- "gerado_em": "2026-11-28T21:45:11+00:00"
+ "gerado_em": "2026-11-29T16:55:28+00:00"
 }
