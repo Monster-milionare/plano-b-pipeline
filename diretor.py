@@ -287,6 +287,8 @@ def planejar(conteudo: dict, sintetizar, elenco_vozes, work: Path):
         return sorted(fid for fid, ints in presenca.items() if any(i[2] == amb and i[0] <= t + 0.05 and t < i[1] for i in ints))
 
     shots, eventos, acoes, sfx = [], [], [], []
+    tem_prot = bool((conteudo.get("elenco") or {}).get("prot"))
+    n_ampla = 0
     for k, x in enumerate(bt):
         b, c, a, t1 = x["b"], x["c"], x["a"], x["t1"]
         alvo = b.get("cam") or "ampla"
@@ -300,6 +302,13 @@ def planejar(conteudo: dict, sintetizar, elenco_vozes, work: Path):
                 mov = "zoom"
         if alvo == "grupo" and not aqui:
             alvo = "ampla"
+        zoom_b = b.get("zoom")
+        if k > 0 and alvo == "ampla" and not pov and tem_prot and b.get("fx", c.get("fx", "")) not in FX_SEM_ELENCO:
+            # a "ampla" dos cenarios fica atras de "voce": com o protagonista visivel vira as costas dele, de cima.
+            # Metade das amplas vira um plano aberto DE FRENTE para ele, com o lugar ao fundo (pedido do Andre 30/11).
+            n_ampla += 1
+            if n_ampla % 2 == 1:
+                alvo, zoom_b = "prot", zoom_b or 0.6
         if (b.get("fx", c.get("fx", "")) in FX_SEM_ELENCO) and (fid or alvo in ("grupo", "prot") or str(alvo).startswith("eu-")):
             alvo, mov = "ampla", ("recua" if mov == "corte" else mov)      # ninguem fica na base vendo o foguete subir
         base = {"amb": amb_b, "hora": b.get("hora") or c.get("hora"), "falante": x["quem"],
@@ -329,9 +338,9 @@ def planejar(conteudo: dict, sintetizar, elenco_vozes, work: Path):
         elif dur > MAX_PLANO and not b.get("plano_unico"):
             # fala longa: corta a cada ~2 s alternando alvo, reacao e um "punch-in" no alvo (jump cut)
             n = min(4, int(-(-dur // 2.0)))
-            seq = [(alvo, mov, b.get("zoom"))]
+            seq = [(alvo, mov, zoom_b)]
             alt = [(reac, "corte", None)] if reac else []
-            alt += [(alvo, "punch", (b.get("zoom") or 1) * 1.3)]
+            alt += [(alvo, "punch", (zoom_b or 1) * 1.15)]
             if reac and reac != "grupo" and len(presentes(amb_b, a + dur * 0.8)) >= 2:
                 alt += [("grupo", "zoom", None)]
             while len(seq) < n:
@@ -345,7 +354,7 @@ def planejar(conteudo: dict, sintetizar, elenco_vozes, work: Path):
                 if j and cam_j == reac and reac.startswith("f") and alvo not in ("grupo", "ampla"):
                     acoes.append({"quem": reac, "faz": "olha", "para": alvo, "t0": tj0, "t1": tj1})
         else:
-            shots.append(dict(base, t0=a, t1=t1, cam=alvo, mov=mov, zoom=b.get("zoom")))
+            shots.append(dict(base, t0=a, t1=t1, cam=alvo, mov=mov, zoom=zoom_b))
         if b.get("tremor"):
             shots[-1]["tremor"] = b["tremor"]
         for ac in _lista(b.get("acoes")):

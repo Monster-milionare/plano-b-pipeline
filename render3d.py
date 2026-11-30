@@ -142,9 +142,8 @@ def _cartao_inscreva(formato):
     im = Image.new("RGBA", (w, 230), (0, 0, 0, 0))
     d = ImageDraw.Draw(im)
     d.rounded_rectangle([0, 0, w - 1, 116], radius=58, fill=(229, 32, 32, 252), outline=(255, 255, 255, 255), width=7)
-    d.ellipse([34, 26, 98, 90], fill=(255, 255, 255, 255))                       # sino (simples)
-    d.polygon([(52, 76), (66, 36), (80, 76)], fill=(229, 32, 32, 255))
-    d.ellipse([60, 74, 72, 86], fill=(229, 32, 32, 255))
+    d.rounded_rectangle([30, 30, 104, 86], radius=16, fill=(255, 255, 255, 255))   # simbolo de "play"
+    d.polygon([(58, 44), (58, 72), (82, 58)], fill=(229, 32, 32, 255))
     txt = "INSCREVA-SE"
     bb = f1.getbbox(txt)
     d.text(((w - (bb[2] - bb[0])) // 2 - bb[0] + 40, 58 - (bb[3] - bb[1]) // 2 - bb[1]), txt, font=f1, fill=(255, 255, 255, 255))
