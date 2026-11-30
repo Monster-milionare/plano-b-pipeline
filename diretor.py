@@ -288,6 +288,7 @@ def planejar(conteudo: dict, sintetizar, elenco_vozes, work: Path):
 
     shots, eventos, acoes, sfx = [], [], [], []
     tem_prot = bool((conteudo.get("elenco") or {}).get("prot"))
+    humor = conteudo.get("formato") == "nao-faca"     # canal de humor: cenarios com cameras proprias (f0c, eu-frente...)
     n_ampla = 0
     for k, x in enumerate(bt):
         b, c, a, t1 = x["b"], x["c"], x["a"], x["t1"]
@@ -303,7 +304,7 @@ def planejar(conteudo: dict, sintetizar, elenco_vozes, work: Path):
         if alvo == "grupo" and not aqui:
             alvo = "ampla"
         zoom_b = b.get("zoom")
-        if k > 0 and alvo == "ampla" and not pov and tem_prot and b.get("fx", c.get("fx", "")) not in FX_SEM_ELENCO:
+        if k > 0 and alvo == "ampla" and not pov and tem_prot and not humor and b.get("fx", c.get("fx", "")) not in FX_SEM_ELENCO:
             # a "ampla" dos cenarios fica atras de "voce": com o protagonista visivel vira as costas dele, de cima.
             # Metade das amplas vira um plano aberto DE FRENTE para ele, com o lugar ao fundo (pedido do Andre 30/11).
             n_ampla += 1
@@ -339,7 +340,8 @@ def planejar(conteudo: dict, sintetizar, elenco_vozes, work: Path):
             # fala longa: corta a cada ~2 s alternando alvo, reacao e um "punch-in" no alvo (jump cut)
             n = min(4, int(-(-dur // 2.0)))
             seq = [(alvo, mov, zoom_b)]
-            alt = [(reac, "corte", None)] if reac else []
+            reac_cam = (reac + "c") if (humor and reac and re.match(r"^f\d$", reac)) else reac   # humor: close calibrado
+            alt = [(reac_cam, "corte", None)] if reac else []
             alt += [(alvo, "punch", (zoom_b or 1) * 1.15)]
             if reac and reac != "grupo" and len(presentes(amb_b, a + dur * 0.8)) >= 2:
                 alt += [("grupo", "zoom", None)]
@@ -351,7 +353,7 @@ def planejar(conteudo: dict, sintetizar, elenco_vozes, work: Path):
                 if j:
                     sh["maos"] = None
                 shots.append(sh)
-                if j and cam_j == reac and reac.startswith("f") and alvo not in ("grupo", "ampla"):
+                if j and cam_j == reac_cam and reac.startswith("f") and alvo not in ("grupo", "ampla"):
                     acoes.append({"quem": reac, "faz": "olha", "para": alvo, "t0": tj0, "t1": tj1})
         else:
             shots.append(dict(base, t0=a, t1=t1, cam=alvo, mov=mov, zoom=zoom_b))
