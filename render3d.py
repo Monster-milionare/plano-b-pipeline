@@ -135,6 +135,29 @@ def _cartao_longo(chamada):
     return im
 
 
+def _cartao_inscreva(formato):
+    """Pilula vermelha 'INSCREVA-SE' com sino + a promessa do proximo video (conversao de inscritos)."""
+    w = 820
+    f1 = R._fonte(62)
+    im = Image.new("RGBA", (w, 230), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    d.rounded_rectangle([0, 0, w - 1, 116], radius=58, fill=(229, 32, 32, 252), outline=(255, 255, 255, 255), width=7)
+    d.ellipse([34, 26, 98, 90], fill=(255, 255, 255, 255))                       # sino (simples)
+    d.polygon([(52, 76), (66, 36), (80, 76)], fill=(229, 32, 32, 255))
+    d.ellipse([60, 74, 72, 86], fill=(229, 32, 32, 255))
+    txt = "INSCREVA-SE"
+    bb = f1.getbbox(txt)
+    d.text(((w - (bb[2] - bb[0])) // 2 - bb[0] + 40, 58 - (bb[3] - bb[1]) // 2 - bb[1]), txt, font=f1, fill=(255, 255, 255, 255))
+    sub = {"escolha": "A MAIS VOTADA VIRA A PARTE 2", "quem-venceria": "TODO DIA UM DUELO NOVO",
+           "futuro": "TODO DIA UM FUTURO NOVO"}.get(formato, "TODO DIA UMA HISTÓRIA NOVA")
+    t = R._texto_contorno(sub, 52, (255, 214, 10), 8)
+    if t.width > w:
+        k = w / t.width
+        t = t.resize((int(t.width * k), int(t.height * k)), Image.LANCZOS)
+    im.alpha_composite(t, ((w - t.width) // 2, 128))
+    return im
+
+
 # ---------------------------------------------------------------- render
 def _borrao(frame, forca):
     """Borrao de movimento horizontal (chicote de camera)."""
@@ -179,8 +202,14 @@ def render_pov3d(conteudo: dict, out_path: Path, estilo_nome: str | None = None,
     env, dur_voz, tempos_cena = P["env"], P["dur_voz"], P["tempos_cena"]
     shots, legendas = P["shots"], P["legendas"]
     longo = chamada_longo.info(conteudo)
-    total = dur_voz + (3.4 if longo else 1.6)
+    total = dur_voz + (3.4 if longo else 0.8)     # rabo curto: o Short reinicia logo (loop) em vez de 1,6 s de tela parada
     cartao_longo = _cartao_longo(longo["chamada"]) if longo else None
+    t_cta, cartao_cta = None, None
+    if cartao_longo is None and len(tempos_cena) >= 2:
+        # pedido de inscricao na ultima cena (a do voto), com o sino de notificacao
+        t_cta = max(tempos_cena[-1][0], dur_voz * 0.6)
+        cartao_cta = _cartao_inscreva(conteudo.get("formato", ""))
+        P["sfx"] = sorted(list(P["sfx"]) + [(t_cta + 0.05, "sino")])
     nframes = int(total * FPS)
 
     segmentos = musica_real.plano_por_cenas([c for c, _ in P["climas"]], [t for _, t in P["climas"]], estilo.musica)
@@ -286,6 +315,12 @@ def render_pov3d(conteudo: dict, out_path: Path, estilo_nome: str | None = None,
                 pulso = 1.0 + 0.03 * np.sin(t * 7)
                 im = cartao_longo.resize((int(cartao_longo.width * k * pulso), int(cartao_longo.height * k * pulso)), Image.BILINEAR)
                 R._blit(frame, im, (W - im.width) // 2, int(H * 0.56), opac=ent)
+
+            if cartao_cta is not None and t >= t_cta:
+                ent = min(1.0, (t - t_cta) / 0.25)
+                k = (0.6 + 0.4 * (1 - (1 - ent) ** 3)) * (1.0 + 0.035 * np.sin((t - t_cta) * 8))
+                im = cartao_cta.resize((int(cartao_cta.width * k), int(cartao_cta.height * k)), Image.BILINEAR)
+                R._blit(frame, im, (W - im.width) // 2, int(H * 0.66), opac=ent)
 
             cv2.rectangle(frame, (0, 0), (int(W * fi / nframes), 10), (255, 214, 10), -1)
             if t > 3.2:

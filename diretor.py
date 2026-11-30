@@ -33,7 +33,8 @@ import render as R
 import tts
 
 FORMATOS_POV = ("pov", "pov3d", "voce-acorda", "escolha", "futuro")
-MAX_PLANO = 4.2
+MAX_PLANO = 2.2     # ritmo de Short (pedido do Andre 30/11): nenhum plano fica mais que ~2 s parado
+GANCHO_PLANO = 1.1  # 1o plano do video: um ROSTO reagindo (nunca paisagem vazia / costas de alguem)
 FX_SEM_ELENCO = {"decolagem"}     # efeitos em que o elenco nao aparece (a tripulacao esta dentro do foguete)           # fala mais longa que isso ganha um segundo plano (reacao/detalhe)
 PAUSA_FALA = 0.06
 
@@ -277,7 +278,8 @@ def planejar(conteudo: dict, sintetizar, elenco_vozes, work: Path):
         xs = [x for x in bt if x["ci"] == ci]
         tempos_cena.append((xs[0]["a"], xs[-1]["t1"]))
 
-    presenca = calcular_presenca(bt, conteudo, pov)
+    gancho = escolher_gancho(conteudo, bt, pov)
+    presenca = calcular_presenca(bt, conteudo, pov, gancho)
 
     def presentes(amb, t):
         if presenca is None:
@@ -312,15 +314,36 @@ def planejar(conteudo: dict, sintetizar, elenco_vozes, work: Path):
                 shots.append(dict(base, t0=a + dur * k / n, t1=a + dur * (k + 1) / n, cam=g, mov=mov if k == 0 else "pan", zoom=b.get("zoom")))
             gente = None
         sem_elenco = b.get("fx", c.get("fx", "")) in FX_SEM_ELENCO
+        if k == 0 and gancho and dur > GANCHO_PLANO + 0.6 and gente is not None:
+            # GANCHO: abre num rosto reagindo (susto + impacto + zoom rapido) e so depois chicoteia para o lugar
+            tg = a + GANCHO_PLANO
+            shots.append(dict(base, t0=a, t1=tg, cam=gancho, mov="punch", zoom=0.8, pov=False, maos=None))
+            if gancho != "prot" or not pov:
+                acoes.append({"quem": gancho, "faz": "susto", "para": alvo, "t0": a + 0.05, "t1": tg})
+            sfx.append((a, "impacto"))
+            sfx.append((max(0.0, tg - 0.12), "whoosh"))
+            a, dur, mov = tg, t1 - tg, "chicote"
         reac = _alvo_reacao(alvo, x["quem"], c, presentes(amb_b, a + dur * 0.55)) if dur > MAX_PLANO and not sem_elenco else None
         if gente is None:
             pass
-        elif reac and mov not in ("segue", "chicote") and not b.get("plano_unico"):
-            meio = a + dur * 0.55
-            shots.append(dict(base, t0=a, t1=meio, cam=alvo, mov=mov, zoom=b.get("zoom")))
-            shots.append(dict(base, t0=meio, t1=t1, cam=reac, mov="corte", zoom=None, maos=None))
-            if reac != alvo and reac.startswith("f") and alvo not in ("grupo", "ampla"):
-                acoes.append({"quem": reac, "faz": "olha", "para": alvo, "t0": meio, "t1": t1})
+        elif dur > MAX_PLANO and not b.get("plano_unico"):
+            # fala longa: corta a cada ~2 s alternando alvo, reacao e um "punch-in" no alvo (jump cut)
+            n = min(4, int(-(-dur // 2.0)))
+            seq = [(alvo, mov, b.get("zoom"))]
+            alt = [(reac, "corte", None)] if reac else []
+            alt += [(alvo, "punch", (b.get("zoom") or 1) * 1.3)]
+            if reac and reac != "grupo" and len(presentes(amb_b, a + dur * 0.8)) >= 2:
+                alt += [("grupo", "zoom", None)]
+            while len(seq) < n:
+                seq.append(alt[(len(seq) - 1) % len(alt)])
+            for j, (cam_j, mov_j, zoom_j) in enumerate(seq):
+                tj0, tj1 = a + dur * j / n, a + dur * (j + 1) / n
+                sh = dict(base, t0=tj0, t1=tj1, cam=cam_j, mov=mov_j, zoom=zoom_j)
+                if j:
+                    sh["maos"] = None
+                shots.append(sh)
+                if j and cam_j == reac and reac.startswith("f") and alvo not in ("grupo", "ampla"):
+                    acoes.append({"quem": reac, "faz": "olha", "para": alvo, "t0": tj0, "t1": tj1})
         else:
             shots.append(dict(base, t0=a, t1=t1, cam=alvo, mov=mov, zoom=b.get("zoom")))
         if b.get("tremor"):
@@ -384,6 +407,29 @@ def planejar(conteudo: dict, sintetizar, elenco_vozes, work: Path):
             "climas": climas, "pov": pov, "presenca": presenca}
 
 
+def escolher_gancho(conteudo: dict, bt: list, pov: bool):
+    """Quem aparece no 1o plano do video. None = o roteiro ja abre num rosto (ou o cenario nao tem ninguem).
+    Pedido do Andre (30/11): varios videos abriam com a camera no alto, num lugar vazio ou nas costas de alguem."""
+    if not bt or conteudo.get("sem_gancho"):
+        return None
+    b0 = bt[0]["b"]
+    cam0 = str(b0.get("cam") or "ampla")
+    if re.match(r"^(f\d)c?$", cam0) or cam0 in ("prot", "eu-frente") or (bt[0]["quem"] or "").startswith("f"):
+        return None
+    if (b0.get("fx") or bt[0]["c"].get("fx", "")) in FX_SEM_ELENCO or b0.get("acoes"):
+        return None            # o roteiro ja abre com acao acontecendo (ex.: flash-forward do Nao Faca Isso)
+    amb0 = b0.get("amb") or bt[0]["c"].get("amb")
+    possiveis = papeis_do_amb(conteudo, amb0)
+    if not pov and (conteudo.get("elenco") or {}).get("prot"):
+        return "prot"
+    for x in bt:                       # quem fala primeiro nesse lugar
+        if (x["b"].get("amb") or x["c"].get("amb")) != amb0:
+            break
+        if x["quem"] in possiveis:
+            return x["quem"]
+    return sorted(possiveis)[0] if possiveis else None
+
+
 def _alvo_reacao(alvo: str, quem: str, cena: dict, aqui=None):
     """Plano de reacao: alguem QUE ESTA EM CENA olhando para o que esta sendo mostrado (ou o falante).
     Ninguem em cena -> None (o plano nao e dividido: nunca corta para um lugar vazio)."""
@@ -437,7 +483,7 @@ def _envolvidos(x) -> list:
     return [i for i in dict.fromkeys(ids)]
 
 
-def calcular_presenca(bt: list, conteudo: dict, pov: bool):
+def calcular_presenca(bt: list, conteudo: dict, pov: bool, gancho=None):
     """-> {'f0': [[t0, t1, amb, chega_andando], ...]} ou None (elenco fixo, comportamento antigo).
 
     Regra do Andre: a historia se CONSTROI. No primeiro lugar do video voce comeca sozinho e cada pessoa
@@ -478,6 +524,8 @@ def calcular_presenca(bt: list, conteudo: dict, pov: bool):
             base = re.sub(r"(-traje|\d+)$", "", papel or "").replace("-", " ").strip()
             if bi > 0 and fid not in entrada and base in NAO_NOMES and not conteudo.get("so_quem_participa"):
                 fixos.add(fid)
+        if bi == 0 and gancho in possiveis:
+            fixos.add(gancho)          # o rosto do gancho ja esta la no 1o quadro (nada de cenario vazio na abertura)
         for fid in fixos:
             entrada[fid] = bl["t0"]
         for fid, te in entrada.items():

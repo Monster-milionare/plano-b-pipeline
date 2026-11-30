@@ -19,16 +19,18 @@ AGUDOS = {"cidadao2", "marujo2", "nativo3", "newton", "bebe-tricera", "menino"}
 # femininas e duas masculinas com sotaque brasileiro no edge-tts gratis; cada persona e uma voz + TOM + RITMO
 # fixos no video inteiro ("~tom@ritmo": o tts varia so um pouquinho em volta). Rodizio pela contagem de videos:
 # dois videos seguidos com narradora nunca tem a mesma persona.
-NARRADORES_F = [("pt-BR-FranciscaNeural", "~-3Hz@-4%"),            # documentario
-                ("pt-BR-ThalitaMultilingualNeural", "~+3Hz@+6%"),  # apresentadora animada
-                ("pt-BR-FranciscaNeural", "~-9Hz@-8%"),            # suspense, mais grave e lenta
-                ("pt-BR-ThalitaMultilingualNeural", "~-5Hz@-2%"),  # contadora de historia
-                ("pt-BR-FranciscaNeural", "~+6Hz@+9%")]            # jovem e rapida
-NARRADORES_M = [("pt-BR-MacerioMultilingualNeural", "~-1Hz@+0%"),  # padrao do canal
-                ("pt-BR-AntonioNeural", "~-6Hz@-6%"),              # documentario grave
-                ("pt-BR-MacerioMultilingualNeural", "~+4Hz@+8%"),  # animado
-                ("pt-BR-AntonioNeural", "~-10Hz@-9%"),             # suspense
-                ("pt-BR-MacerioMultilingualNeural", "~-6Hz@-3%")]  # contador de historia
+# RITMO (pedido do Andre, 30/11: "narrador falando muito lento"): toda persona fala RAPIDO (+16% a +24%);
+# a diferenca entre elas fica no tom e num ritmo um pouco mais ou menos acelerado, nunca abaixo de +16%.
+NARRADORES_F = [("pt-BR-FranciscaNeural", "~-2Hz@+18%"),           # documentario
+                ("pt-BR-ThalitaMultilingualNeural", "~+3Hz@+22%"), # apresentadora animada
+                ("pt-BR-FranciscaNeural", "~-7Hz@+16%"),           # suspense, mais grave
+                ("pt-BR-ThalitaMultilingualNeural", "~-4Hz@+18%"), # contadora de historia
+                ("pt-BR-FranciscaNeural", "~+5Hz@+24%")]           # jovem e rapida
+NARRADORES_M = [("pt-BR-MacerioMultilingualNeural", "~-1Hz@+18%"), # padrao do canal
+                ("pt-BR-AntonioNeural", "~-5Hz@+17%"),             # documentario grave
+                ("pt-BR-MacerioMultilingualNeural", "~+4Hz@+23%"), # animado
+                ("pt-BR-AntonioNeural", "~-8Hz@+16%"),             # suspense
+                ("pt-BR-MacerioMultilingualNeural", "~-5Hz@+19%")] # contador de historia
 NARRADORES = NARRADORES_M + NARRADORES_F
 NARRADOR = NARRADORES[0]
 # SO sotaque brasileiro (pedido do Andre): as vozes "Multilingual" estrangeiras e a de Portugal saiam com sotaque.
