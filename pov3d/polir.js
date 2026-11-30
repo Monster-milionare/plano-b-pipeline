@@ -4,6 +4,10 @@
 // ---------------------------------------------------------------- pos-processamento
 const _hdr = {type: THREE.UnsignedByteType, minFilter: THREE.LinearFilter, magFilter: THREE.LinearFilter};
 const rtCena = new THREE.WebGLRenderTarget(W, H, Object.assign({samples: 0}, _hdr));
+// CONTORNO de desenho animado (ideia do Short de referencia do Andre, 30/11): linha escura onde a profundidade "salta"
+// (silhueta dos bonecos e objetos), mais forte perto da camera e sumindo ao longe.
+rtCena.depthTexture = new THREE.DepthTexture(W, H); rtCena.depthTexture.type = THREE.UnsignedIntType;
+window.TINTA_CONTORNO = window.TINTA_CONTORNO === undefined ? 0.85 : window.TINTA_CONTORNO;
 const BW = Math.ceil(W / 4), BH = Math.ceil(H / 4);
 const rtA = new THREE.WebGLRenderTarget(BW, BH, _hdr), rtB = new THREE.WebGLRenderTarget(BW, BH, _hdr);
 const _quadCam = new THREE.OrthographicCamera(-1, 1, 1, -1, 0, 1);
@@ -20,7 +24,9 @@ const _blurFrag = `varying vec2 vUv; uniform sampler2D tex; uniform vec2 dir;
   void main(){ vec3 c = texture2D(tex, vUv).rgb * 0.227027; c += (texture2D(tex, vUv + dir*1.3846).rgb + texture2D(tex, vUv - dir*1.3846).rgb) * 0.316216; c += (texture2D(tex, vUv + dir*3.2308).rgb + texture2D(tex, vUv - dir*3.2308).rgb) * 0.070270; gl_FragColor = vec4(c, 1.0); }`;
 const _pBlur = passe(_blurFrag, {tex: {value: null}, dir: {value: new THREE.Vector2()}});
 const _pFinal = passe(`varying vec2 vUv; uniform sampler2D tex; uniform sampler2D bloom; uniform float t; uniform vec2 px;
+  uniform sampler2D dep; uniform float near; uniform float far; uniform float tinta;
   float h(vec2 p){ return fract(sin(dot(p, vec2(12.9898, 78.233))) * 43758.5453); }
+  float lz(vec2 uv){ float z = texture2D(dep, uv).x * 2.0 - 1.0; return (2.0 * near * far) / (far + near - z * (far - near)); }
   vec3 aces(vec3 x){ return clamp((x*(2.51*x+0.03))/(x*(2.43*x+0.59)+0.14), 0.0, 1.0); }
   void main(){
     vec2 d = vUv - 0.5; float r2 = dot(d, d);
@@ -35,6 +41,14 @@ const _pFinal = passe(`varying vec2 vUv; uniform sampler2D tex; uniform sampler2
     vec3 sm = (texture2D(tex, vUv + tg * px * 0.75).rgb + texture2D(tex, vUv - tg * px * 0.75).rgb + cc) / 3.0;
     cc = mix(cc, sm, aa);
     vec3 c = vec3(texture2D(tex, vUv + ca).r * 0.0 + cc.r, cc.g, cc.b);
+    if (tinta > 0.0) {
+      vec2 o = vec2(2.6 / 540.0, 2.6 / 960.0); float zc = lz(vUv);   // espessura fixa em relacao ao quadro
+      float zn = lz(vUv + vec2(0.0, o.y)), zs = lz(vUv - vec2(0.0, o.y)), ze = lz(vUv + vec2(o.x, 0.0)), zw = lz(vUv - vec2(o.x, 0.0));
+      float zm = min(min(min(zn, zs), min(ze, zw)), zc);
+      float dz = max(max(abs(zn - zc), abs(zs - zc)), max(abs(ze - zc), abs(zw - zc)));
+      float borda = smoothstep(0.10, 0.25, dz / max(zm, 0.1)) * (1.0 - smoothstep(18.0, 45.0, zm));
+      c = mix(c, c * 0.12 + vec3(0.025, 0.018, 0.035), borda * min(tinta, 1.0));
+    }
     vec3 b = texture2D(bloom, vUv).rgb;
     c += b * 0.30;
     c = mix(c, aces(c * 1.18), 0.35);
@@ -45,7 +59,8 @@ const _pFinal = passe(`varying vec2 vUv; uniform sampler2D tex; uniform sampler2
     c = pow(max(c, 0.0), vec3(1.0 / 2.2));
     c += (h(vUv * vec2(1080.0, 1920.0) + t) - 0.5) * 0.022;     // grao de filme
     gl_FragColor = vec4(c, 1.0);
-  }`, {tex: {value: rtCena.texture}, bloom: {value: rtA.texture}, t: {value: 0}, px: {value: new THREE.Vector2(1 / W, 1 / H)}});
+  }`, {tex: {value: rtCena.texture}, bloom: {value: rtA.texture}, t: {value: 0}, px: {value: new THREE.Vector2(1 / W, 1 / H)},
+     dep: {value: rtCena.depthTexture}, near: {value: 0.05}, far: {value: 400}, tinta: {value: 0.85}});
 function _rodar(p, alvo) { renderer.setRenderTarget(alvo); renderer.render(p.s, _quadCam); }
 window.posRender = function (t) {
   renderer.setRenderTarget(rtCena); renderer.render(scene, cam);
@@ -55,7 +70,9 @@ window.posRender = function (t) {
     _pBlur.m.uniforms.tex.value = rtA.texture; _pBlur.m.uniforms.dir.value.set(k / BW, 0); _rodar(_pBlur, rtB);
     _pBlur.m.uniforms.tex.value = rtB.texture; _pBlur.m.uniforms.dir.value.set(0, k / BH); _rodar(_pBlur, rtA);
   }
-  _pFinal.m.uniforms.t.value = (t * 7.3) % 50; _rodar(_pFinal, null);
+  _pFinal.m.uniforms.t.value = (t * 7.3) % 50;
+  _pFinal.m.uniforms.near.value = cam.near; _pFinal.m.uniforms.far.value = cam.far; _pFinal.m.uniforms.tinta.value = window.TINTA_CONTORNO;
+  _rodar(_pFinal, null);
 };
 
 // ---------------------------------------------------------------- decoracao dos cenarios
