@@ -1,4 +1,132 @@
 {
+ "RCSWFuQwXr4": {
+  "item_id": "21-dumont-wright",
+  "titulo": "Quem inventou o avião? EUA e Brasil discordam",
+  "rotulos": {
+   "A": "VERMELHO",
+   "B": "AZUL"
+  },
+  "contagem": {
+   "A": 0,
+   "B": 0
+  },
+  "vencedora": null,
+  "comentarios_lidos": 3,
+  "votantes": [],
+  "atualizado": "2026-11-30T21:20+00:00"
+ },
+ "at2Uwqs8nTQ": {
+  "item_id": "09-apollo-11-falha",
+  "titulo": "Apollo 11: o alarme que quase cancelou a Lua",
+  "rotulos": {
+   "A": "VERMELHO",
+   "B": "AZUL"
+  },
+  "contagem": {
+   "A": 0,
+   "B": 0
+  },
+  "vencedora": null,
+  "comentarios_lidos": 0,
+  "votantes": [],
+  "atualizado": "2026-11-30T21:20+00:00"
+ },
+ "7GJKpVo_irM": {
+  "item_id": "22-idos-de-marco",
+  "titulo": "Você acorda em Roma no dia em que César morre",
+  "rotulos": {
+   "A": "VERMELHO",
+   "B": "AZUL"
+  },
+  "contagem": {
+   "A": 0,
+   "B": 0
+  },
+  "vencedora": null,
+  "comentarios_lidos": 1,
+  "votantes": [],
+  "atualizado": "2026-11-30T21:20+00:00"
+ },
+ "U15flt_jqSI": {
+  "item_id": "23-waterloo-chuva",
+  "titulo": "Napoleão perdeu Waterloo por causa da chuva?",
+  "rotulos": {
+   "A": "VERMELHO",
+   "B": "AZUL"
+  },
+  "contagem": {
+   "A": 0,
+   "B": 0
+  },
+  "vencedora": null,
+  "comentarios_lidos": 0,
+  "votantes": [],
+  "atualizado": "2026-11-30T21:20+00:00"
+ },
+ "bJV0pFcFfAs": {
+  "item_id": "30-escolha-14bis",
+  "titulo": "Você é Santos Dumont: decola agora ou espera o vento? A ou B",
+  "rotulos": {
+   "A": "A: decola agora",
+   "B": "B: espera o vento mudar"
+  },
+  "contagem": {
+   "A": 0,
+   "B": 0
+  },
+  "vencedora": null,
+  "comentarios_lidos": 0,
+  "votantes": [],
+  "atualizado": "2026-11-30T21:20+00:00"
+ },
+ "1W-zcBKsLkI": {
+  "item_id": "31-futuro-2100-trabalho",
+  "titulo": "Você acorda em 2100: e se as máquinas fizessem todo o trabalho?",
+  "rotulos": {
+   "A": "A: aceito a renda das máquinas",
+   "B": "B: crio algo novo com as mãos"
+  },
+  "contagem": {
+   "A": 0,
+   "B": 0
+  },
+  "vencedora": null,
+  "comentarios_lidos": 1,
+  "votantes": [],
+  "atualizado": "2026-11-30T21:20+00:00"
+ },
+ "TPyc0APh7VQ": {
+  "item_id": "32-futuro-2100-comida",
+  "titulo": "Você acorda em 2100: o que as pessoas comem?",
+  "rotulos": {
+   "A": "A: provo a carne cultivada",
+   "B": "B: peço comida de verdade da roça"
+  },
+  "contagem": {
+   "A": 0,
+   "B": 0
+  },
+  "vencedora": null,
+  "comentarios_lidos": 0,
+  "votantes": [],
+  "atualizado": "2026-11-30T21:20+00:00"
+ },
+ "z0LTYl17z_g": {
+  "item_id": "33-escolha-titanic",
+  "titulo": "Você é marujo no Titanic: pega o bote ou avisa os passageiros? A ou B",
+  "rotulos": {
+   "A": "A: pega o bote",
+   "B": "B: avisa os passageiros"
+  },
+  "contagem": {
+   "A": 0,
+   "B": 0
+  },
+  "vencedora": null,
+  "comentarios_lidos": 0,
+  "votantes": [],
+  "atualizado": "2026-11-30T21:20+00:00"
+ },
  "YWf1QMn23t0": {
   "item_id": "34-pompeia-79",
   "titulo": "Você acorda em Pompeia: o dia em que o Vesúvio explodiu",
@@ -11,16 +139,487 @@
    "B": 1
   },
   "vencedora": "B",
-  "comentarios_lidos": 2,
+  "comentarios_lidos": 3,
   "votantes": [
    {
     "autor": "@Juliae_Patricia",
     "voto": "B",
     "likes": 1,
     "texto": "Azul, quero ver o caos",
-    "comentario_id": "c1"
+    "comentario_id": "UgzcPb_6BJqha9x2N5B4AaABAg"
    }
   ],
-  "atualizado": "2026-11-22T00:16+00:00"
+  "atualizado": "2026-11-30T21:20+00:00"
+ },
+ "RC0DnmMbazE": {
+  "item_id": "36-apollo-13-bote",
+  "titulo": "Apollo 13: o oxigênio explodiu a caminho da Lua. Qual caminho você escolhe? A ou B",
+  "rotulos": {
+   "A": "A: dar a volta na Lua usando a gravidade",
+   "B": "B: arriscar o motor principal e voltar direto"
+  },
+  "contagem": {
+   "A": 0,
+   "B": 0
+  },
+  "vencedora": null,
+  "comentarios_lidos": 0,
+  "votantes": [],
+  "atualizado": "2026-11-30T21:20+00:00"
+ },
+ "gDEACDntFSM": {
+  "item_id": "37-apollo-11-alarme",
+  "titulo": "Apollo 11: o alarme que quase cancelou o pouso na Lua. Continuar ou abortar? A ou B",
+  "rotulos": {
+   "A": "A: continuar a descida mesmo com o alarme",
+   "B": "B: abortar o pouso"
+  },
+  "contagem": {
+   "A": 0,
+   "B": 0
+  },
+  "vencedora": null,
+  "comentarios_lidos": 0,
+  "votantes": [],
+  "atualizado": "2026-11-30T21:20+00:00"
+ },
+ "JoqprMb4b6Q": {
+  "item_id": "38-apollo-13-filtro",
+  "titulo": "Apollo 13: o filtro de fita adesiva que salvou três astronautas. Qual item você usa primeiro? A ou B",
+  "rotulos": {
+   "A": "A: começar pela fita adesiva",
+   "B": "B: começar pelo papelão do plano de voo"
+  },
+  "contagem": {
+   "A": 0,
+   "B": 0
+  },
+  "vencedora": null,
+  "comentarios_lidos": 0,
+  "votantes": [],
+  "atualizado": "2026-11-30T21:20+00:00"
+ },
+ "Ec6WvsKgb0A": {
+  "item_id": "41-pompeia-azul",
+  "titulo": "Você ficou em Pompeia: o caminho AZUL que vocês escolheram (e deu nisso)",
+  "rotulos": {
+   "A": "VERMELHO: ver o caminho de quem fugiu",
+   "B": "AZUL: seguir quem ficou"
+  },
+  "contagem": {
+   "A": 0,
+   "B": 0
+  },
+  "vencedora": null,
+  "comentarios_lidos": 0,
+  "votantes": [],
+  "atualizado": "2026-11-30T21:20+00:00"
+ },
+ "IkXvaFWolyU": {
+  "item_id": "39-saturn-v-gigante",
+  "titulo": "Saturn V: o gigante de 110 metros que levou humanos à Lua. Qual foi o maior feito? A ou B",
+  "rotulos": {
+   "A": "A: o pouso na Lua foi o maior feito",
+   "B": "B: o foguete que levou até lá foi o maior feito"
+  },
+  "contagem": {
+   "A": 0,
+   "B": 0
+  },
+  "vencedora": null,
+  "comentarios_lidos": 0,
+  "votantes": [],
+  "atualizado": "2026-11-30T21:20+00:00"
+ },
+ "wCB55XltXDM": {
+  "item_id": "45-cretaceo-pterossauro",
+  "titulo": "O maior animal voador de todos os tempos: você segue ou foge? A ou B",
+  "rotulos": {
+   "A": "A: seguir o pterossauro até o lago",
+   "B": "B: ficar escondido na mata"
+  },
+  "contagem": {
+   "A": 0,
+   "B": 0
+  },
+  "vencedora": null,
+  "comentarios_lidos": 0,
+  "votantes": [],
+  "atualizado": "2026-11-30T21:20+00:00"
+ },
+ "P9CVPExarSU": {
+  "item_id": "52-marco-aurelio-comodo",
+  "titulo": "Você é Marco Aurélio: entrega Roma pro seu filho Cômodo? A ou B",
+  "rotulos": {
+   "A": "A: Cômodo no trono, ele é seu sangue",
+   "B": "B: o general mais capaz e Cômodo fica de fora"
+  },
+  "contagem": {
+   "A": 0,
+   "B": 0
+  },
+  "vencedora": null,
+  "comentarios_lidos": 0,
+  "votantes": [],
+  "atualizado": "2026-11-30T21:20+00:00"
+ },
+ "vICwhVtoEZo": {
+  "item_id": "53-roma-em-chamas-nero",
+  "titulo": "POV: você acorda com Roma pegando fogo. Foi o Nero? A ou B",
+  "rotulos": {
+   "A": "A: foi o Nero",
+   "B": "B: foi acidente"
+  },
+  "contagem": {
+   "A": 1,
+   "B": 0
+  },
+  "vencedora": "A",
+  "comentarios_lidos": 1,
+  "votantes": [
+   {
+    "autor": "@calopsitavideos",
+    "voto": "A",
+    "likes": 0,
+    "texto": "Nero",
+    "comentario_id": "UgzuSpliMslxSVB04nB4AaABAg"
+   }
+  ],
+  "atualizado": "2026-11-30T21:20+00:00"
+ },
+ "rB399zh21JE": {
+  "item_id": "51-chernobyl-bombeiro",
+  "titulo": "Você é bombeiro em Chernobyl na noite da explosão. A ou B?",
+  "rotulos": {
+   "A": "A: subir no telhado e segurar o fogo",
+   "B": "B: correr pra Pripyat e avisar sua família"
+  },
+  "contagem": {
+   "A": 0,
+   "B": 2
+  },
+  "vencedora": "B",
+  "comentarios_lidos": 2,
+  "votantes": [
+   {
+    "autor": "@calopsitavideos",
+    "voto": "B",
+    "likes": 0,
+    "texto": "B",
+    "comentario_id": "UgwKE8lixMMMRMU_0L54AaABAg"
+   },
+   {
+    "autor": "@Verlezin-oficial",
+    "voto": "B",
+    "likes": 0,
+    "texto": "B",
+    "comentario_id": "UgykpWcWnImhMYhr2314AaABAg"
+   }
+  ],
+  "atualizado": "2026-11-30T21:20+00:00"
+ },
+ "rdfyL9N8zUQ": {
+  "item_id": "54-viking-vinland",
+  "titulo": "Você é viking e avista a América 500 anos antes de Colombo. A ou B?",
+  "rotulos": {
+   "A": "A: ficar e construir casas",
+   "B": "B: voltar pra Groenlândia"
+  },
+  "contagem": {
+   "A": 0,
+   "B": 0
+  },
+  "vencedora": null,
+  "comentarios_lidos": 0,
+  "votantes": [],
+  "atualizado": "2026-11-30T21:20+00:00"
+ },
+ "YddZkhs3UN0": {
+  "item_id": "47-cretaceo-filhote",
+  "titulo": "Você achou um filhote de dinossauro sozinho na mata: A ou B?",
+  "rotulos": {
+   "A": "A: levar o filhote de volta ao bando",
+   "B": "B: seguir a trilha de pegadas gigantes"
+  },
+  "contagem": {
+   "A": 0,
+   "B": 0
+  },
+  "vencedora": null,
+  "comentarios_lidos": 0,
+  "votantes": [],
+  "atualizado": "2026-11-30T21:20+00:00"
+ },
+ "YyI8zlOXGlo": {
+  "item_id": "48-cretaceo-lago-quetzal",
+  "titulo": "Você seguiu o maior bicho voador da história até o lago. A ou B?",
+  "rotulos": {
+   "A": "A: fazer barulho e espantar o pterossauro",
+   "B": "B: pegar o filhote e fugir pra mata"
+  },
+  "contagem": {
+   "A": 0,
+   "B": 0
+  },
+  "vencedora": null,
+  "comentarios_lidos": 0,
+  "votantes": [],
+  "atualizado": "2026-11-30T21:20+00:00"
+ },
+ "2-n9Sttf4-o": {
+  "item_id": "46-cretaceo-vulcoes",
+  "titulo": "Antes do asteroide, os vulcões já estavam matando os dinossauros? A ou B",
+  "rotulos": {
+   "A": "A: subir até o vulcão para ver a lava de perto",
+   "B": "B: ir embora antes que o céu escureça"
+  },
+  "contagem": {
+   "A": 0,
+   "B": 0
+  },
+  "vencedora": null,
+  "comentarios_lidos": 0,
+  "votantes": [],
+  "atualizado": "2026-11-30T21:20+00:00"
+ },
+ "oLL3nljuex8": {
+  "item_id": "57-apollo-8-terra-nasce",
+  "titulo": "Apollo 8: você para a missão pra fotografar a Terra? A ou B",
+  "rotulos": {
+   "A": "A: parar tudo e fotografar a Terra",
+   "B": "B: seguir o cronograma e ignorar"
+  },
+  "contagem": {
+   "A": 0,
+   "B": 0
+  },
+  "vencedora": null,
+  "comentarios_lidos": 0,
+  "votantes": [],
+  "atualizado": "2026-11-30T21:20+00:00"
+ },
+ "DkXRVeQfEfA": {
+  "item_id": "59-chernobyl-engenheiro-teste",
+  "titulo": "Você é engenheiro em Chernobyl: continua o teste ou desliga o reator? A ou B",
+  "rotulos": {
+   "A": "A: obedecer e continuar o teste",
+   "B": "B: recusar e desligar o reator, mesmo perdendo o emprego"
+  },
+  "contagem": {
+   "A": 0,
+   "B": 0
+  },
+  "vencedora": null,
+  "comentarios_lidos": 0,
+  "votantes": [],
+  "atualizado": "2026-11-30T21:20+00:00"
+ },
+ "exAtD89sx_o": {
+  "item_id": "55-peste-negra-fuga",
+  "titulo": "Você é camponês em 1348 e a Peste Negra chegou na cidade. Fugir ou ficar? A ou B",
+  "rotulos": {
+   "A": "A: fugir para o campo",
+   "B": "B: ficar e cuidar da família"
+  },
+  "contagem": {
+   "A": 0,
+   "B": 0
+  },
+  "vencedora": null,
+  "comentarios_lidos": 0,
+  "votantes": [],
+  "atualizado": "2026-11-30T21:20+00:00"
+ },
+ "OXrE_ZEEjIk": {
+  "item_id": "51c-chernobyl-parte-2-voce-corre-pra-pripyat",
+  "titulo": "Chernobyl parte 2: vocês escolheram correr pra Pripyat. Ninguém avisou a cidade",
+  "rotulos": {
+   "A": "A: ir embora com a família agora",
+   "B": "B: voltar pra usina e ajudar os colegas"
+  },
+  "contagem": {
+   "A": 0,
+   "B": 0
+  },
+  "vencedora": null,
+  "comentarios_lidos": 0,
+  "votantes": [],
+  "atualizado": "2026-11-30T21:20+00:00"
+ },
+ "K6lF2DfjJ8M": {
+  "item_id": "56-piramide-quem-construiu",
+  "titulo": "Quem construiu a Grande Pirâmide? Você acorda no Egito do faraó Quéops",
+  "rotulos": {
+   "A": "VERMELHO: escravos",
+   "B": "AZUL: operários pagos"
+  },
+  "contagem": {
+   "A": 0,
+   "B": 0
+  },
+  "vencedora": null,
+  "comentarios_lidos": 0,
+  "votantes": [],
+  "atualizado": "2026-11-30T21:20+00:00"
+ },
+ "xT7gWJ1mgVk": {
+  "item_id": "62-joana-darc-orleans",
+  "titulo": "Joana d'Arc, 1429: você seguiria uma camponesa para a batalha? A ou B",
+  "rotulos": {
+   "A": "A: seguir Joana",
+   "B": "B: não arriscar"
+  },
+  "contagem": {
+   "A": 0,
+   "B": 0
+  },
+  "vencedora": null,
+  "comentarios_lidos": 0,
+  "votantes": [],
+  "atualizado": "2026-11-30T21:20+00:00"
+ },
+ "4Eyr4T60x9U": {
+  "item_id": "64-japao-navios-negros",
+  "titulo": "Japão, 1853: navios gigantes soltando fumaça chegam. Abrir os portos ou resistir? A ou B",
+  "rotulos": {
+   "A": "A: abrir os portos",
+   "B": "B: resistir"
+  },
+  "contagem": {
+   "A": 0,
+   "B": 0
+  },
+  "vencedora": null,
+  "comentarios_lidos": 0,
+  "votantes": [],
+  "atualizado": "2026-11-30T21:20+00:00"
+ },
+ "TOhZhZK97QE": {
+  "item_id": "65-gengis-ultimo-golpe",
+  "titulo": "Gengis Khan quase acabou aqui: você contra-ataca agora ou espera mais aliados? A ou B",
+  "rotulos": {
+   "A": "A: atacar agora",
+   "B": "B: esperar"
+  },
+  "contagem": {
+   "A": 0,
+   "B": 0
+  },
+  "vencedora": null,
+  "comentarios_lidos": 0,
+  "votantes": [],
+  "atualizado": "2026-11-30T21:20+00:00"
+ },
+ "Rz4fzcvBOLE": {
+  "item_id": "63-lisboa-corte-foge",
+  "titulo": "Lisboa, 1807: o rei está indo para o Brasil e Napoleão vem aí. Você vai junto? A ou B",
+  "rotulos": {
+   "A": "A: embarcar",
+   "B": "B: ficar"
+  },
+  "contagem": {
+   "A": 0,
+   "B": 0
+  },
+  "vencedora": null,
+  "comentarios_lidos": 0,
+  "votantes": [],
+  "atualizado": "2026-11-30T21:20+00:00"
+ },
+ "S5tWrvHXH2c": {
+  "item_id": "67-futuro-2150-robo-decide",
+  "titulo": "2150: uma inteligência artificial escolhe sua casa, seu trabalho e sua comida. Você aceita? A ou B",
+  "rotulos": {
+   "A": "A: deixar a IA decidir",
+   "B": "B: decidir sozinho"
+  },
+  "contagem": {
+   "A": 0,
+   "B": 0
+  },
+  "vencedora": null,
+  "comentarios_lidos": 1,
+  "votantes": [],
+  "atualizado": "2026-11-30T21:20+00:00"
+ },
+ "EkTYnyFoAfo": {
+  "item_id": "905-e-se-os-dinossauros-nunca-tivessem-sido-",
+  "titulo": "E se o asteroide tivesse errado a Terra? Você conviveria com dinossauros? A ou B",
+  "rotulos": {
+   "A": "A: enfrentar",
+   "B": "B: conviver"
+  },
+  "contagem": {
+   "A": 0,
+   "B": 0
+  },
+  "vencedora": null,
+  "comentarios_lidos": 0,
+  "votantes": [],
+  "atualizado": "2026-11-30T21:20+00:00"
+ },
+ "VZ_70UjiFRw": {
+  "item_id": "72-berlim-noite-do-muro",
+  "titulo": "Berlim, 1989: você corre para o muro agora ou espera a notícia se confirmar? A ou B",
+  "rotulos": {
+   "A": "A: correr para o muro agora",
+   "B": "B: esperar a confirmação"
+  },
+  "contagem": {
+   "A": 0,
+   "B": 0
+  },
+  "vencedora": null,
+  "comentarios_lidos": 0,
+  "votantes": [],
+  "atualizado": "2026-11-30T21:20+00:00"
+ },
+ "rWKeD6i7QRw": {
+  "item_id": "75-futuro-2090-agua-racionada",
+  "titulo": "2090: o robô cortou a água do seu vizinho. Você divide a sua ou guarda? A ou B",
+  "rotulos": {
+   "A": "A: dividir a sua água",
+   "B": "B: guardar para você"
+  },
+  "contagem": {
+   "A": 0,
+   "B": 0
+  },
+  "vencedora": null,
+  "comentarios_lidos": 0,
+  "votantes": [],
+  "atualizado": "2026-11-30T21:20+00:00"
+ },
+ "CMqp6-k9etY": {
+  "item_id": "69-cleopatra-entrar-escondida",
+  "titulo": "Cleópatra: você entra escondida no palácio ou espera com o seu exército? A ou B",
+  "rotulos": {
+   "A": "A: entrar escondida no palácio",
+   "B": "B: esperar com o exército"
+  },
+  "contagem": {
+   "A": 0,
+   "B": 0
+  },
+  "vencedora": null,
+  "comentarios_lidos": 0,
+  "votantes": [],
+  "atualizado": "2026-11-30T21:20+00:00"
+ },
+ "3R2cZtL4yd0": {
+  "item_id": "71-cavaleiro-contra-samurai",
+  "titulo": "Cavaleiro de armadura completa contra samurai: quem venceria?",
+  "rotulos": {
+   "A": "A: cavaleiro",
+   "B": "B: samurai"
+  },
+  "contagem": {
+   "A": 0,
+   "B": 0
+  },
+  "vencedora": null,
+  "comentarios_lidos": 0,
+  "votantes": [],
+  "atualizado": "2026-11-30T21:20+00:00"
  }
 }

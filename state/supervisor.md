@@ -1,54 +1,59 @@
-# Supervisor geral - Plano B (30/11/2026 09:45 UTC)
+# Supervisor geral - Plano B (30/11/2026 21:20 UTC)
 
 ## Alertas
 
+- REPETICAO de tema: 'futuro' em 3 dos ultimos 8 Shorts.
+- CONTINUACAO: 1 video(s) com voto vencedor ainda sem episodio seguinte: 53-roma-em-chamas-nero
 - Elenco suspeito em 72-berlim-noite-do-muro: perfil 'generico' sem perfil explicito no roteiro.
 
 ## O que fazer
 
+- Criar roteiros de OUTROS temas (nao 'futuro') e novos cenarios/modelos para sair da mesmice.
 - Definir 'perfil' explicito (ou criar perfil novo) em 72-berlim-noite-do-muro.
 
 ## Estoque liberado (fila)
 
-- 2D: 4 | 3D: 7
-- Por tema: medieval=2, egito=1, futuro=1, nasa=1, generico=1, chernobyl=1, tiradentes=1, ciencia=1, cretaceo=1, roma=1
+- 2D: 4 | 3D: 9
+- Por tema: roma=3, ciencia=2, egito=1, futuro=1, tiradentes=1, nasa=1, medieval=1, chernobyl=1, generico=1, cretaceo=1
 
 ## Foco por tema (views/dia, peso 0.5-2.0)
 
 | tema | videos | views/dia | peso |
 |---|---|---|---|
-| futuro | 3 | 308 | 1.622 |
-| dumont | 2 | 326 | 1.58 |
-| roma | 6 | 209 | 1.287 |
-| titanic | 1 | 274 | 1.27 |
-| ciencia | 1 | 269 | 1.259 |
-| internet | 1 | 263 | 1.247 |
-| dompedro | 1 | 252 | 1.222 |
-| cretaceo | 4 | 178 | 1.12 |
-| napoleao | 1 | 169 | 1.039 |
-| viking | 1 | 154 | 1.006 |
-| nasa | 5 | 134 | 0.92 |
-| mongol | 1 | 63 | 0.805 |
-| holandes | 1 | 56 | 0.789 |
-| joao | 1 | 55 | 0.787 |
-| apollo | 1 | 32 | 0.736 |
-| samurai | 1 | 31 | 0.735 |
-| peste | 1 | 14 | 0.698 |
-| medieval | 1 | 11 | 0.691 |
-| cabral | 3 | 72 | 0.687 |
-| egito | 1 | 8 | 0.685 |
+| dino | 1 | 832 | 2.0 |
+| dumont | 2 | 326 | 1.519 |
+| futuro | 3 | 287 | 1.474 |
+| titanic | 1 | 274 | 1.237 |
+| roma | 6 | 209 | 1.229 |
+| ciencia | 1 | 269 | 1.226 |
+| internet | 1 | 263 | 1.215 |
+| dompedro | 1 | 252 | 1.191 |
+| cretaceo | 4 | 178 | 1.076 |
+| viking | 1 | 154 | 0.987 |
+| napoleao | 2 | 124 | 0.888 |
+| nasa | 5 | 134 | 0.884 |
+| holandes | 1 | 49 | 0.769 |
+| mongol | 1 | 47 | 0.765 |
+| generico | 1 | 45 | 0.76 |
+| joao | 1 | 44 | 0.757 |
+| apollo | 1 | 32 | 0.732 |
+| samurai | 1 | 23 | 0.715 |
+| peste | 1 | 14 | 0.695 |
+| medieval | 1 | 9 | 0.686 |
+| egito | 1 | 7 | 0.681 |
 | ingles | 1 | 2 | 0.671 |
-| chernobyl | 3 | 38 | 0.552 |
+| cabral | 3 | 72 | 0.671 |
+| chernobyl | 3 | 37 | 0.54 |
 
 ## Foco por formato
 
 | formato | videos | views/dia | peso |
 |---|---|---|---|
-| futuro | 3 | 308 | 1.622 |
-| debate | 1 | 355 | 1.449 |
-| quem-venceria | 1 | 318 | 1.369 |
-| pov3d | 1 | 214 | 1.138 |
-| e-se | 6 | 170 | 1.094 |
-| voce-acorda | 6 | 139 | 0.938 |
-| escolha | 21 | 118 | 0.798 |
-| pov | 2 | 31 | 0.602 |
+| futuro | 3 | 287 | 1.474 |
+| debate | 1 | 355 | 1.405 |
+| e-se | 8 | 241 | 1.403 |
+| quem-venceria | 1 | 318 | 1.329 |
+| pov3d | 1 | 214 | 1.112 |
+| voce-acorda | 6 | 138 | 0.898 |
+| escolha | 22 | 113 | 0.729 |
+| pov | 2 | 31 | 0.596 |
