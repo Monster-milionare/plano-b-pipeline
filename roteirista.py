@@ -16,12 +16,12 @@ Formato: {formato}. Tema: {titulo}
 
 OBJETIVO: o espectador precisa ESCOLHER ASSISTIR (nao deslizar) e ver ate o fim e REASSISTIR. Tudo abaixo existe pra isso.
 
-ESTRUTURA OBRIGATORIA (30 a 40 segundos de fala, 75 a 105 palavras no total; video curto segura mais gente ate o fim):
+ESTRUTURA OBRIGATORIA (30 a 40 segundos de fala, 70 a 100 palavras no total; video curto segura mais gente ate o fim):
 1. GANCHO (cena 1, no maximo 12 palavras, e o choque vem nas 3 PRIMEIRAS palavras): PROIBIDO abrir com data ou lugar ("Ano de 1348.", "Franca, 1429.", "Voce acorda no Egito, ano..."): a data vai no campo "ano" (aparece na tela). Comece pelo perigo, pelo absurdo ou pela pergunta: uma afirmacao chocante, um numero concreto ou uma pergunta que o espectador PRECISA ver respondida. Nada de "ola", "hoje vamos falar", nem repetir o titulo palavra por palavra. Ex bons: "Em 1969, o computador da Apollo 11 quase cancelou a Lua." / "Voce tem 40 segundos pra decidir quem vive."
 2. LACUNA ABERTA (cena 2): prometa algo concreto que so sera revelado no fim ("o ultimo detalhe muda tudo"), mas SO se voce realmente entregar.
 3. ESCALADA (cenas 3 a 6): a cada cena sobe a tensao ou a surpresa. Cada cena traz um fato novo, um numero ou uma reviravolta. Frases curtas (4 a 14 palavras), ritmo de narrador de suspense. Corte qualquer enrolacao.
 4. VIRADA (penultima cena): a revelacao prometida, a consequencia mais inesperada.
-5. FECHO EM LOOP (ultima cena): uma pergunta para o espectador VOTAR nos comentarios entre duas opcoes ("Comenta VERMELHO ou AZUL") e uma frase final que reconecta com a primeira frase do video, de modo que ao reiniciar tudo faca sentido de novo.
+5. FECHO (ultima cena): siga o FECHO sorteado no bloco VARIEDADE (quando houver); sempre pede um COMENTARIO (a palavra "comenta" aparece na ultima cena). Sem bloco VARIEDADE: voto A ou B e uma frase final que reconecta com a primeira frase do video.
 
 REGRAS DE VERDADE (nao negociaveis):
 - Fatos historicos (datas, nomes, numeros) tem que ser REAIS e verificaveis. Se nao tiver certeza, NAO cite. Proibido inventar "detalhe que ninguem viu", estatistica ou citacao.
@@ -247,7 +247,41 @@ def gerar(fmt: str, titulo: str, contexto: str = "", motor_de=None):
     return melhor
 
 
-FILA_ALVO = 10     # 4 Shorts por dia: a fila nunca deve ficar abaixo de ~2 dias e meio
+FILA_ALVO = 8      # 2 Shorts por dia (teste ate 21/12): 4 dias de estoque
+
+# VARIEDADE (teste de 3 semanas): cada roteiro sorteia uma ABERTURA, uma ESTRUTURA e um FECHO diferentes,
+# para os Shorts nao parecerem producao em massa. O sorteio e pelo titulo (o mesmo tema sempre cai no mesmo trio).
+ABERTURAS = [
+    "ABERTURA = AFIRMACAO CHOCANTE: uma frase curta que parece impossivel mas e verdade (ex.: 'Roma quase caiu por causa de um ganso.').",
+    "ABERTURA = PERGUNTA DIRETA ao espectador, que ele precisa ver respondida (ex.: 'Voce sobreviveria um dia em Pompeia?').",
+    "ABERTURA = NUMERO CONCRETO E ABSURDO (ex.: 'Quarenta segundos. Foi o que separou a Apollo 11 do desastre.').",
+    "ABERTURA = FIM PRIMEIRO (flash-forward): mostre o desfecho dramatico e depois volte ('Ele perdeu o imperio por causa de uma carta. Volta comigo.').",
+    "ABERTURA = CONTRADICAO: 'Todo mundo acha que X. Errado.' (sobre um fato real e conhecido).",
+    "ABERTURA = PERSONAGEM GRITANDO no meio do perigo (o protagonista fala a primeira frase, em panico ou em choque).",
+]
+ESTRUTURAS = [
+    "ESTRUTURA = ESCALADA: cada cena piora a situacao, ate a virada final.",
+    "ESTRUTURA = CONTAGEM REGRESSIVA: o tempo acabando ('faltam 10 minutos', 'faltam 2') guia as cenas.",
+    "ESTRUTURA = MITO X VERDADE: o que todo mundo acha, e o que realmente aconteceu, cena a cena.",
+    "ESTRUTURA = DUAS LINHAS DO TEMPO: o que aconteceu de verdade x o que teria acontecido no 'e se' (marque a hipotese).",
+    "ESTRUTURA = 3 CONSEQUENCIAS: 'primeiro...', 'depois...', 'e a terceira ninguem esperava'.",
+]
+FECHOS = [
+    "FECHO = VOTO A ou B entre duas opcoes concretas ('Comenta A para... ou B para...').",
+    "FECHO = PERGUNTA ABERTA: 'E voce, faria o que? Comenta.' (sem A/B).",
+    "FECHO = LOOP: a ultima frase completa a PRIMEIRA frase do video, para reassistir, e pede um comentario curto.",
+    "FECHO = DESAFIO: 'Comenta se voce ja sabia disso' ou 'Comenta o ano em que voce acha que isso aconteceu'.",
+    "FECHO = GANCHO DE PARTE 2: deixe uma pergunta pendente e diga 'comenta PARTE 2 que eu conto o resto'.",
+]
+
+
+def variacao(titulo: str, formato: str = "") -> str:
+    import zlib
+    h = zlib.crc32(_slug(titulo).encode())
+    fechos = FECHOS if formato != "escolha" else [FECHOS[0], FECHOS[4]]
+    return ("\nVARIEDADE (obrigatorio, este roteiro tem que ser diferente dos outros do canal):\n- " + ABERTURAS[h % len(ABERTURAS)] +
+            "\n- " + ESTRUTURAS[(h // 7) % len(ESTRUTURAS)] + "\n- " + fechos[(h // 41) % len(fechos)] +
+            "\n- Duracao: 30 a 40 segundos FALADOS (70 a 100 palavras no total). Mais que isso o video e reprovado.\n")
 MAX_POR_DISPARO = 3
 
 
@@ -272,7 +306,7 @@ def _um():
         print("[roteirista] temas.txt acabou - adicione mais temas.")
         return None
     fmt, titulo = t
-    d = gerar(fmt, titulo)
+    d = gerar(fmt, titulo, variacao(titulo, fmt))
     if not d:
         return None
     amb2d, p2d = _quer_2d(titulo)

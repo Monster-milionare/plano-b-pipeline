@@ -29,6 +29,10 @@ def longos():
 
 
 def escolher():
+    import config
+    if getattr(config, "LONGOS_PAUSADOS", False):
+        print("[longo_diario] longos pausados (teste de 3 semanas ate 21/12)")
+        return ""
     todos = longos()
     pubs = _ler(PUB, [])
     hoje = datetime.now(BRT).date()

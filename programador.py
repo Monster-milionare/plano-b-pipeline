@@ -35,7 +35,7 @@ def _ler(p, d):
         return d
 
 
-def horas_do_dia(d: date, qtd: int = 4) -> list:
+def horas_do_dia(d: date, qtd: int = config.SHORTS_POR_DIA) -> list:
     """[(h, m)]: 07h00 fixo (trajeto) + as melhores horas aprendidas a partir das 11h, com 2h+ de espaco."""
     ranking = []
     try:
@@ -46,11 +46,11 @@ def horas_do_dia(d: date, qtd: int = 4) -> list:
         ranking = sorted((h for h in tab if h >= 11), key=lambda h: (round(tab[h]["ucb"], 3), -((h * 7 + d.toordinal()) % 5)), reverse=True)
     except Exception as exc:
         print(f"[programador] horarios.py falhou ({str(exc)[:80]}): usando 12h/18h/20h")
-    escolhidas = [MANHA[0]]
-    for h in ranking + [12, 18, 20, 22, 15]:
+    escolhidas = [MANHA[0]] if qtd >= 3 else []     # com 2 por dia: so os 2 melhores horarios (sem o das 7h)
+    for h in ranking + ([12, 18, 20, 22, 15] if qtd >= 3 else [19, 12, 21, 15]):
         if len(escolhidas) == qtd:
             break
-        if all(abs(h - x) >= 2 for x in escolhidas):
+        if all(abs(h - x) >= (2 if qtd >= 3 else 4) for x in escolhidas):
             escolhidas.append(h)
     escolhidas = sorted(escolhidas)[:qtd]
     return [(h, MANHA[1] if h == MANHA[0] else MINUTOS[i % len(MINUTOS)]) for i, h in enumerate(escolhidas)]
@@ -124,7 +124,9 @@ def planejar(d: date, gravar: bool = True) -> dict:
         ag["shorts"] = [s for s in ag["shorts"] if s.get("slot") != i] + [item]
         novos.append(item)
     # longo
-    if not ag.get("longo") or ag["longo"]["id"] not in pubs:
+    if getattr(config, "LONGOS_PAUSADOS", False):
+        ag["longo"] = None                 # teste de 3 semanas: longos pausados
+    elif not ag.get("longo") or ag["longo"]["id"] not in pubs:
         try:
             import horarios
             hl = horarios.horario_longo(d)

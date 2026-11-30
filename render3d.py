@@ -192,6 +192,17 @@ def render_pov3d(conteudo: dict, out_path: Path, estilo_nome: str | None = None,
     elenco_vozes = vozes.Elenco(conteudo.get("elenco") or {}, semente=conteudo["id"], feminino=feminino, n_pub=n_pub)
     print(f"[render3d] narracao: voz {'feminina' if feminino else 'masculina'} ({elenco_vozes.narrador[0]})", flush=True)
     P = diretor.planejar(conteudo, sintetizar, elenco_vozes, work)
+    lim = getattr(config, "DURACAO_MAX_SHORT", 0)
+    if lim and conteudo.get("formato") != "longo" and P["dur_voz"] > lim + 1.0 and sintetizar is tts.synthesize_sentences:
+        # Short de 30 a 40 s DE VERDADE (medido no audio pronto): passou, a voz inteira fala mais rapido e refaz o plano
+        extra = min(22, int((P["dur_voz"] / (lim - 1.0) - 1) * 100) + 2)
+        print(f"[render3d] fala com {P['dur_voz']:.1f}s (limite {lim:.0f}s): refazendo a voz {extra}% mais rapida", flush=True)
+        tts.RATE_EXTRA = extra
+        try:
+            P = diretor.planejar(conteudo, sintetizar, elenco_vozes, work)
+        finally:
+            tts.RATE_EXTRA = 0
+        print(f"[render3d] fala agora com {P['dur_voz']:.1f}s", flush=True)
     import qualidade
     Q = qualidade.avaliar(conteudo, P)
     for a in Q["avisos"]:

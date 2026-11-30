@@ -25,6 +25,11 @@ EDGE_TTS_VOICE = os.getenv("EDGE_TTS_VOICE", "pt-BR-MacerioMultilingualNeural")
 
 # Roteiros automaticos (Groq, gratis, sem cartao)
 GROQ_API_KEY = os.getenv("GROQ_API_KEY")
+
+# TESTE DE 3 SEMANAS (30/11 a 21/12/2026, decisao do Andre): menos e melhor.
+SHORTS_POR_DIA = int(os.getenv("SHORTS_POR_DIA", "2"))       # antes 4
+LONGOS_PAUSADOS = os.getenv("LONGOS_PAUSADOS", "1") == "1"    # nenhum longo passou de 17 views: pausados no teste
+DURACAO_MAX_SHORT = 40.0                                      # segundos de fala medidos no video pronto
 GROQ_MODEL = os.getenv("GROQ_MODEL", "openai/gpt-oss-120b")
 
 # YouTube

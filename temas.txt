@@ -1,69 +1,79 @@
+e-se|E se o Titanic tivesse desviado do iceberg?
+futuro|Você acorda no Brasil de 2077: como é um dia normal
+quem-venceria|Espartanos contra samurais: quem venceria?
+e-se|E se Dom Pedro nunca tivesse gritado a independência?
+futuro|Você acorda em 2050 e o calor mudou o Brasil: como é viver
+e-se|E se as pirâmides do Egito tivessem sido construídas hoje?
+quem-venceria|Cavalaria de Gengis Khan contra legião romana: quem venceria?
+e-se|E se Einstein tivesse nascido no Brasil?
+futuro|Você acorda em 2100 e ninguém mais dirige: como são as ruas
+e-se|E se o homem nunca tivesse ido à Lua?
 quem-venceria|T-Rex contra cem soldados romanos: quem venceria?
 e-se|E se Pompeia tivesse sido avisada um dia antes?
 futuro|Você acorda em 2100 e o Brasil virou a maior potência do mundo
-voce-acorda|Você acorda no Cretáceo no dia em que o asteroide cai
-pov|POV: você mora em Pripyat e acorda no dia seguinte à explosão de Chernobyl
-escolha|Você é Tiradentes e um amigo te traiu: A para fugir pro sertão ou B para assumir a culpa sozinho
 quem-venceria|Um legionário romano contra um viking: quem venceria?
 e-se|E se Roma tivesse descoberto a pólvora?
 futuro|Você acorda em 2150 numa cidade flutuante
-voce-acorda|Você acorda em Londres em 1900, na era das grandes invenções
-pov|POV: você é um legionário romano e Cômodo virou imperador
-escolha|Você é um samurai e o xogum manda você trair seu mestre: A para obedecer ou B para fugir
 quem-venceria|Samurai contra cavaleiro medieval: quem venceria?
 e-se|E se os dinossauros tivessem sobrevivido junto com os humanos?
 futuro|Você acorda em 2100 no meio da sociedade: como é viver, trabalhar e comer no Brasil
-voce-acorda|Você acorda no Rio de Janeiro em 1808, no dia em que a corte portuguesa chega
-pov|POV: você é Cleópatra recebendo César no palácio de Alexandria
-escolha|Você é mercador em Veneza em 1348 e chega um navio com doentes: A para deixar atracar ou B para mandar o navio embora
 quem-venceria|Napoleão contra Gengis Khan: quem venceria?
-e-se|E se os dinossauros nunca tivessem sido extintos?
 futuro|Você acorda em 2100 e as máquinas fazem todo o trabalho: o que as pessoas fazem o dia todo
-voce-acorda|Você acorda em Tóquio no ano de 2080
-pov|POV: você é Alexandre, o Grande, cruzando o rio na batalha de Gaugamela
-escolha|Você é Gengis Khan e perdeu território: A para retomar o que perdeu ou B para conquistar terras novas
 quem-venceria|Roma contra a China Han: quem venceria?
 e-se|E se Cleópatra tivesse vencido Roma?
-voce-acorda|Você acorda em 1348 no meio da Peste Negra
-pov|POV: você é Tiradentes a caminho da forca em 1792
-escolha|Você é bombeiro em Chernobyl e o reator explodiu: A para entrar no prédio do reator ou B para tirar todo mundo de Pripyat
 quem-venceria|Quem venceria: Vikings vs Samurais
 e-se|E se a Segunda Guerra nunca tivesse acontecido?
-voce-acorda|Você acorda em 1969 e assiste ao pouso na Lua ao vivo
-pov|POV: você é a Princesa Isabel assinando a Lei Áurea
-escolha|Você é um gladiador no Coliseu e o imperador Cômodo entra na arena: A para lutar de verdade ou B para deixar ele vencer
 quem-venceria|Quem venceria: Exército de Alexandre vs Exército Romano
 e-se|E se o Brasil nunca tivesse tido a escravidão?
-voce-acorda|Você acorda no Egito de Cleópatra
-pov|POV: você é Neil Armstrong descendo a escada da Apollo 11
-escolha|Você é médico da peste em 1348: A para entrar na casa dos doentes ou B para fugir da cidade
 quem-venceria|Quem venceria: um cavaleiro medieval vs um soldado moderno
 e-se|E se Alexandre, o Grande, tivesse vivido mais 30 anos?
-voce-acorda|Você acorda em Tenochtitlan, a capital dos astecas
-pov|POV: você é Cristóvão Colombo avistando terra em 1492
-escolha|Você é Napoleão em Moscou em 1812 e o inverno chegou: A para recuar ou B para esperar o czar se render
 quem-venceria|Quem venceria: Cleópatra vs Napoleão numa corrida de estratégia
 e-se|E se o Titanic não tivesse afundado?
-voce-acorda|Você acorda no Rio de Janeiro de 1808, com a chegada da corte portuguesa
-pov|POV: você é Dom João VI chegando ao Rio de Janeiro em 1808
-escolha|Você é Marco Aurélio e a peste chegou a Roma: A para fechar a cidade ou B para seguir a guerra no Danúbio
 quem-venceria|Quem venceria: Brasil de 1500 vs Portugal de 1500
 e-se|E se os astecas tivessem vencido os espanhóis?
-voce-acorda|Você acorda na Roma de Júlio César no dia dos Idos de Março
-pov|POV: você é um soldado romano na batalha de Cannae
-escolha|Você é Gengis Khan e um rei mata os seus mensageiros: A para declarar guerra ou B para negociar
 quem-venceria|Quem venceria: Mongóis de Gengis Khan vs Império Romano
 e-se|E se a Biblioteca de Alexandria nunca tivesse queimado?
-voce-acorda|Você acorda no Titanic uma hora antes do choque
-escolha|Você é um marinheiro de Cabral: A para descer na praia desconhecida ou B para ficar no navio até amanhecer
 e-se|E se Dom Pedro I tivesse ficado em Portugal?
-voce-acorda|Você acorda em Paris durante a Revolução Francesa
-escolha|Você é o piloto do 14-Bis: A para decolar agora ou B para esperar o vento mudar
 e-se|E se o homem nunca tivesse chegado à Lua?
-voce-acorda|Você acorda em Canudos em 1897
 e-se|E se Gutenberg nunca tivesse inventado a imprensa?
 e-se|E se o Egito Antigo tivesse descoberto a eletricidade?
 e-se|E se a Peste Negra nunca tivesse existido?
 e-se|E se Santos Dumont tivesse patenteado o avião?
 e-se|E se os vikings tivessem colonizado a América?
 e-se|E se a Revolução Industrial tivesse começado no Brasil?
+voce-acorda|Você acorda no Cretáceo no dia em que o asteroide cai
+voce-acorda|Você acorda em Londres em 1900, na era das grandes invenções
+voce-acorda|Você acorda no Rio de Janeiro em 1808, no dia em que a corte portuguesa chega
+voce-acorda|Você acorda em Tóquio no ano de 2080
+voce-acorda|Você acorda em 1348 no meio da Peste Negra
+voce-acorda|Você acorda em 1969 e assiste ao pouso na Lua ao vivo
+voce-acorda|Você acorda no Egito de Cleópatra
+voce-acorda|Você acorda em Tenochtitlan, a capital dos astecas
+voce-acorda|Você acorda no Rio de Janeiro de 1808, com a chegada da corte portuguesa
+voce-acorda|Você acorda na Roma de Júlio César no dia dos Idos de Março
+voce-acorda|Você acorda no Titanic uma hora antes do choque
+voce-acorda|Você acorda em Paris durante a Revolução Francesa
+voce-acorda|Você acorda em Canudos em 1897
+pov|POV: você mora em Pripyat e acorda no dia seguinte à explosão de Chernobyl
+pov|POV: você é um legionário romano e Cômodo virou imperador
+pov|POV: você é Cleópatra recebendo César no palácio de Alexandria
+pov|POV: você é Alexandre, o Grande, cruzando o rio na batalha de Gaugamela
+pov|POV: você é Tiradentes a caminho da forca em 1792
+pov|POV: você é a Princesa Isabel assinando a Lei Áurea
+pov|POV: você é Neil Armstrong descendo a escada da Apollo 11
+pov|POV: você é Cristóvão Colombo avistando terra em 1492
+pov|POV: você é Dom João VI chegando ao Rio de Janeiro em 1808
+pov|POV: você é um soldado romano na batalha de Cannae
+escolha|Você é Tiradentes e um amigo te traiu: A para fugir pro sertão ou B para assumir a culpa sozinho
+escolha|Você é um samurai e o xogum manda você trair seu mestre: A para obedecer ou B para fugir
+escolha|Você é mercador em Veneza em 1348 e chega um navio com doentes: A para deixar atracar ou B para mandar o navio embora
+escolha|Você é Gengis Khan e perdeu território: A para retomar o que perdeu ou B para conquistar terras novas
+escolha|Você é bombeiro em Chernobyl e o reator explodiu: A para entrar no prédio do reator ou B para tirar todo mundo de Pripyat
+escolha|Você é um gladiador no Coliseu e o imperador Cômodo entra na arena: A para lutar de verdade ou B para deixar ele vencer
+escolha|Você é médico da peste em 1348: A para entrar na casa dos doentes ou B para fugir da cidade
+escolha|Você é Napoleão em Moscou em 1812 e o inverno chegou: A para recuar ou B para esperar o czar se render
+escolha|Você é Marco Aurélio e a peste chegou a Roma: A para fechar a cidade ou B para seguir a guerra no Danúbio
+escolha|Você é Gengis Khan e um rei mata os seus mensageiros: A para declarar guerra ou B para negociar
+escolha|Você é um marinheiro de Cabral: A para descer na praia desconhecida ou B para ficar no navio até amanhecer
+escolha|Você é o piloto do 14-Bis: A para decolar agora ou B para esperar o vento mudar
+e-se|E se os dinossauros nunca tivessem sido extintos?
