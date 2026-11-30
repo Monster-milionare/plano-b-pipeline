@@ -76,7 +76,7 @@ function camDe(i, t) {
   else if (ENTS3D[s.cam] && a.camExterna) { pos = mundo(a, a.camExterna); look = L.clone().add(_v(0, -3, 0)); fov = 46; }
   else if (ids[s.cam]) {
     const c = ids[s.cam], ry = c.rotation.y, f = _v(Math.sin(ry), 0, Math.cos(ry)), side = _v(f.z, 0, -f.x);
-    pos = L.clone().add(f.multiplyScalar(2.3)).add(side.multiplyScalar(0.45)).add(_v(0, 0.12, 0)); look = L.clone(); fov = 46;
+    pos = L.clone().add(f.multiplyScalar(2.6)).add(side.multiplyScalar(0.55)).add(_v(0, 0.15, 0)); look = L.clone().add(_v(0, -0.25, 0)); fov = 54;   // plano medio: rosto + ombros (antes era so o rosto)
   } else {
     const e = olho(a), d = L.clone().sub(e).normalize(), side = _v(d.z, 0, -d.x);
     pos = e.clone().sub(d.clone().multiplyScalar(2.4)).add(side.multiplyScalar(0.9)).add(_v(0, 0.6, 0)); look = L; fov = 52;
