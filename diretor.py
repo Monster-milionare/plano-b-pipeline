@@ -288,7 +288,7 @@ def planejar(conteudo: dict, sintetizar, elenco_vozes, work: Path):
 
     shots, eventos, acoes, sfx = [], [], [], []
     tem_prot = bool((conteudo.get("elenco") or {}).get("prot"))
-    humor = conteudo.get("formato") == "nao-faca"     # canal de humor: cenarios com cameras proprias (f0c, eu-frente...)
+    humor = conteudo.get("formato") in ("nao-faca", "serie")     # canal de humor: cenarios com cameras proprias (f0c, eu-frente...)
     n_ampla = 0
     for k, x in enumerate(bt):
         b, c, a, t1 = x["b"], x["c"], x["a"], x["t1"]
