@@ -1,0 +1,204 @@
+{
+ "id": "78-futuro-2120-memorias-a-venda",
+ "ordem": 18,
+ "formato": "futuro",
+ "estilo": "noir",
+ "motor": "3d",
+ "perfil": "futuro",
+ "titulo": "Você acorda em 2120 e suas memórias estão à venda. A ou B?",
+ "titulo_youtube": "2120: você venderia uma memória para pagar o aluguel?",
+ "titulo_curto": "MEMÓRIA À VENDA",
+ "thumb_texto": "VENDE OU NÃO?",
+ "descricao": "Imaginação sobre o futuro: e se fosse possível copiar e vender lembranças? Hoje já existem pesquisas que ligam cérebro e computador, mas vender memórias é ficção. A mais votada vira o próximo vídeo.",
+ "comentario_fixado": "A: vender a memória. B: ficar sem o teto. Qual a sua escolha?",
+ "tags": [
+  "futuro",
+  "2120",
+  "memoria",
+  "tecnologia",
+  "voce decide",
+  "ficcao"
+ ],
+ "votacao": {
+  "A": {
+   "rotulo": "A: vender a memória",
+   "palavras": [
+    "a",
+    "vender"
+   ]
+  },
+  "B": {
+   "rotulo": "B: guardar a memória",
+   "palavras": [
+    "b",
+    "guardar"
+   ]
+  }
+ },
+ "elenco": {
+  "prot": "viajante",
+  "f": [
+   "cidada-futuro",
+   "robo"
+  ],
+  "amb": {
+   "laboratorio": [
+    "cidada-futuro",
+    "robo",
+    "cientista"
+   ]
+  }
+ },
+ "cenas": [
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Sua melhor lembrança acabou de ganhar preço, e é alto."
+    }
+   ],
+   "emocao": "surpreso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "cidade-futuro",
+   "fala": "Sua melhor lembrança acabou de ganhar preço, e é alto.",
+   "destaques": [
+    "preço"
+   ],
+   "hora": "manha",
+   "ano": "2120"
+  },
+  {
+   "falas": [
+    {
+     "quem": "prot",
+     "texto": "Meu aluguel vence hoje. Eles querem o quê?"
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "cidade-futuro",
+   "fala": "Meu aluguel vence hoje. Eles querem o quê?",
+   "destaques": [
+    "aluguel"
+   ],
+   "hora": "manha"
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Uma vizinha se aproxima."
+    },
+    {
+     "quem": "f0",
+     "texto": "Vendi o meu primeiro beijo. Nem sinto falta."
+    }
+   ],
+   "emocao": "surpreso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "cidade-futuro",
+   "fala": "Uma vizinha se aproxima. Vendi o meu primeiro beijo. Nem sinto falta.",
+   "destaques": [
+    "beijo"
+   ],
+   "hora": "manha"
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Imagine um mundo onde lembrar vira produto, e quem tem dinheiro coleciona a vida dos outros."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "cidade-futuro",
+   "fala": "Imagine um mundo onde lembrar vira produto, e quem tem dinheiro coleciona a vida dos outros.",
+   "destaques": [
+    "produto"
+   ],
+   "hora": "manha"
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Na clínica, um robô prepara o aparelho."
+    },
+    {
+     "quem": "f1",
+     "texto": "Depois da cópia, o original é apagado."
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "laboratorio",
+   "fala": "Na clínica, um robô prepara o aparelho. Depois da cópia, o original é apagado.",
+   "destaques": [
+    "apagado"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "prot",
+     "texto": "É a tarde em que minha avó me ensinou a cozinhar."
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "laboratorio",
+   "fala": "É a tarde em que minha avó me ensinou a cozinhar.",
+   "destaques": [
+    "avó"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "f1",
+     "texto": "Pago um ano inteiro de aluguel. Assine agora."
+    }
+   ],
+   "emocao": "neutro",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "laboratorio",
+   "fala": "Pago um ano inteiro de aluguel. Assine agora.",
+   "destaques": [
+    "Assine"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Comenta A pra vender a lembrança, ou B pra guardar e perder o teto. A mais votada vira o próximo vídeo."
+    }
+   ],
+   "emocao": "neutro",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "laboratorio",
+   "fala": "Comenta A pra vender a lembrança, ou B pra guardar e perder o teto. A mais votada vira o próximo vídeo.",
+   "destaques": [
+    "A",
+    "B"
+   ]
+  }
+ ]
+}

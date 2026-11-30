@@ -1,0 +1,187 @@
+{
+ "id": "80-e-se-sem-eletricidade",
+ "ordem": 20,
+ "formato": "e-se",
+ "estilo": "sepia",
+ "motor": "3d",
+ "perfil": "ciencia",
+ "titulo": "E se a eletricidade nunca tivesse sido dominada?",
+ "titulo_youtube": "E se o mundo nunca tivesse dominado a eletricidade?",
+ "titulo_curto": "SEM ELETRICIDADE",
+ "thumb_texto": "TUDO APAGADO?",
+ "descricao": "Em 1831, Michael Faraday descobriu a indução eletromagnética, base dos geradores. E se esse caminho nunca fosse achado? Exercício de imaginação: os fatos são reais, o resto é hipótese.",
+ "comentario_fixado": "Do que você mais sentiria falta num mundo sem eletricidade?",
+ "tags": [
+  "eletricidade",
+  "faraday",
+  "historia alternativa",
+  "e se",
+  "ciencia",
+  "curiosidades"
+ ],
+ "elenco": {
+  "prot": "cientista",
+  "f": [
+   "jornaleiro",
+   "dama-vitoriana"
+  ],
+  "amb": {
+   "cidade-vitoriana": [
+    "jornaleiro",
+    "dama-vitoriana",
+    "cavalheiro"
+   ]
+  }
+ },
+ "cenas": [
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Seu celular nunca existiu, e a culpa é de um experimento que falhou."
+    }
+   ],
+   "emocao": "surpreso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "laboratorio",
+   "fala": "Seu celular nunca existiu, e a culpa é de um experimento que falhou.",
+   "destaques": [
+    "nunca"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "prot",
+     "texto": "O ímã se move, mas a agulha não mexe."
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "laboratorio",
+   "fala": "O ímã se move, mas a agulha não mexe.",
+   "destaques": [
+    "agulha"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "No mundo real, Faraday conseguiu em mil oitocentos e trinta e um. Daí vieram os geradores."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "laboratorio",
+   "fala": "No mundo real, Faraday conseguiu em mil oitocentos e trinta e um. Daí vieram os geradores.",
+   "destaques": [
+    "geradores"
+   ],
+   "ano": "1831"
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Imagine que não. Na rua, um jornaleiro grita."
+    },
+    {
+     "quem": "f0",
+     "texto": "Notícia de um mês atrás! Chegou a cavalo!"
+    }
+   ],
+   "emocao": "surpreso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "cidade-vitoriana",
+   "fala": "Imagine que não. Na rua, um jornaleiro grita. Notícia de um mês atrás! Chegou a cavalo!",
+   "destaques": [
+    "cavalo"
+   ],
+   "hora": "dia"
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Uma senhora reclama."
+    },
+    {
+     "quem": "f1",
+     "texto": "O gás subiu de novo. Hoje a casa fica no escuro."
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "cidade-vitoriana",
+   "fala": "Uma senhora reclama. O gás subiu de novo. Hoje a casa fica no escuro.",
+   "destaques": [
+    "escuro"
+   ],
+   "hora": "entardecer"
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Sem tomada, sem rádio e sem internet. Talvez o vapor mandasse em tudo, com fumaça por todo lado."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "cidade-vitoriana",
+   "fala": "Sem tomada, sem rádio e sem internet. Talvez o vapor mandasse em tudo, com fumaça por todo lado.",
+   "destaques": [
+    "vapor"
+   ],
+   "hora": "entardecer"
+  },
+  {
+   "falas": [
+    {
+     "quem": "prot",
+     "texto": "Se eu desistir hoje, quem vai tentar de novo?"
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "laboratorio",
+   "fala": "Se eu desistir hoje, quem vai tentar de novo?",
+   "destaques": [
+    "desistir"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Do que você sentiria mais falta? Comenta: celular ou geladeira?"
+    }
+   ],
+   "emocao": "neutro",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "laboratorio",
+   "fala": "Do que você sentiria mais falta? Comenta: celular ou geladeira?",
+   "destaques": [
+    "celular",
+    "geladeira"
+   ]
+  }
+ ]
+}

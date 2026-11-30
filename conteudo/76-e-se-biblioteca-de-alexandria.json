@@ -1,0 +1,177 @@
+{
+ "id": "76-e-se-biblioteca-de-alexandria",
+ "ordem": 16,
+ "formato": "e-se",
+ "estilo": "aquarela",
+ "motor": "3d",
+ "perfil": "egito",
+ "titulo": "E se a Biblioteca de Alexandria nunca tivesse sumido?",
+ "titulo_youtube": "E se a Biblioteca de Alexandria ainda existisse?",
+ "titulo_curto": "E SE NUNCA SUMISSE?",
+ "thumb_texto": "TUDO PERDIDO?",
+ "descricao": "A Biblioteca de Alexandria não desapareceu num único dia: houve o incêndio de 48 a.C., na guerra de Júlio César, e um declínio de séculos. O que viria se ela tivesse continuado é hipótese e imaginação.",
+ "comentario_fixado": "Qual livro perdido você mais queria ler?",
+ "tags": [
+  "biblioteca de alexandria",
+  "egito antigo",
+  "historia alternativa",
+  "e se",
+  "curiosidades",
+  "historia"
+ ],
+ "elenco": {
+  "prot": "egipcio",
+  "f": [
+   "cidada",
+   "cidadao"
+  ]
+ },
+ "cenas": [
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Milhares de rolos estão sumindo, e você é quem cuida deles."
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "palacio",
+   "fala": "Milhares de rolos estão sumindo, e você é quem cuida deles.",
+   "destaques": [
+    "sumindo"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "prot",
+     "texto": "Se isso se perder, ninguém vai escrever de novo."
+    }
+   ],
+   "emocao": "preocupado",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "palacio",
+   "fala": "Se isso se perder, ninguém vai escrever de novo.",
+   "destaques": [
+    "perder"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Uma aprendiz chega correndo."
+    },
+    {
+     "quem": "f0",
+     "texto": "Há fogo perto do porto. Salvamos o quê primeiro?"
+    }
+   ],
+   "emocao": "surpreso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "palacio",
+   "fala": "Uma aprendiz chega correndo. Há fogo perto do porto. Salvamos o quê primeiro?",
+   "destaques": [
+    "fogo"
+   ],
+   "ano": "48 a.C."
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "O incêndio da guerra de César queimou livros, mas o fim veio devagar, ao longo de séculos."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "cidade-antiga",
+   "fala": "O incêndio da guerra de César queimou livros, mas o fim veio devagar, ao longo de séculos.",
+   "destaques": [
+    "devagar"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Um velho morador dá de ombros."
+    },
+    {
+     "quem": "f1",
+     "texto": "Sem dinheiro e sem cuidado, papel nenhum sobrevive."
+    }
+   ],
+   "emocao": "neutro",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "cidade-antiga",
+   "fala": "Um velho morador dá de ombros. Sem dinheiro e sem cuidado, papel nenhum sobrevive.",
+   "destaques": [
+    "cuidado"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Ali um sábio chamado Eratóstenes já tinha calculado o tamanho da Terra usando sombras."
+    }
+   ],
+   "emocao": "surpreso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "cidade-antiga",
+   "fala": "Ali um sábio chamado Eratóstenes já tinha calculado o tamanho da Terra usando sombras.",
+   "destaques": [
+    "sombras"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Imagine essas ideias copiadas e protegidas por mais mil anos. Talvez a ciência chegasse mais cedo. É só uma hipótese."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "palacio",
+   "fala": "Imagine essas ideias copiadas e protegidas por mais mil anos. Talvez a ciência chegasse mais cedo. É só uma hipótese.",
+   "destaques": [
+    "hipótese"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Você salvaria um único rolo. Sobre o quê? Comenta: remédios ou estrelas?"
+    }
+   ],
+   "emocao": "neutro",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "palacio",
+   "fala": "Você salvaria um único rolo. Sobre o quê? Comenta: remédios ou estrelas?",
+   "destaques": [
+    "remédios",
+    "estrelas"
+   ]
+  }
+ ]
+}

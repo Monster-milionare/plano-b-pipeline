@@ -1,0 +1,191 @@
+{
+ "id": "77-gladiador-contra-viking",
+ "ordem": 17,
+ "formato": "quem-venceria",
+ "estilo": "neon",
+ "motor": "3d",
+ "perfil": "roma",
+ "titulo": "Quem venceria: gladiador romano ou viking?",
+ "titulo_youtube": "Gladiador contra viking na arena: quem sai de pé?",
+ "titulo_curto": "GLADIADOR X VIKING",
+ "thumb_texto": "QUEM CAI?",
+ "descricao": "Um duelo imaginário. Os combates de gladiadores acabaram por volta do século cinco e a era viking começou no fim do século oito: eles nunca se enfrentaram. O vídeo compara armas e treino.",
+ "comentario_fixado": "A: gladiador. B: viking. Em quem você aposta?",
+ "tags": [
+  "gladiador",
+  "viking",
+  "quem venceria",
+  "roma antiga",
+  "historia",
+  "duelo"
+ ],
+ "votacao": {
+  "A": {
+   "rotulo": "A: gladiador",
+   "palavras": [
+    "a",
+    "gladiador"
+   ]
+  },
+  "B": {
+   "rotulo": "B: viking",
+   "palavras": [
+    "b",
+    "viking"
+   ]
+  }
+ },
+ "elenco": {
+  "prot": "gladiador",
+  "f": [
+   "viking"
+  ]
+ },
+ "cenas": [
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Um viking acabou de entrar na arena, e o gladiador é você."
+    }
+   ],
+   "emocao": "surpreso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "arena",
+   "fala": "Um viking acabou de entrar na arena, e o gladiador é você.",
+   "destaques": [
+    "viking"
+   ],
+   "hora": "dia"
+  },
+  {
+   "falas": [
+    {
+     "quem": "prot",
+     "texto": "Treinei anos para isso. Que venha o barbudo."
+    }
+   ],
+   "emocao": "neutro",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "arena",
+   "fala": "Treinei anos para isso. Que venha o barbudo.",
+   "destaques": [
+    "anos"
+   ],
+   "hora": "dia"
+  },
+  {
+   "falas": [
+    {
+     "quem": "f0",
+     "texto": "Eu aprendi a lutar no frio, remando e saqueando."
+    }
+   ],
+   "emocao": "neutro",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "arena",
+   "fala": "Eu aprendi a lutar no frio, remando e saqueando.",
+   "destaques": [
+    "frio"
+   ],
+   "hora": "dia"
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "O gladiador tem capacete, proteção no braço e treino diário em escola de luta."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "arena",
+   "fala": "O gladiador tem capacete, proteção no braço e treino diário em escola de luta.",
+   "destaques": [
+    "treino"
+   ],
+   "hora": "dia"
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "O viking traz escudo redondo de madeira, lança e machado, com mais alcance."
+    }
+   ],
+   "emocao": "misterioso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "arena",
+   "fala": "O viking traz escudo redondo de madeira, lança e machado, com mais alcance.",
+   "destaques": [
+    "alcance"
+   ],
+   "hora": "dia"
+  },
+  {
+   "falas": [
+    {
+     "quem": "prot",
+     "texto": "Se eu colar nele, o machado grande não ajuda."
+    }
+   ],
+   "emocao": "surpreso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "arena",
+   "fala": "Se eu colar nele, o machado grande não ajuda.",
+   "destaques": [
+    "colar"
+   ],
+   "hora": "entardecer"
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Detalhe: eles nunca se encontraram. Séculos separam os dois."
+    }
+   ],
+   "emocao": "surpreso",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "arena",
+   "fala": "Detalhe: eles nunca se encontraram. Séculos separam os dois.",
+   "destaques": [
+    "nunca"
+   ],
+   "hora": "entardecer"
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Minha aposta: na areia fechada, dá gladiador por pouco. Comenta A pra gladiador ou B pra viking."
+    }
+   ],
+   "emocao": "neutro",
+   "visuais": [
+    "cinematic scene"
+   ],
+   "amb": "arena",
+   "fala": "Minha aposta: na areia fechada, dá gladiador por pouco. Comenta A pra gladiador ou B pra viking.",
+   "destaques": [
+    "A",
+    "B"
+   ],
+   "hora": "entardecer"
+  }
+ ]
+}
