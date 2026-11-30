@@ -1,4 +1,4 @@
-# Supervisor geral - Plano B (30/11/2026 21:20 UTC)
+# Supervisor geral - Plano B (30/11/2026 21:24 UTC)
 
 ## Alertas
 
@@ -20,7 +20,7 @@
 
 | tema | videos | views/dia | peso |
 |---|---|---|---|
-| dino | 1 | 832 | 2.0 |
+| dino | 1 | 830 | 2.0 |
 | dumont | 2 | 326 | 1.519 |
 | futuro | 3 | 287 | 1.474 |
 | titanic | 1 | 274 | 1.237 |
@@ -30,7 +30,7 @@
 | dompedro | 1 | 252 | 1.191 |
 | cretaceo | 4 | 178 | 1.076 |
 | viking | 1 | 154 | 0.987 |
-| napoleao | 2 | 124 | 0.888 |
+| napoleao | 2 | 126 | 0.895 |
 | nasa | 5 | 134 | 0.884 |
 | holandes | 1 | 49 | 0.769 |
 | mongol | 1 | 47 | 0.765 |
@@ -51,9 +51,9 @@
 |---|---|---|---|
 | futuro | 3 | 287 | 1.474 |
 | debate | 1 | 355 | 1.405 |
-| e-se | 8 | 241 | 1.403 |
+| e-se | 8 | 241 | 1.404 |
 | quem-venceria | 1 | 318 | 1.329 |
 | pov3d | 1 | 214 | 1.112 |
 | voce-acorda | 6 | 138 | 0.898 |
-| escolha | 22 | 113 | 0.729 |
+| escolha | 22 | 113 | 0.728 |
 | pov | 2 | 31 | 0.596 |

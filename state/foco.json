@@ -1,12 +1,12 @@
 {
- "atualizado": "30/11/2026 21:20 UTC",
+ "atualizado": "30/11/2026 21:24 UTC",
  "tema_peso": {
   "ingles": 0.671,
   "cabral": 0.671,
   "dumont": 1.519,
   "apollo": 0.732,
   "roma": 1.229,
-  "napoleao": 0.888,
+  "napoleao": 0.895,
   "futuro": 1.474,
   "titanic": 1.237,
   "ciencia": 1.226,
@@ -27,12 +27,12 @@
   "generico": 0.76
  },
  "formato_peso": {
-  "e-se": 1.403,
+  "e-se": 1.404,
   "pov": 0.596,
   "voce-acorda": 0.898,
   "pov3d": 1.112,
   "debate": 1.405,
-  "escolha": 0.729,
+  "escolha": 0.728,
   "futuro": 1.474,
   "quem-venceria": 1.329
  },

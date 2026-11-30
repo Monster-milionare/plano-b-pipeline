@@ -1,13 +1,13 @@
 {
  "estilos": {
-  "epico": 0.662,
-  "sepia": 1.264,
+  "epico": 0.663,
+  "sepia": 1.263,
   "noir": 0.811,
-  "neon": 1.574,
-  "aquarela": 2.004
+  "neon": 1.573,
+  "aquarela": 2.001
  },
  "formatos": {
-  "e-se": 1.592,
+  "e-se": 1.593,
   "pov": 0.612,
   "voce-acorda": 1.0,
   "pov3d": 1.182,
@@ -18,7 +18,7 @@
   "quem-venceria": 1.433
  },
  "amostra": 51,
- "media_views_dia": 138.3,
- "atualizado": "2026-11-30T21:20+00:00",
+ "media_views_dia": 138.4,
+ "atualizado": "2026-11-30T21:23+00:00",
  "fonte_views": "api-chave"
 }
