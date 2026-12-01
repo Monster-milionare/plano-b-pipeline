@@ -1,5 +1,5 @@
 {
- "id": "50-cretaceo-asteroide",
+ "desativado": true, "id": "50-cretaceo-asteroide",
  "ordem": 136,
  "formato": "escolha",
  "estilo": "epico",
