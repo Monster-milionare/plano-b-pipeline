@@ -1,19 +1,19 @@
 {
- "data": "2026-12-01",
+ "data": "2026-12-02",
  "shorts": [
   {
    "slot": 0,
-   "id": "80-e-se-sem-eletricidade",
+   "id": "53c-nero-parte-2-a-casa-dourada",
    "motor": "3d",
-   "publicar_em": "2026-12-01T17:00:00Z"
+   "publicar_em": "2026-12-02T19:00:00Z"
   },
   {
    "slot": 1,
-   "id": "77-gladiador-contra-viking",
+   "id": "81-e-se-titanic-visse-o-iceberg-antes",
    "motor": "3d",
-   "publicar_em": "2026-12-01T23:10:00Z"
+   "publicar_em": "2026-12-03T00:10:00Z"
   }
  ],
  "longo": null,
- "gerado_em": "2026-12-01T04:44:53+00:00"
+ "gerado_em": "2026-12-02T05:43:08+00:00"
 }
