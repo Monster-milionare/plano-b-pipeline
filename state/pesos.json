@@ -1,24 +1,24 @@
 {
  "estilos": {
-  "epico": 0.705,
-  "sepia": 1.395,
-  "noir": 0.928,
-  "neon": 1.434,
-  "aquarela": 1.203
+  "epico": 0.731,
+  "sepia": 1.296,
+  "noir": 0.915,
+  "neon": 1.474,
+  "aquarela": 1.086
  },
  "formatos": {
-  "e-se": 1.329,
-  "pov": 0.943,
-  "voce-acorda": 1.041,
-  "pov3d": 1.211,
-  "debate": 1.57,
+  "e-se": 1.285,
+  "pov": 0.755,
+  "voce-acorda": 1.125,
+  "pov3d": 1.269,
+  "debate": 1.666,
   "longo": 0.4,
-  "escolha": 0.797,
-  "futuro": 1.599,
-  "quem-venceria": 1.449
+  "escolha": 0.813,
+  "futuro": 1.731,
+  "quem-venceria": 1.348
  },
- "amostra": 59,
- "media_views_dia": 130.9,
- "atualizado": "2026-12-04T01:56+00:00",
+ "amostra": 61,
+ "media_views_dia": 118.3,
+ "atualizado": "2026-12-05T08:56+00:00",
  "fonte_views": "api-chave"
 }

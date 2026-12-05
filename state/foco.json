@@ -1,45 +1,44 @@
 {
- "atualizado": "04/12/2026 01:56 UTC",
+ "atualizado": "05/12/2026 08:56 UTC",
  "tema_peso": {
-  "ingles": 0.671,
-  "cabral": 0.693,
-  "dumont": 1.601,
-  "apollo": 0.737,
-  "roma": 1.45,
-  "napoleao": 0.838,
-  "futuro": 1.262,
-  "titanic": 1.418,
-  "ciencia": 1.39,
-  "nasa": 0.931,
-  "internet": 1.259,
-  "cretaceo": 1.135,
-  "chernobyl": 0.548,
-  "viking": 1.013,
-  "dompedro": 1.233,
-  "peste": 0.697,
-  "holandes": 0.777,
-  "egito": 0.567,
-  "medieval": 0.617,
-  "samurai": 0.694,
-  "mongol": 0.718,
-  "joao": 0.719,
-  "dino": 1.228,
-  "generico": 0.719
+  "ingles": 0.672,
+  "cabral": 0.726,
+  "dumont": 1.723,
+  "apollo": 0.745,
+  "roma": 1.394,
+  "napoleao": 0.876,
+  "futuro": 1.364,
+  "titanic": 1.245,
+  "ciencia": 1.067,
+  "nasa": 1.003,
+  "internet": 1.325,
+  "cretaceo": 1.225,
+  "chernobyl": 0.565,
+  "viking": 1.051,
+  "dompedro": 1.296,
+  "peste": 0.7,
+  "holandes": 0.79,
+  "egito": 0.563,
+  "medieval": 0.611,
+  "samurai": 0.697,
+  "mongol": 0.724,
+  "joao": 0.725,
+  "dino": 1.29,
+  "generico": 0.725,
+  "tiradentes": 0.685
  },
  "formato_peso": {
-  "e-se": 1.193,
-  "pov": 0.88,
-  "voce-acorda": 0.948,
-  "pov3d": 1.147,
-  "debate": 1.464,
-  "escolha": 0.713,
-  "futuro": 1.45,
-  "quem-venceria": 1.326
+  "e-se": 1.158,
+  "pov": 0.715,
+  "voce-acorda": 1.026,
+  "pov3d": 1.201,
+  "debate": 1.553,
+  "escolha": 0.729,
+  "futuro": 1.572,
+  "quem-venceria": 1.241
  },
  "alertas": [
-  "Elenco suspeito em 72-berlim-noite-do-muro: perfil 'generico' sem perfil explicito no roteiro."
+  "2 pares de Shorts seguidos com o mesmo tema."
  ],
- "tarefas": [
-  "Definir 'perfil' explicito (ou criar perfil novo) em 72-berlim-noite-do-muro."
- ]
+ "tarefas": []
 }
