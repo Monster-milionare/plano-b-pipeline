@@ -67,7 +67,7 @@ def decidir(agora=None):
             continue
         if not eh_short(d["id"]):
             continue
-        if ultimo is None or t > ultimo:
+        if t <= agora and (ultimo is None or t > ultimo):   # so o que ja saiu (agendado no futuro nao bloqueia o atraso)
             ultimo = t
         if t.date() == agora.date():
             hoje += 1
