@@ -542,5 +542,13 @@
   "estilo": "neon",
   "formato": "futuro",
   "publicado_em": "2026-12-07T16:00:00Z"
+ },
+ {
+  "video_id": "m8IaTY12kcA",
+  "item_id": "74-gutenberg-o-credor-na-oficina",
+  "titulo": "Você é aprendiz de Gutenberg e o credor quer tomar a oficina. A ou B?",
+  "estilo": "sepia",
+  "formato": "escolha",
+  "publicado_em": "2026-12-07T21:10:00Z"
  }
 ]
