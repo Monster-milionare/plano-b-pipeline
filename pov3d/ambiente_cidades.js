@@ -68,7 +68,7 @@
     if (h === 'kabuto') {                // elmo de samurai com crescente dourado
       const cor = o.corChapeu || 0x1a1a22;
       mesh(new THREE.SphereGeometry(0.6, 18, 12, 0, Math.PI * 2, 0, Math.PI * 0.5), M(cor, {metalness: 0.3, roughness: 0.4}), 0, 0.08, 0, cab);
-      const aba = mesh(new THREE.CylinderGeometry(0.62, 0.82, 0.35, 18, 1, true), M(cor, {metalness: 0.3}), 0, -0.05, -0.08, cab); aba.material.side = THREE.DoubleSide;
+      const aba = mesh(new THREE.CylinderGeometry(0.62, 0.82, 0.35, 18, 1, true, 1.0, Math.PI * 2 - 2.0), M(cor, {metalness: 0.3}), 0, -0.05, -0.08, cab);   // so nuca e lados: a frente fica aberta pro rosto (07/12) aba.material.side = THREE.DoubleSide;
       for (const s of [-1, 1]) { const ch = mesh(new THREE.TorusGeometry(0.32, 0.04, 6, 14, Math.PI * 0.75), M(0xe8c14a, {metalness: 0.7, roughness: 0.25}), 0.16 * s, 0.62, 0.42, cab); ch.rotation.z = s > 0 ? -0.2 : Math.PI + 0.2; }
       mesh(new THREE.SphereGeometry(0.08, 8, 6), M(0xc8281e), 0, 0.42, 0.55, cab);
     }
