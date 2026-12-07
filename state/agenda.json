@@ -1,13 +1,19 @@
 {
- "data": "2026-12-06",
+ "data": "2026-12-07",
  "shorts": [
   {
-   "slot": 1,
-   "id": "84-e-se-pompeia-fugisse-no-primeiro-estrondo",
+   "slot": 0,
+   "id": "93-futuro-2100-dinossauros-de-volta",
    "motor": "3d",
-   "publicar_em": "2026-12-06T21:10:00Z"
+   "publicar_em": "2026-12-07T16:00:00Z"
+  },
+  {
+   "slot": 1,
+   "id": "74-gutenberg-o-credor-na-oficina",
+   "motor": "3d",
+   "publicar_em": "2026-12-07T21:10:00Z"
   }
  ],
  "longo": null,
- "gerado_em": "2026-12-06T21:54:49+00:00"
+ "gerado_em": "2026-12-07T13:26:19+00:00"
 }
