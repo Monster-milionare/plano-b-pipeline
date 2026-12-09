@@ -1,43 +1,43 @@
-# Placar do Plano B - 08/12/2026 11:48 UTC
+# Placar do Plano B - 09/12/2026 12:36 UTC
 
-Fonte das views: api-chave. Videos medidos (20h+ no ar): 67. Media geral: 115.0 views/dia (janela de 4 dias).
+Fonte das views: api-chave. Videos medidos (20h+ no ar): 70. Media geral: 128.6 views/dia (janela de 4 dias).
 
 
 ## Estilos de edicao
 
 | nome | videos | views/dia | peso |
 |---|---|---|---|
-| neon | 11 | 167.5 | 1.387 |
-| sepia | 9 | 161.5 | 1.331 |
-| aquarela | 5 | 118.4 | 1.022 |
-| noir | 13 | 102.9 | 0.909 |
-| epico | 29 | 85.4 | 0.76 |
+| neon | 12 | 196.1 | 1.45 |
+| noir | 14 | 157.2 | 1.195 |
+| sepia | 10 | 144.0 | 1.1 |
+| aquarela | 5 | 115.3 | 0.926 |
+| epico | 29 | 83.8 | 0.674 |
 
 ## Formatos
 
 | nome | videos | views/dia | peso |
 |---|---|---|---|
-| debate | 1 | 354.8 | 1.695 |
-| pov3d | 1 | 214.0 | 1.287 |
-| quem-venceria | 4 | 175.5 | 1.351 |
-| aconteceu | 1 | 173.4 | 1.169 |
-| futuro | 6 | 169.5 | 1.356 |
-| e-se | 12 | 148.7 | 1.252 |
-| voce-acorda | 6 | 138.1 | 1.151 |
-| escolha | 26 | 94.5 | 0.835 |
-| pov | 3 | 52.7 | 0.675 |
-| longo | 7 | 1.8 | 0.4 |
+| aconteceu | 2 | 526.3 | 2.5 |
+| debate | 1 | 354.8 | 1.586 |
+| futuro | 7 | 218.1 | 1.541 |
+| pov3d | 1 | 214.0 | 1.221 |
+| quem-venceria | 4 | 163.8 | 1.183 |
+| e-se | 12 | 140.9 | 1.082 |
+| voce-acorda | 6 | 138.1 | 1.055 |
+| escolha | 27 | 92.9 | 0.741 |
+| pov | 3 | 52.7 | 0.646 |
+| longo | 7 | 1.9 | 0.4 |
 
 ## Ultimos videos
 
 | video | estilo | formato | views |
 |---|---|---|---|
-| 2075: o dia em que ninguém mais sabe dirigir | neon | futuro | ? |
-| A guerra mais curta da história durou 38 MINUTOS | noir | aconteceu | ? |
-| Você é aprendiz de Gutenberg e o credor quer tomar a of | sepia | escolha | 8 |
-| Você acorda em 2100 e os dinossauros voltaram. A ou B? | neon | futuro | 666 |
-| E se Pompeia fugisse no primeiro estrondo? | noir | e-se | 333 |
-| Convidaram Einstein para ser PRESIDENTE de um país | sepia | aconteceu | 283 |
+| 2075: o dia em que ninguém mais sabe dirigir | neon | futuro | 1067 |
+| A guerra mais curta da história durou 38 MINUTOS | noir | aconteceu | 943 |
+| Você é aprendiz de Gutenberg e o credor quer tomar a of | sepia | escolha | 84 |
+| Você acorda em 2100 e os dinossauros voltaram. A ou B? | neon | futuro | 951 |
+| E se Pompeia fugisse no primeiro estrondo? | noir | e-se | 340 |
+| Convidaram Einstein para ser PRESIDENTE de um país | sepia | aconteceu | 292 |
 | E se o Brasil ainda tivesse imperador? | aquarela | e-se | 146 |
 | Quem venceria: Napoleão ou Gêngis Khan? | epico | quem-venceria | 458 |
 | Você acorda em 2120 e suas memórias estão à venda. A ou | noir | futuro | 38 |

@@ -1,4 +1,4 @@
-# Supervisor geral - Plano B (08/12/2026 11:48 UTC)
+# Supervisor geral - Plano B (09/12/2026 12:36 UTC)
 
 ## Alertas
 
@@ -10,49 +10,50 @@
 
 ## Estoque liberado (fila)
 
-- 2D: 0 | 3D: 11
-- Por tema: egito=2, mongol=2, roma=2, napoleao=1, nasa=1, viking=1, dompedro=1, generico=1
+- 2D: 0 | 3D: 12
+- Por tema: egito=2, dino=2, mongol=2, napoleao=1, nasa=1, titanic=1, viking=1, dompedro=1, roma=1
 
 ## Foco por tema (views/dia, peso 0.5-2.0)
 
 | tema | videos | views/dia | peso |
 |---|---|---|---|
-| dumont | 2 | 326 | 1.773 |
-| roma | 9 | 191 | 1.402 |
-| internet | 1 | 264 | 1.352 |
-| dino | 1 | 249 | 1.315 |
-| cretaceo | 4 | 178 | 1.261 |
-| titanic | 2 | 173 | 1.176 |
-| ciencia | 4 | 152 | 1.122 |
-| futuro | 7 | 147 | 1.117 |
-| dompedro | 2 | 154 | 1.101 |
-| viking | 1 | 154 | 1.067 |
-| nasa | 5 | 134 | 1.033 |
-| napoleao | 3 | 123 | 0.978 |
-| holandes | 1 | 50 | 0.795 |
-| apollo | 1 | 32 | 0.749 |
-| cabral | 3 | 72 | 0.739 |
-| joao | 1 | 24 | 0.728 |
-| generico | 1 | 23 | 0.727 |
-| mongol | 1 | 23 | 0.726 |
-| peste | 1 | 14 | 0.702 |
-| samurai | 1 | 12 | 0.698 |
-| tiradentes | 1 | 4 | 0.677 |
+| guerra-curta | 1 | 943 | 2.0 |
+| dino | 2 | 380 | 1.833 |
+| dumont | 2 | 326 | 1.644 |
+| internet | 1 | 264 | 1.282 |
+| roma | 9 | 182 | 1.228 |
+| cretaceo | 4 | 178 | 1.167 |
+| titanic | 2 | 173 | 1.107 |
+| viking | 1 | 154 | 1.026 |
+| futuro | 7 | 147 | 1.025 |
+| dompedro | 2 | 146 | 1.012 |
+| ciencia | 4 | 136 | 0.967 |
+| nasa | 5 | 134 | 0.957 |
+| napoleao | 3 | 108 | 0.853 |
+| holandes | 1 | 50 | 0.782 |
+| apollo | 1 | 32 | 0.74 |
+| joao | 1 | 24 | 0.722 |
+| generico | 1 | 23 | 0.721 |
+| mongol | 1 | 23 | 0.72 |
+| cabral | 3 | 72 | 0.705 |
+| peste | 1 | 14 | 0.698 |
+| samurai | 1 | 12 | 0.695 |
+| tiradentes | 1 | 4 | 0.676 |
 | ingles | 1 | 2 | 0.672 |
-| medieval | 2 | 30 | 0.616 |
-| chernobyl | 3 | 37 | 0.572 |
-| egito | 2 | 17 | 0.566 |
+| egito | 2 | 17 | 0.559 |
+| medieval | 3 | 37 | 0.555 |
+| chernobyl | 3 | 37 | 0.554 |
 
 ## Foco por formato
 
 | formato | videos | views/dia | peso |
 |---|---|---|---|
-| debate | 1 | 355 | 1.589 |
-| quem-venceria | 4 | 176 | 1.246 |
-| futuro | 6 | 170 | 1.242 |
-| pov3d | 1 | 214 | 1.223 |
-| e-se | 12 | 149 | 1.138 |
-| aconteceu | 1 | 173 | 1.118 |
-| voce-acorda | 6 | 138 | 1.058 |
-| escolha | 26 | 94 | 0.756 |
-| pov | 3 | 53 | 0.647 |
+| aconteceu | 2 | 526 | 2.0 |
+| debate | 1 | 355 | 1.495 |
+| futuro | 7 | 218 | 1.411 |
+| pov3d | 1 | 214 | 1.167 |
+| quem-venceria | 4 | 164 | 1.099 |
+| e-se | 12 | 141 | 0.99 |
+| voce-acorda | 6 | 138 | 0.976 |
+| escolha | 27 | 93 | 0.675 |
+| pov | 3 | 53 | 0.621 |
