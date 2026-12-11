@@ -10,7 +10,7 @@ import config
 
 
 # O cron do GitHub pula muito: com janela de 4 h varios videos ficavam sem Reel.
-JANELA_H = 10
+JANELA_H = 30
 
 
 def pendente():
