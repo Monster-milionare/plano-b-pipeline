@@ -1,4 +1,4 @@
-# Supervisor geral - Plano B (12/12/2026 15:31 UTC)
+# Supervisor geral - Plano B (13/12/2026 14:21 UTC)
 
 ## Alertas
 
@@ -10,51 +10,51 @@
 
 ## Estoque liberado (fila)
 
-- 2D: 0 | 3D: 11
-- Por tema: egito=2, mongol=2, napoleao=1, nasa=1, imperador-norton=1, viking=1, onoda=1, futuro=1, roma=1
+- 2D: 0 | 3D: 9
+- Por tema: egito=2, mongol=2, napoleao=1, nasa=1, imperador-norton=1, futuro=1, roma=1
 
 ## Foco por tema (views/dia, peso 0.5-2.0)
 
 | tema | videos | views/dia | peso |
 |---|---|---|---|
-| dompedro | 3 | 372 | 1.868 |
-| titanic | 3 | 323 | 1.674 |
-| dumont | 2 | 326 | 1.574 |
-| dino | 3 | 285 | 1.526 |
-| viking | 2 | 247 | 1.314 |
-| internet | 1 | 264 | 1.245 |
-| guerra-curta | 1 | 252 | 1.22 |
-| roma | 9 | 178 | 1.139 |
-| cretaceo | 4 | 178 | 1.116 |
-| futuro | 8 | 168 | 1.087 |
-| nasa | 5 | 134 | 0.917 |
-| ciencia | 4 | 127 | 0.89 |
-| napoleao | 3 | 105 | 0.816 |
-| golpe | 1 | 68 | 0.815 |
-| holandes | 1 | 50 | 0.775 |
-| apollo | 1 | 32 | 0.736 |
-| mongol | 1 | 24 | 0.719 |
-| joao | 1 | 24 | 0.719 |
-| generico | 1 | 24 | 0.718 |
-| peste | 1 | 14 | 0.696 |
-| samurai | 1 | 12 | 0.694 |
-| cabral | 3 | 73 | 0.687 |
+| dino | 4 | 489 | 2.0 |
+| dumont | 2 | 326 | 1.507 |
+| dompedro | 3 | 270 | 1.399 |
+| titanic | 3 | 252 | 1.332 |
+| roma | 10 | 216 | 1.28 |
+| internet | 1 | 264 | 1.209 |
+| guerra-curta | 1 | 251 | 1.183 |
+| viking | 2 | 206 | 1.135 |
+| cretaceo | 4 | 178 | 1.067 |
+| futuro | 8 | 166 | 1.021 |
+| nasa | 5 | 134 | 0.877 |
+| ciencia | 4 | 127 | 0.855 |
+| napoleao | 3 | 105 | 0.79 |
+| holandes | 1 | 50 | 0.768 |
+| golpe | 1 | 46 | 0.761 |
+| apollo | 1 | 32 | 0.731 |
+| mongol | 1 | 24 | 0.716 |
+| joao | 1 | 24 | 0.716 |
+| generico | 1 | 24 | 0.715 |
+| peste | 1 | 14 | 0.694 |
+| samurai | 1 | 12 | 0.692 |
 | tiradentes | 1 | 4 | 0.676 |
-| ingles | 1 | 2 | 0.672 |
-| egito | 2 | 17 | 0.556 |
-| medieval | 3 | 37 | 0.546 |
-| chernobyl | 3 | 37 | 0.545 |
+| ingles | 1 | 2 | 0.671 |
+| cabral | 3 | 73 | 0.669 |
+| egito | 2 | 17 | 0.553 |
+| chernobyl | 3 | 37 | 0.536 |
+| medieval | 3 | 37 | 0.536 |
 
 ## Foco por formato
 
 | formato | videos | views/dia | peso |
 |---|---|---|---|
-| futuro | 9 | 243 | 1.493 |
-| debate | 1 | 355 | 1.445 |
-| e-se | 14 | 201 | 1.283 |
-| quem-venceria | 5 | 203 | 1.241 |
-| pov3d | 1 | 214 | 1.137 |
-| voce-acorda | 6 | 138 | 0.932 |
-| aconteceu | 3 | 131 | 0.918 |
-| escolha | 27 | 93 | 0.639 |
-| pov | 3 | 53 | 0.608 |
+| futuro | 10 | 316 | 1.79 |
+| debate | 1 | 355 | 1.396 |
+| e-se | 15 | 199 | 1.203 |
+| pov3d | 1 | 214 | 1.107 |
+| quem-venceria | 5 | 184 | 1.099 |
+| voce-acorda | 6 | 138 | 0.889 |
+| aconteceu | 3 | 124 | 0.857 |
+| escolha | 27 | 93 | 0.603 |
+| pov | 3 | 53 | 0.595 |
