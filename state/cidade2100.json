@@ -1,0 +1,111 @@
+{
+  "serie": "cidade2100",
+  "atualizado": "2026-12-20",
+  "regra": "se ninguem votar, o Prefeito Robo decide e escolhe robo_escolhe",
+  "leis": [
+    {
+      "lei": 1,
+      "id": "141-cidade2100-lei-01-merenda-em-pilula",
+      "proposta": "trocar a merenda por pilula",
+      "video": null,
+      "status": "na fila",
+      "votos": {
+        "A": 0,
+        "B": 0
+      },
+      "resultado": null,
+      "parte2": null
+    },
+    {
+      "lei": 2,
+      "id": "142-cidade2100-lei-02-celular-no-cofre",
+      "proposta": "trancar os celulares da escola num cofre",
+      "video": null,
+      "status": "na fila",
+      "votos": {
+        "A": 0,
+        "B": 0
+      },
+      "resultado": null,
+      "parte2": null
+    },
+    {
+      "lei": 3,
+      "id": "143-cidade2100-lei-03-dinossauro-de-estimacao",
+      "proposta": "liberar dinossauro de estimacao",
+      "video": null,
+      "status": "na fila",
+      "votos": {
+        "A": 0,
+        "B": 0
+      },
+      "resultado": null,
+      "parte2": null
+    },
+    {
+      "lei": 4,
+      "id": "144-cidade2100-lei-04-robo-faz-a-licao",
+      "proposta": "o robo faz a licao de casa",
+      "video": null,
+      "status": "na fila",
+      "votos": {
+        "A": 0,
+        "B": 0
+      },
+      "resultado": null,
+      "parte2": null
+    },
+    {
+      "lei": 5,
+      "id": "145-cidade2100-lei-05-telas-desligam-as-nove",
+      "proposta": "desligar as telas as 21h",
+      "video": null,
+      "status": "na fila",
+      "votos": {
+        "A": 0,
+        "B": 0
+      },
+      "resultado": null,
+      "parte2": null
+    },
+    {
+      "lei": 6,
+      "id": "146-cidade2100-lei-06-escola-o-ano-inteiro",
+      "proposta": "escola o ano inteiro, 3h por dia",
+      "video": null,
+      "status": "na fila",
+      "votos": {
+        "A": 0,
+        "B": 0
+      },
+      "resultado": null,
+      "parte2": null
+    },
+    {
+      "lei": 7,
+      "id": "147-cidade2100-lei-07-proibido-andar",
+      "proposta": "proibir andar a pe",
+      "video": null,
+      "status": "na fila",
+      "votos": {
+        "A": 0,
+        "B": 0
+      },
+      "resultado": null,
+      "parte2": null
+    },
+    {
+      "lei": 8,
+      "id": "148-cidade2100-lei-08-mesada-em-minutos-de-jogo",
+      "proposta": "mesada em minutos de videogame",
+      "video": null,
+      "status": "na fila",
+      "votos": {
+        "A": 0,
+        "B": 0
+      },
+      "resultado": null,
+      "parte2": null
+    }
+  ]
+}
