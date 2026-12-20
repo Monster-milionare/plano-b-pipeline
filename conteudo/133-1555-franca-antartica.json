@@ -1,0 +1,177 @@
+{
+  "ordem": 4,
+  "formato": "escolha",
+  "motor": "3d",
+  "tema": "brasil1500",
+  "id": "133-1555-franca-antartica",
+  "estilo": "aquarela",
+  "titulo": "Você é soldado francês no Rio de Janeiro de 1555. A ou B?",
+  "titulo_youtube": "1555: franceses no Rio de Janeiro. Você se alia aos tamoios ou se vira sozinho? A ou B",
+  "titulo_curto": "FRANÇA NO RIO, 1555",
+  "thumb_texto": "ALIAR OU NÃO?",
+  "descricao": "Em 1555, franceses liderados por Nicolas Durand de Villegaignon fundaram a França Antártica na baía de Guanabara e se aliaram aos tamoios. Em 1560 os portugueses tomaram o forte francês. Dramatização baseada em fatos históricos. A mais votada vira o próximo vídeo.",
+  "comentario_fixado": "A: aliar-se aos tamoios. B: se virar sozinho. Qual a sua escolha?",
+  "tags": [
+    "franca antartica",
+    "rio de janeiro",
+    "1555",
+    "tamoios",
+    "voce decide",
+    "historia"
+  ],
+  "votacao": {
+    "A": {
+      "rotulo": "A: aliar-se aos tamoios",
+      "palavras": [
+        "a",
+        "aliar",
+        "tamoios"
+      ]
+    },
+    "B": {
+      "rotulo": "B: se virar sozinho",
+      "palavras": [
+        "b",
+        "virar",
+        "sozinho"
+      ]
+    }
+  },
+  "elenco": {
+    "prot": "soldado-frances",
+    "f": [
+      "nativo",
+      "nativo2"
+    ]
+  },
+  "cenas": [
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Rio de Janeiro, 1555. Você é soldado francês, e os portugueses nem sabem que você está aqui."
+        }
+      ],
+      "emocao": "misterioso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "campo",
+      "fala": "Rio de Janeiro, 1555. Você é soldado francês, e os portugueses nem sabem que você está aqui.",
+      "hora": "dia",
+      "destaques": [
+        "1555"
+      ],
+      "ano": "ANO 1555"
+    },
+    {
+      "falas": [
+        {
+          "quem": "f0",
+          "texto": "Nós conhecemos cada canto desta terra. Vocês, não."
+        }
+      ],
+      "emocao": "decidido",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "campo",
+      "fala": "Nós conhecemos cada canto desta terra. Vocês, não.",
+      "hora": "dia",
+      "destaques": [
+        "conhecemos"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "prot",
+          "texto": "Meu comandante quer uma colônia francesa. Mas eu mal sei pescar."
+        }
+      ],
+      "emocao": "preocupado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "campo",
+      "fala": "Meu comandante quer uma colônia francesa. Mas eu mal sei pescar.",
+      "hora": "dia",
+      "destaques": [
+        "colônia"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "f1",
+          "texto": "Se lutarmos juntos, os portugueses não passam."
+        }
+      ],
+      "emocao": "decidido",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "campo",
+      "fala": "Se lutarmos juntos, os portugueses não passam.",
+      "hora": "entardecer",
+      "destaques": [
+        "juntos"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Esses povos eram os tamoios, inimigos dos portugueses."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "campo",
+      "fala": "Esses povos eram os tamoios, inimigos dos portugueses.",
+      "hora": "entardecer",
+      "destaques": [
+        "tamoios"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Na história real, a aliança durou anos. Em 1560, os portugueses tomaram o forte francês."
+        }
+      ],
+      "emocao": "surpreso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "campo",
+      "fala": "Na história real, a aliança durou anos. Em 1560, os portugueses tomaram o forte francês.",
+      "hora": "noite",
+      "destaques": [
+        "1560"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "E você? Comenta A pra aliar-se aos tamoios, ou B pra se virar sozinho. A mais votada vira o próximo vídeo."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "campo",
+      "fala": "E você? Comenta A pra aliar-se aos tamoios, ou B pra se virar sozinho. A mais votada vira o próximo vídeo.",
+      "hora": "noite",
+      "destaques": [
+        "A",
+        "B"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "ordem": 5,
+  "formato": "escolha",
+  "motor": "3d",
+  "tema": "brasil1500",
+  "id": "134-1578-dom-sebastiao-alcacer-quibir",
+  "estilo": "epico",
+  "titulo": "Você é cavaleiro do rei Dom Sebastião em 1578. A ou B?",
+  "titulo_youtube": "1578: o rei quer atacar no calor do deserto. Você obedece ou tenta convencê-lo? A ou B",
+  "titulo_curto": "O REI QUE SUMIU",
+  "thumb_texto": "OBEDECER OU NÃO?",
+  "descricao": "Em 4 de agosto de 1578, o rei Dom Sebastião de Portugal, com 24 anos, atacou no Marrocos, na batalha de Alcácer-Quibir. Perdeu e nunca mais foi visto. Contam que, por séculos, muita gente esperou a sua volta, inclusive no Brasil. Dramatização baseada em fatos históricos. A mais votada vira o próximo vídeo.",
+  "comentario_fixado": "A: obedecer o rei. B: convencê-lo a esperar. Qual a sua escolha?",
+  "tags": [
+    "dom sebastiao",
+    "1578",
+    "alcacer-quibir",
+    "portugal",
+    "voce decide",
+    "historia"
+  ],
+  "votacao": {
+    "A": {
+      "rotulo": "A: obedecer o rei",
+      "palavras": [
+        "a",
+        "obedecer",
+        "rei"
+      ]
+    },
+    "B": {
+      "rotulo": "B: convencê-lo a esperar",
+      "palavras": [
+        "b",
+        "convencer",
+        "esperar"
+      ]
+    }
+  },
+  "elenco": {
+    "prot": "cavaleiro",
+    "f": [
+      "rei"
+    ]
+  },
+  "cenas": [
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "4 de agosto de 1578, no deserto do Marrocos. O rei de Portugal tem 24 anos e quer atacar já."
+        }
+      ],
+      "emocao": "preocupado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "deserto",
+      "fala": "4 de agosto de 1578, no deserto do Marrocos. O rei de Portugal tem 24 anos e quer atacar já.",
+      "hora": "dia",
+      "destaques": [
+        "24 anos"
+      ],
+      "ano": "ANO 1578"
+    },
+    {
+      "falas": [
+        {
+          "quem": "prot",
+          "texto": "Majestade, o exército está cansado."
+        }
+      ],
+      "emocao": "preocupado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "deserto",
+      "fala": "Majestade, o exército está cansado.",
+      "hora": "dia",
+      "destaques": [
+        "cansado"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "f0",
+          "texto": "Eu sou o rei. Hoje a gente ataca e volta herói."
+        }
+      ],
+      "emocao": "decidido",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "deserto",
+      "fala": "Eu sou o rei. Hoje a gente ataca e volta herói.",
+      "hora": "dia",
+      "destaques": [
+        "herói"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Do outro lado, um exército muito maior esperava sem pressa."
+        }
+      ],
+      "emocao": "misterioso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "deserto",
+      "fala": "Do outro lado, um exército muito maior esperava sem pressa.",
+      "hora": "entardecer",
+      "destaques": [
+        "maior"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "prot",
+          "texto": "Se eu insistir, perco a cabeça. Se eu calar, perco o exército."
+        }
+      ],
+      "emocao": "preocupado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "deserto",
+      "fala": "Se eu insistir, perco a cabeça. Se eu calar, perco o exército.",
+      "hora": "entardecer",
+      "destaques": [
+        "calar"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Na história real, o rei atacou, perdeu e nunca mais foi visto. Por séculos, muita gente esperou a sua volta."
+        }
+      ],
+      "emocao": "surpreso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "deserto",
+      "fala": "Na história real, o rei atacou, perdeu e nunca mais foi visto. Por séculos, muita gente esperou a sua volta.",
+      "hora": "noite",
+      "destaques": [
+        "nunca mais"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "E você? Comenta A pra obedecer o rei, ou B pra convencê-lo a esperar. A mais votada vira o próximo vídeo."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "deserto",
+      "fala": "E você? Comenta A pra obedecer o rei, ou B pra convencê-lo a esperar. A mais votada vira o próximo vídeo.",
+      "hora": "noite",
+      "destaques": [
+        "A",
+        "B"
+      ]
+    }
+  ]
+}

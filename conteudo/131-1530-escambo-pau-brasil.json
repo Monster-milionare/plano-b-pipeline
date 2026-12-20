@@ -1,0 +1,177 @@
+{
+  "ordem": 2,
+  "formato": "escolha",
+  "motor": "3d",
+  "tema": "brasil1500",
+  "id": "131-1530-escambo-pau-brasil",
+  "estilo": "sepia",
+  "titulo": "Você é português no Brasil de 1530 e te oferecem uma troca. A ou B?",
+  "titulo_youtube": "1530: um machado por toras de pau-brasil. Você aceita a troca ou desconfia? A ou B",
+  "titulo_curto": "PAU-BRASIL, 1530",
+  "thumb_texto": "ACEITAR OU NÃO?",
+  "descricao": "No começo da colonização, portugueses trocavam machados, facas e espelhos por toras de pau-brasil cortadas por povos indígenas do litoral. A madeira dava uma tinta vermelha muito cobiçada na Europa. Dramatização baseada em fatos históricos. A mais votada vira o próximo vídeo.",
+  "comentario_fixado": "A: aceitar a troca. B: desconfiar e esperar. Qual a sua escolha?",
+  "tags": [
+    "pau-brasil",
+    "escambo",
+    "1530",
+    "brasil colonia",
+    "voce decide",
+    "historia"
+  ],
+  "votacao": {
+    "A": {
+      "rotulo": "A: aceitar a troca",
+      "palavras": [
+        "a",
+        "aceitar",
+        "troca"
+      ]
+    },
+    "B": {
+      "rotulo": "B: desconfiar e esperar",
+      "palavras": [
+        "b",
+        "desconfiar",
+        "esperar"
+      ]
+    }
+  },
+  "elenco": {
+    "prot": "campones",
+    "f": [
+      "nativo",
+      "nativo2"
+    ]
+  },
+  "cenas": [
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Litoral do Brasil, 1530. Você chegou de Portugal com um machado nas mãos."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "campo",
+      "fala": "Litoral do Brasil, 1530. Você chegou de Portugal com um machado nas mãos.",
+      "hora": "dia",
+      "destaques": [
+        "machado"
+      ],
+      "ano": "ANO 1530"
+    },
+    {
+      "falas": [
+        {
+          "quem": "f0",
+          "texto": "Esse machado vale quantas toras de pau-brasil?"
+        }
+      ],
+      "emocao": "surpreso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "campo",
+      "fala": "Esse machado vale quantas toras de pau-brasil?",
+      "hora": "dia",
+      "destaques": [
+        "toras"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "prot",
+          "texto": "Uma tora? Duas? Eu nem sei o que vale uma floresta."
+        }
+      ],
+      "emocao": "preocupado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "campo",
+      "fala": "Uma tora? Duas? Eu nem sei o que vale uma floresta.",
+      "hora": "dia",
+      "destaques": [
+        "floresta"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "f1",
+          "texto": "Nós cortamos a madeira. Vocês levam pra longe. Quem ganha mais?"
+        }
+      ],
+      "emocao": "preocupado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "campo",
+      "fala": "Nós cortamos a madeira. Vocês levam pra longe. Quem ganha mais?",
+      "hora": "entardecer",
+      "destaques": [
+        "quem ganha"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "O pau-brasil dava uma tinta vermelha que enchia de cor os tecidos da Europa."
+        }
+      ],
+      "emocao": "misterioso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "campo",
+      "fala": "O pau-brasil dava uma tinta vermelha que enchia de cor os tecidos da Europa.",
+      "hora": "entardecer",
+      "destaques": [
+        "vermelha"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Na história real, machados e espelhos viraram toras. Mas a troca amigável não durou."
+        }
+      ],
+      "emocao": "surpreso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "campo",
+      "fala": "Na história real, machados e espelhos viraram toras. Mas a troca amigável não durou.",
+      "hora": "entardecer",
+      "destaques": [
+        "não durou"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "E você? Comenta A pra aceitar a troca, ou B pra desconfiar e esperar. A mais votada vira o próximo vídeo."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "campo",
+      "fala": "E você? Comenta A pra aceitar a troca, ou B pra desconfiar e esperar. A mais votada vira o próximo vídeo.",
+      "hora": "entardecer",
+      "destaques": [
+        "A",
+        "B"
+      ]
+    }
+  ]
+}

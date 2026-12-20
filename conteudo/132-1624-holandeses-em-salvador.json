@@ -1,0 +1,177 @@
+{
+  "ordem": 3,
+  "formato": "escolha",
+  "motor": "3d",
+  "tema": "brasil1500",
+  "id": "132-1624-holandeses-em-salvador",
+  "estilo": "noir",
+  "titulo": "Você mora em Salvador em 1624 e os holandeses chegaram. A ou B?",
+  "titulo_youtube": "1624: os holandeses tomaram Salvador. Você resiste ou foge? A ou B",
+  "titulo_curto": "SALVADOR, 1624",
+  "thumb_texto": "RESISTIR OU FUGIR?",
+  "descricao": "Em maio de 1624, a Companhia das Índias Ocidentais holandesa tomou Salvador, então capital da colônia, em um dia. Em 1625, uma grande esquadra luso-espanhola retomou a cidade. Dramatização baseada em fatos históricos. A mais votada vira o próximo vídeo.",
+  "comentario_fixado": "A: resistir na cidade. B: fugir e voltar com reforços. Qual a sua escolha?",
+  "tags": [
+    "salvador",
+    "1624",
+    "holandeses",
+    "brasil colonia",
+    "voce decide",
+    "historia"
+  ],
+  "votacao": {
+    "A": {
+      "rotulo": "A: resistir na cidade",
+      "palavras": [
+        "a",
+        "resistir",
+        "cidade"
+      ]
+    },
+    "B": {
+      "rotulo": "B: fugir e voltar com reforços",
+      "palavras": [
+        "b",
+        "fugir",
+        "reforcos"
+      ]
+    }
+  },
+  "elenco": {
+    "prot": "cidadao",
+    "f": [
+      "cidada",
+      "soldado-holandes"
+    ]
+  },
+  "cenas": [
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Maio de 1624, Salvador. Os holandeses chegaram, e você mora aqui."
+        }
+      ],
+      "emocao": "preocupado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-colonial",
+      "fala": "Maio de 1624, Salvador. Os holandeses chegaram, e você mora aqui.",
+      "hora": "dia",
+      "destaques": [
+        "holandeses"
+      ],
+      "ano": "ANO 1624"
+    },
+    {
+      "falas": [
+        {
+          "quem": "f0",
+          "texto": "Já tem gente fugindo da cidade com as panelas!"
+        }
+      ],
+      "emocao": "surpreso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-colonial",
+      "fala": "Já tem gente fugindo da cidade com as panelas!",
+      "hora": "dia",
+      "destaques": [
+        "fugindo"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "prot",
+          "texto": "E a minha casa? E a igreja? Eu não largo tudo assim."
+        }
+      ],
+      "emocao": "preocupado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-colonial",
+      "fala": "E a minha casa? E a igreja? Eu não largo tudo assim.",
+      "hora": "dia",
+      "destaques": [
+        "igreja"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "f1",
+          "texto": "Rendam-se! Queremos a cidade e o açúcar."
+        }
+      ],
+      "emocao": "decidido",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-colonial",
+      "fala": "Rendam-se! Queremos a cidade e o açúcar.",
+      "hora": "entardecer",
+      "destaques": [
+        "açúcar"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Salvador era a capital da colônia e o centro do açúcar."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-colonial",
+      "fala": "Salvador era a capital da colônia e o centro do açúcar.",
+      "hora": "entardecer",
+      "destaques": [
+        "capital"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Na história real, a cidade caiu em um dia. Um ano depois, uma frota gigante a retomou."
+        }
+      ],
+      "emocao": "surpreso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-colonial",
+      "fala": "Na história real, a cidade caiu em um dia. Um ano depois, uma frota gigante a retomou.",
+      "hora": "noite",
+      "destaques": [
+        "um ano depois"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "E você? Comenta A pra resistir na cidade, ou B pra fugir e voltar com reforços. A mais votada vira o próximo vídeo."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-colonial",
+      "fala": "E você? Comenta A pra resistir na cidade, ou B pra fugir e voltar com reforços. A mais votada vira o próximo vídeo.",
+      "hora": "noite",
+      "destaques": [
+        "A",
+        "B"
+      ]
+    }
+  ]
+}

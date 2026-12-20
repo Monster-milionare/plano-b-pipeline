@@ -1,0 +1,177 @@
+{
+  "ordem": 1,
+  "formato": "escolha",
+  "motor": "3d",
+  "tema": "brasil1500",
+  "id": "130-1500-terra-a-vista",
+  "estilo": "neon",
+  "titulo": "Você é marujo da frota de Cabral e gritaram terra. A ou B?",
+  "titulo_youtube": "1500: apareceu terra e tem gente na praia. Você desce ou fica no navio? A ou B",
+  "titulo_curto": "TERRA À VISTA, 1500",
+  "thumb_texto": "DESCER OU FICAR?",
+  "descricao": "Em 22 de abril de 1500 a frota de Pedro Álvares Cabral avistou o Brasil. Segundo a carta de Pero Vaz de Caminha, o oficial Nicolau Coelho foi à praia e trocou presentes com os nativos: um chapéu por um cocar. Dramatização baseada em fatos históricos. A mais votada vira o próximo vídeo.",
+  "comentario_fixado": "A: descer na praia. B: ficar no navio. Qual a sua escolha?",
+  "tags": [
+    "cabral",
+    "1500",
+    "descobrimento",
+    "brasil",
+    "voce decide",
+    "historia"
+  ],
+  "votacao": {
+    "A": {
+      "rotulo": "A: descer na praia",
+      "palavras": [
+        "a",
+        "descer",
+        "praia"
+      ]
+    },
+    "B": {
+      "rotulo": "B: ficar no navio",
+      "palavras": [
+        "b",
+        "ficar",
+        "navio"
+      ]
+    }
+  },
+  "elenco": {
+    "prot": "marujo",
+    "f": [
+      "marujo2",
+      "cabral"
+    ]
+  },
+  "cenas": [
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Abril de 1500. Gritaram terra! E você é marujo da frota."
+        }
+      ],
+      "emocao": "surpreso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "conves",
+      "fala": "Abril de 1500. Gritaram terra! E você é marujo da frota.",
+      "hora": "dia",
+      "destaques": [
+        "terra"
+      ],
+      "ano": "ANO 1500"
+    },
+    {
+      "falas": [
+        {
+          "quem": "f0",
+          "texto": "Tem fumaça na praia. Tem gente lá!"
+        }
+      ],
+      "emocao": "surpreso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "conves",
+      "fala": "Tem fumaça na praia. Tem gente lá!",
+      "hora": "dia",
+      "destaques": [
+        "gente"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "prot",
+          "texto": "Treze navios, e ninguém sabe se eles são amigos."
+        }
+      ],
+      "emocao": "preocupado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "conves",
+      "fala": "Treze navios, e ninguém sabe se eles são amigos.",
+      "hora": "dia",
+      "destaques": [
+        "amigos"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "f1",
+          "texto": "Mandem um barco à praia. Mas só um."
+        }
+      ],
+      "emocao": "decidido",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "conves",
+      "fala": "Mandem um barco à praia. Mas só um.",
+      "hora": "entardecer",
+      "destaques": [
+        "só um"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Na história real, o oficial Nicolau Coelho desceu e trocou um chapéu por um cocar de penas."
+        }
+      ],
+      "emocao": "misterioso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "conves",
+      "fala": "Na história real, o oficial Nicolau Coelho desceu e trocou um chapéu por um cocar de penas.",
+      "hora": "entardecer",
+      "destaques": [
+        "cocar"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "prot",
+          "texto": "E se ele não voltar? Eu devia estar naquele barco?"
+        }
+      ],
+      "emocao": "preocupado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "conves",
+      "fala": "E se ele não voltar? Eu devia estar naquele barco?",
+      "hora": "noite",
+      "destaques": [
+        "barco"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "E você? Comenta A pra descer na praia, ou B pra ficar no navio. A mais votada vira o próximo vídeo."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "conves",
+      "fala": "E você? Comenta A pra descer na praia, ou B pra ficar no navio. A mais votada vira o próximo vídeo.",
+      "hora": "noite",
+      "destaques": [
+        "A",
+        "B"
+      ]
+    }
+  ]
+}
