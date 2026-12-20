@@ -1,0 +1,192 @@
+{
+  "id": "147-cidade2100-lei-07-proibido-andar",
+  "ordem": 7,
+  "formato": "futuro",
+  "estilo": "noir",
+  "motor": "3d",
+  "perfil": "futuro",
+  "tema": "saude",
+  "titulo": "Cidade 2100: o Prefeito Robô proibiu andar a pé. A ou B?",
+  "titulo_youtube": "2100: o Robô PROIBIU andar a pé. Agora todo mundo vai de esteira. Você vota A ou B?",
+  "titulo_curto": "LEI Nº 7: ANDAR",
+  "thumb_texto": "PROIBIDO ANDAR?",
+  "descricao": "CIDADE 2100: no ano 2100, as leis da cidade são votadas por vocês nos comentários. Se ninguém votar, o Prefeito Robô decide sozinho, e ele sempre escolhe o pior. Proposta de lei nº 7: proibir andar a pé: todo mundo vai de esteira rolante. Fato: a Organização Mundial da Saúde recomenda que crianças se mexam pelo menos uma hora por dia. Ficção sobre o futuro.",
+  "comentario_fixado": "A: todo mundo na esteira. B: liberar as pernas. Se ninguém votar, o Prefeito Robô decide (e ele sempre escolhe o pior). A mais votada vira lei na Parte 2!",
+  "tags": [
+    "cidade 2100",
+    "futuro",
+    "2100",
+    "voce decide",
+    "prefeito robo",
+    "saude",
+    "esporte"
+  ],
+  "votacao": {
+    "A": {
+      "rotulo": "A: todo mundo na esteira",
+      "palavras": [
+        "a",
+        "esteira"
+      ]
+    },
+    "B": {
+      "rotulo": "B: liberar as pernas",
+      "palavras": [
+        "b",
+        "pernas",
+        "andar"
+      ]
+    }
+  },
+  "cidade2100": {
+    "lei": 7,
+    "proposta": "proibir andar a pé: todo mundo vai de esteira rolante",
+    "robo_escolhe": "A"
+  },
+  "elenco": {
+    "prot": "estudante",
+    "f": [
+      "robo",
+      "entregador"
+    ],
+    "amb": {
+      "laboratorio": [
+        "robo"
+      ],
+      "cidade-futuro": [
+        "entregador"
+      ]
+    },
+    "exato": true
+  },
+  "cenas": [
+    {
+      "falas": [
+        {
+          "quem": "prot",
+          "texto": "Proibido andar! Na Cidade 2100, agora todo mundo vai de esteira rolante."
+        }
+      ],
+      "emocao": "surpreso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "Proibido andar! Na Cidade 2100, agora todo mundo vai de esteira rolante.",
+      "hora": "dia",
+      "destaques": [
+        "Proibido andar"
+      ],
+      "ano": "ANO 2100"
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Ano 2100. Aqui, as leis da cidade são votadas por vocês, nos comentários."
+        }
+      ],
+      "emocao": "misterioso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "Ano 2100. Aqui, as leis da cidade são votadas por vocês, nos comentários.",
+      "hora": "dia",
+      "destaques": [
+        "vocês"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "f0",
+          "texto": "Andar cansa e atrasa. Na esteira, ninguém sua."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "laboratorio",
+      "fala": "Andar cansa e atrasa. Na esteira, ninguém sua.",
+      "hora": "dia",
+      "destaques": [
+        "ninguém sua"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "f1",
+          "texto": "Faz três semanas que eu não dou um passo. Acho que esqueci como corre."
+        }
+      ],
+      "emocao": "surpreso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "Faz três semanas que eu não dou um passo. Acho que esqueci como corre.",
+      "hora": "dia",
+      "destaques": [
+        "três semanas"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Fato: a Organização Mundial da Saúde recomenda que crianças se mexam pelo menos uma hora por dia."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "laboratorio",
+      "fala": "Fato: a Organização Mundial da Saúde recomenda que crianças se mexam pelo menos uma hora por dia.",
+      "hora": "dia",
+      "destaques": [
+        "uma hora por dia"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "A: todo mundo na esteira. B: liberar as pernas."
+        }
+      ],
+      "emocao": "preocupado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "A: todo mundo na esteira. B: liberar as pernas.",
+      "hora": "dia",
+      "destaques": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Comenta A ou B. Se ninguém votar, o Robô decide. E ele anda de rodinha."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "Comenta A ou B. Se ninguém votar, o Robô decide. E ele anda de rodinha.",
+      "hora": "dia",
+      "destaques": [
+        "rodinha"
+      ]
+    }
+  ]
+}

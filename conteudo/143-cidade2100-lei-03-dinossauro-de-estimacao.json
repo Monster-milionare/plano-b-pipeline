@@ -1,0 +1,194 @@
+{
+  "id": "143-cidade2100-lei-03-dinossauro-de-estimacao",
+  "ordem": 3,
+  "formato": "futuro",
+  "estilo": "epico",
+  "motor": "3d",
+  "perfil": "futuro",
+  "tema": "dino",
+  "titulo": "Cidade 2100: o Prefeito Robô liberou dinossauro de estimação. A ou B?",
+  "titulo_youtube": "2100: o Robô LIBEROU dinossauro de estimação e o vizinho comprou um T-REX. Você vota A ou B?",
+  "titulo_curto": "LEI Nº 3: DINOSSAURO",
+  "thumb_texto": "T-REX EM CASA?",
+  "descricao": "CIDADE 2100: no ano 2100, as leis da cidade são votadas por vocês nos comentários. Se ninguém votar, o Prefeito Robô decide sozinho, e ele sempre escolhe o pior. Proposta de lei nº 3: liberar dinossauro de estimação. Fato: cientistas já leram o DNA de mamutes, mas o DNA de dinossauro é antigo demais e não resistiu ao tempo. Ficção sobre o futuro.",
+  "comentario_fixado": "A: liberar dinossauro de estimação. B: proibir os dinossauros. Se ninguém votar, o Prefeito Robô decide (e ele sempre escolhe o pior). A mais votada vira lei na Parte 2!",
+  "tags": [
+    "cidade 2100",
+    "futuro",
+    "2100",
+    "voce decide",
+    "prefeito robo",
+    "dinossauro",
+    "t-rex",
+    "pet"
+  ],
+  "votacao": {
+    "A": {
+      "rotulo": "A: liberar dinossauro de estimação",
+      "palavras": [
+        "a",
+        "liberar",
+        "libera"
+      ]
+    },
+    "B": {
+      "rotulo": "B: proibir os dinossauros",
+      "palavras": [
+        "b",
+        "proibir",
+        "proibe"
+      ]
+    }
+  },
+  "cidade2100": {
+    "lei": 3,
+    "proposta": "liberar dinossauro de estimação",
+    "robo_escolhe": "A"
+  },
+  "elenco": {
+    "prot": "estudante",
+    "f": [
+      "robo",
+      "dino"
+    ],
+    "amb": {
+      "laboratorio": [
+        "robo"
+      ],
+      "cidade-futuro": [
+        "dino"
+      ]
+    },
+    "exato": true
+  },
+  "cenas": [
+    {
+      "falas": [
+        {
+          "quem": "prot",
+          "texto": "O Prefeito Robô liberou dinossauro de estimação. O vizinho já comprou um T-rex!"
+        }
+      ],
+      "emocao": "surpreso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "O Prefeito Robô liberou dinossauro de estimação. O vizinho já comprou um T-rex!",
+      "hora": "dia",
+      "destaques": [
+        "T-rex"
+      ],
+      "ano": "ANO 2100"
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Ano 2100. Na Cidade 2100, toda lei é votada por vocês, nos comentários."
+        }
+      ],
+      "emocao": "misterioso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "Ano 2100. Na Cidade 2100, toda lei é votada por vocês, nos comentários.",
+      "hora": "dia",
+      "destaques": [
+        "vocês"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "f0",
+          "texto": "Filhote de T-rex é fofo até os seis meses. Depois, eu não garanto nada."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "laboratorio",
+      "fala": "Filhote de T-rex é fofo até os seis meses. Depois, eu não garanto nada.",
+      "hora": "dia",
+      "destaques": [
+        "não garanto"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "prot",
+          "texto": "Ele já comeu o portão. E agora está olhando pro meu cachorro."
+        }
+      ],
+      "emocao": "preocupado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "Ele já comeu o portão. E agora está olhando pro meu cachorro.",
+      "hora": "dia",
+      "destaques": [
+        "portão"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Fato: cientistas já leram o DNA de mamutes. Mas o de dinossauro é velho demais e não sobrou."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "laboratorio",
+      "fala": "Fato: cientistas já leram o DNA de mamutes. Mas o de dinossauro é velho demais e não sobrou.",
+      "hora": "dia",
+      "destaques": [
+        "mamutes"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "A: liberar dinossauro de estimação. B: proibir antes que alguém vire lanche."
+        }
+      ],
+      "emocao": "preocupado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "A: liberar dinossauro de estimação. B: proibir antes que alguém vire lanche.",
+      "hora": "dia",
+      "destaques": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Comenta A ou B. Se ninguém votar, o Robô decide. E ele já encomendou três."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "Comenta A ou B. Se ninguém votar, o Robô decide. E ele já encomendou três.",
+      "hora": "dia",
+      "destaques": [
+        "encomendou três"
+      ]
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "ordem": 5,
+  "ordem": 64,
   "formato": "escolha",
   "motor": "3d",
   "tema": "brasil1500",
@@ -67,7 +67,7 @@
       "falas": [
         {
           "quem": "prot",
-          "texto": "Majestade, o exército está cansado."
+          "texto": "Majestade, o exército está cansado e o calor é de matar."
         }
       ],
       "emocao": "preocupado",
@@ -75,10 +75,10 @@
         "cinematic scene"
       ],
       "amb": "deserto",
-      "fala": "Majestade, o exército está cansado.",
+      "fala": "Majestade, o exército está cansado e o calor é de matar.",
       "hora": "dia",
       "destaques": [
-        "cansado"
+        "calor"
       ]
     },
     {

@@ -1,0 +1,194 @@
+{
+  "id": "145-cidade2100-lei-05-telas-desligam-as-nove",
+  "ordem": 5,
+  "formato": "futuro",
+  "estilo": "sepia",
+  "motor": "3d",
+  "perfil": "futuro",
+  "tema": "sono",
+  "titulo": "Cidade 2100: o Prefeito Robô quer desligar todas as telas às nove da noite. A ou B?",
+  "titulo_youtube": "2100: o Robô vai DESLIGAR celular, TV e videogame às 21h. Você vota A ou B?",
+  "titulo_curto": "LEI Nº 5: TELAS",
+  "thumb_texto": "APAGA TUDO?",
+  "descricao": "CIDADE 2100: no ano 2100, as leis da cidade são votadas por vocês nos comentários. Se ninguém votar, o Prefeito Robô decide sozinho, e ele sempre escolhe o pior. Proposta de lei nº 5: desligar todas as telas da cidade às nove da noite. Fato: médicos recomendam de 9 a 11 horas de sono para crianças de 6 a 13 anos. Ficção sobre o futuro.",
+  "comentario_fixado": "A: desligar tudo às nove. B: cada casa escolhe a sua hora. Se ninguém votar, o Prefeito Robô decide (e ele sempre escolhe o pior). A mais votada vira lei na Parte 2!",
+  "tags": [
+    "cidade 2100",
+    "futuro",
+    "2100",
+    "voce decide",
+    "prefeito robo",
+    "sono",
+    "celular",
+    "videogame"
+  ],
+  "votacao": {
+    "A": {
+      "rotulo": "A: desligar tudo às nove",
+      "palavras": [
+        "a",
+        "desligar",
+        "nove"
+      ]
+    },
+    "B": {
+      "rotulo": "B: cada casa escolhe a sua hora",
+      "palavras": [
+        "b",
+        "cada",
+        "casa"
+      ]
+    }
+  },
+  "cidade2100": {
+    "lei": 5,
+    "proposta": "desligar todas as telas da cidade às nove da noite",
+    "robo_escolhe": "A"
+  },
+  "elenco": {
+    "prot": "estudante",
+    "f": [
+      "robo",
+      "cidada-futuro"
+    ],
+    "amb": {
+      "laboratorio": [
+        "robo"
+      ],
+      "cidade-futuro": [
+        "cidada-futuro"
+      ]
+    },
+    "exato": true
+  },
+  "cenas": [
+    {
+      "falas": [
+        {
+          "quem": "prot",
+          "texto": "O Prefeito Robô quer desligar todas as telas da cidade às nove da noite!"
+        }
+      ],
+      "emocao": "surpreso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "O Prefeito Robô quer desligar todas as telas da cidade às nove da noite!",
+      "hora": "noite",
+      "destaques": [
+        "nove da noite"
+      ],
+      "ano": "ANO 2100"
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Ano 2100. Na Cidade 2100, quem decide as leis são vocês, nos comentários."
+        }
+      ],
+      "emocao": "misterioso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "Ano 2100. Na Cidade 2100, quem decide as leis são vocês, nos comentários.",
+      "hora": "noite",
+      "destaques": [
+        "vocês"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "f0",
+          "texto": "Às nove, apago celular, TV e videogame. Às nove e um, todo mundo dorme."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "laboratorio",
+      "fala": "Às nove, apago celular, TV e videogame. Às nove e um, todo mundo dorme.",
+      "hora": "noite",
+      "destaques": [
+        "todo mundo dorme"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "f1",
+          "texto": "Finalmente alguém pra me ajudar!"
+        }
+      ],
+      "emocao": "feliz",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "Finalmente alguém pra me ajudar!",
+      "hora": "noite",
+      "destaques": [
+        "ajudar"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Fato: médicos recomendam de 9 a 11 horas de sono pra quem tem de 6 a 13 anos."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "laboratorio",
+      "fala": "Fato: médicos recomendam de 9 a 11 horas de sono pra quem tem de 6 a 13 anos.",
+      "hora": "noite",
+      "destaques": [
+        "11 horas"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "A: desligar tudo às nove. B: cada casa escolhe a sua hora."
+        }
+      ],
+      "emocao": "preocupado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "A: desligar tudo às nove. B: cada casa escolhe a sua hora.",
+      "hora": "noite",
+      "destaques": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Comenta A ou B. Se ninguém votar, o Robô decide. E ele não dorme nunca."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "Comenta A ou B. Se ninguém votar, o Robô decide. E ele não dorme nunca.",
+      "hora": "noite",
+      "destaques": [
+        "não dorme"
+      ]
+    }
+  ]
+}

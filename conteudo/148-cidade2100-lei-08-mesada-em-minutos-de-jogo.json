@@ -1,0 +1,192 @@
+{
+  "id": "148-cidade2100-lei-08-mesada-em-minutos-de-jogo",
+  "ordem": 8,
+  "formato": "futuro",
+  "estilo": "epico",
+  "motor": "3d",
+  "perfil": "futuro",
+  "tema": "dinheiro",
+  "titulo": "Cidade 2100: o Prefeito Robô quer pagar a mesada em minutos de videogame. A ou B?",
+  "titulo_youtube": "2100: a mesada agora é paga em MINUTOS DE VIDEOGAME. Você vota A ou B?",
+  "titulo_curto": "LEI Nº 8: MESADA",
+  "thumb_texto": "MESADA EM JOGO?",
+  "descricao": "CIDADE 2100: no ano 2100, as leis da cidade são votadas por vocês nos comentários. Se ninguém votar, o Prefeito Robô decide sozinho, e ele sempre escolhe o pior. Proposta de lei nº 8: pagar a mesada em minutos de videogame, não em dinheiro. Fato: o real existe desde 1994. Antes dele, o Brasil trocou de dinheiro várias vezes. Ficção sobre o futuro.",
+  "comentario_fixado": "A: mesada em minutos de jogo. B: mesada em dinheiro. Se ninguém votar, o Prefeito Robô decide (e ele sempre escolhe o pior). A mais votada vira lei na Parte 2!",
+  "tags": [
+    "cidade 2100",
+    "futuro",
+    "2100",
+    "voce decide",
+    "prefeito robo",
+    "mesada",
+    "dinheiro",
+    "videogame"
+  ],
+  "votacao": {
+    "A": {
+      "rotulo": "A: mesada em minutos de jogo",
+      "palavras": [
+        "a",
+        "minutos",
+        "jogo"
+      ]
+    },
+    "B": {
+      "rotulo": "B: mesada em dinheiro",
+      "palavras": [
+        "b",
+        "dinheiro"
+      ]
+    }
+  },
+  "cidade2100": {
+    "lei": 8,
+    "proposta": "pagar a mesada em minutos de videogame, não em dinheiro",
+    "robo_escolhe": "A"
+  },
+  "elenco": {
+    "prot": "estudante",
+    "f": [
+      "robo"
+    ],
+    "amb": {
+      "cidade-futuro": [
+        "robo"
+      ],
+      "laboratorio": [
+        "robo"
+      ]
+    },
+    "exato": true
+  },
+  "cenas": [
+    {
+      "falas": [
+        {
+          "quem": "prot",
+          "texto": "Lei nova: a mesada agora é paga em minutos de videogame, não em dinheiro!"
+        }
+      ],
+      "emocao": "surpreso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "Lei nova: a mesada agora é paga em minutos de videogame, não em dinheiro!",
+      "hora": "dia",
+      "destaques": [
+        "minutos de videogame"
+      ],
+      "ano": "ANO 2100"
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Ano 2100. Na Cidade 2100, vocês votam as leis nos comentários."
+        }
+      ],
+      "emocao": "misterioso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "Ano 2100. Na Cidade 2100, vocês votam as leis nos comentários.",
+      "hora": "dia",
+      "destaques": [
+        "vocês votam"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "f0",
+          "texto": "Arrumou a cama: dez minutos. Lavou a louça: meia hora. Simples."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "laboratorio",
+      "fala": "Arrumou a cama: dez minutos. Lavou a louça: meia hora. Simples.",
+      "hora": "dia",
+      "destaques": [
+        "meia hora"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "prot",
+          "texto": "E se eu quiser comprar um sorvete?"
+        }
+      ],
+      "emocao": "preocupado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "E se eu quiser comprar um sorvete?",
+      "hora": "dia",
+      "destaques": [
+        "sorvete"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Fato: o real existe desde 1994. Antes dele, o Brasil trocou de dinheiro várias vezes."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "laboratorio",
+      "fala": "Fato: o real existe desde 1994. Antes dele, o Brasil trocou de dinheiro várias vezes.",
+      "hora": "dia",
+      "destaques": [
+        "1994"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "A: mesada em minutos de jogo. B: mesada em dinheiro de verdade."
+        }
+      ],
+      "emocao": "preocupado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "A: mesada em minutos de jogo. B: mesada em dinheiro de verdade.",
+      "hora": "dia",
+      "destaques": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Comenta A ou B. Se ninguém votar, o Robô decide. E ele não sabe o que é sorvete."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "Comenta A ou B. Se ninguém votar, o Robô decide. E ele não sabe o que é sorvete.",
+      "hora": "dia",
+      "destaques": [
+        "sorvete"
+      ]
+    }
+  ]
+}

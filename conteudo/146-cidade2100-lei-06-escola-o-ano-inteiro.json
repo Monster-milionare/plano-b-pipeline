@@ -1,0 +1,192 @@
+{
+  "id": "146-cidade2100-lei-06-escola-o-ano-inteiro",
+  "ordem": 6,
+  "formato": "futuro",
+  "estilo": "neon",
+  "motor": "3d",
+  "perfil": "futuro",
+  "tema": "escola",
+  "titulo": "Cidade 2100: o Prefeito Robô quer acabar com as férias. A ou B?",
+  "titulo_youtube": "2100: o Robô quer ACABAR com as férias. Escola o ano todo, só 3 horas por dia. Você vota A ou B?",
+  "titulo_curto": "LEI Nº 6: FÉRIAS",
+  "thumb_texto": "SEM FÉRIAS?",
+  "descricao": "CIDADE 2100: no ano 2100, as leis da cidade são votadas por vocês nos comentários. Se ninguém votar, o Prefeito Robô decide sozinho, e ele sempre escolhe o pior. Proposta de lei nº 6: escola o ano inteiro, mas só três horas por dia. Fato: no Brasil, a lei pede pelo menos 200 dias de aula por ano. Ficção sobre o futuro.",
+  "comentario_fixado": "A: escola o ano todo, 3 horas por dia. B: manter as férias. Se ninguém votar, o Prefeito Robô decide (e ele sempre escolhe o pior). A mais votada vira lei na Parte 2!",
+  "tags": [
+    "cidade 2100",
+    "futuro",
+    "2100",
+    "voce decide",
+    "prefeito robo",
+    "ferias",
+    "escola"
+  ],
+  "votacao": {
+    "A": {
+      "rotulo": "A: escola o ano todo, 3 horas por dia",
+      "palavras": [
+        "a",
+        "ano",
+        "todo"
+      ]
+    },
+    "B": {
+      "rotulo": "B: manter as férias",
+      "palavras": [
+        "b",
+        "ferias",
+        "manter"
+      ]
+    }
+  },
+  "cidade2100": {
+    "lei": 6,
+    "proposta": "escola o ano inteiro, mas só três horas por dia",
+    "robo_escolhe": "A"
+  },
+  "elenco": {
+    "prot": "estudante",
+    "f": [
+      "robo"
+    ],
+    "amb": {
+      "cidade-futuro": [
+        "robo"
+      ],
+      "laboratorio": [
+        "robo"
+      ]
+    },
+    "exato": true
+  },
+  "cenas": [
+    {
+      "falas": [
+        {
+          "quem": "prot",
+          "texto": "Lei nova: acabaram as férias. Escola o ano inteiro, mas só três horas por dia!"
+        }
+      ],
+      "emocao": "surpreso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "Lei nova: acabaram as férias. Escola o ano inteiro, mas só três horas por dia!",
+      "hora": "dia",
+      "destaques": [
+        "acabaram as férias"
+      ],
+      "ano": "ANO 2100"
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Ano 2100. Na Cidade 2100, toda lei passa pelo voto de vocês, nos comentários."
+        }
+      ],
+      "emocao": "misterioso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "Ano 2100. Na Cidade 2100, toda lei passa pelo voto de vocês, nos comentários.",
+      "hora": "dia",
+      "destaques": [
+        "voto"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "f0",
+          "texto": "Três horas por dia, trezentos e sessenta e cinco dias. A conta fecha."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "laboratorio",
+      "fala": "Três horas por dia, trezentos e sessenta e cinco dias. A conta fecha.",
+      "hora": "dia",
+      "destaques": [
+        "a conta fecha"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "prot",
+          "texto": "E o Natal? E a viagem? E o dia de não fazer nada?"
+        }
+      ],
+      "emocao": "preocupado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "E o Natal? E a viagem? E o dia de não fazer nada?",
+      "hora": "dia",
+      "destaques": [
+        "Natal"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Fato: no Brasil, a lei pede pelo menos 200 dias de aula por ano."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "laboratorio",
+      "fala": "Fato: no Brasil, a lei pede pelo menos 200 dias de aula por ano.",
+      "hora": "dia",
+      "destaques": [
+        "200 dias"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "A: escola o ano todo, três horas por dia. B: manter as férias."
+        }
+      ],
+      "emocao": "preocupado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "A: escola o ano todo, três horas por dia. B: manter as férias.",
+      "hora": "dia",
+      "destaques": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Comenta A ou B. Se ninguém votar, o Robô decide. E robô não tira férias."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "Comenta A ou B. Se ninguém votar, o Robô decide. E robô não tira férias.",
+      "hora": "dia",
+      "destaques": [
+        "não tira férias"
+      ]
+    }
+  ]
+}

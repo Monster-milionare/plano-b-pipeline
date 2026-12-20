@@ -1,0 +1,193 @@
+{
+  "id": "141-cidade2100-lei-01-merenda-em-pilula",
+  "ordem": 1,
+  "formato": "futuro",
+  "estilo": "neon",
+  "motor": "3d",
+  "perfil": "futuro",
+  "tema": "comida",
+  "titulo": "Cidade 2100: o Prefeito Robô quer trocar a merenda por pílula. A ou B?",
+  "titulo_youtube": "2100: o Prefeito Robô quer trocar a MERENDA por PÍLULA. Você vota A ou B?",
+  "titulo_curto": "LEI Nº 1: MERENDA",
+  "thumb_texto": "SEM SOBREMESA?",
+  "descricao": "CIDADE 2100: no ano 2100, as leis da cidade são votadas por vocês nos comentários. Se ninguém votar, o Prefeito Robô decide sozinho, e ele sempre escolhe o pior. Proposta de lei nº 1: trocar a merenda da escola por uma pílula. Fato: astronautas já comem comida desidratada e em saquinho. Ficção sobre o futuro.",
+  "comentario_fixado": "A: merenda em pílula. B: merenda de verdade. Se ninguém votar, o Prefeito Robô decide (e ele sempre escolhe o pior). A mais votada vira lei na Parte 2!",
+  "tags": [
+    "cidade 2100",
+    "futuro",
+    "2100",
+    "voce decide",
+    "prefeito robo",
+    "merenda",
+    "escola",
+    "comida"
+  ],
+  "votacao": {
+    "A": {
+      "rotulo": "A: merenda em pílula",
+      "palavras": [
+        "a",
+        "pilula",
+        "aprovar"
+      ]
+    },
+    "B": {
+      "rotulo": "B: merenda de verdade",
+      "palavras": [
+        "b",
+        "merenda",
+        "verdade"
+      ]
+    }
+  },
+  "cidade2100": {
+    "lei": 1,
+    "proposta": "trocar a merenda da escola por uma pílula",
+    "robo_escolhe": "A"
+  },
+  "elenco": {
+    "prot": "estudante",
+    "f": [
+      "robo"
+    ],
+    "amb": {
+      "cidade-futuro": [
+        "robo"
+      ],
+      "laboratorio": [
+        "robo"
+      ]
+    },
+    "exato": true
+  },
+  "cenas": [
+    {
+      "falas": [
+        {
+          "quem": "prot",
+          "texto": "O Prefeito Robô quer trocar a merenda da escola por uma pílula!"
+        }
+      ],
+      "emocao": "surpreso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "O Prefeito Robô quer trocar a merenda da escola por uma pílula!",
+      "hora": "dia",
+      "destaques": [
+        "pílula"
+      ],
+      "ano": "ANO 2100"
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Ano 2100. Na Cidade 2100, toda lei nova é votada por vocês, nos comentários."
+        }
+      ],
+      "emocao": "misterioso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "Ano 2100. Na Cidade 2100, toda lei nova é votada por vocês, nos comentários.",
+      "hora": "dia",
+      "destaques": [
+        "votada por vocês"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "f0",
+          "texto": "Uma pílula tem todos os nutrientes. Sem prato, sem fila, sem sobremesa."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "laboratorio",
+      "fala": "Uma pílula tem todos os nutrientes. Sem prato, sem fila, sem sobremesa.",
+      "hora": "dia",
+      "destaques": [
+        "sem sobremesa"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "prot",
+          "texto": "Sem sobremesa?! Isso devia ser proibido!"
+        }
+      ],
+      "emocao": "surpreso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "Sem sobremesa?! Isso devia ser proibido!",
+      "hora": "dia",
+      "destaques": [
+        "proibido"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Fato: astronautas já comem comida em pó e em saquinho. E muitos contam que sentem falta de comida de verdade."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "laboratorio",
+      "fala": "Fato: astronautas já comem comida em pó e em saquinho. E muitos contam que sentem falta de comida de verdade.",
+      "hora": "dia",
+      "destaques": [
+        "astronautas"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "A: aprovar a merenda em pílula. B: manter a merenda de verdade."
+        }
+      ],
+      "emocao": "preocupado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "A: aprovar a merenda em pílula. B: manter a merenda de verdade.",
+      "hora": "dia",
+      "destaques": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Comenta A ou B. Se ninguém votar, o Robô decide sozinho. E ele sempre escolhe o pior."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "Comenta A ou B. Se ninguém votar, o Robô decide sozinho. E ele sempre escolhe o pior.",
+      "hora": "dia",
+      "destaques": [
+        "o Robô decide"
+      ]
+    }
+  ]
+}

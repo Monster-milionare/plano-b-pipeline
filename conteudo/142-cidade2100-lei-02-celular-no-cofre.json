@@ -1,0 +1,192 @@
+{
+  "id": "142-cidade2100-lei-02-celular-no-cofre",
+  "ordem": 2,
+  "formato": "futuro",
+  "estilo": "noir",
+  "motor": "3d",
+  "perfil": "futuro",
+  "tema": "celular",
+  "titulo": "Cidade 2100: o Prefeito Robô quer trancar todo celular da escola num cofre. A ou B?",
+  "titulo_youtube": "2100: o Robô vai TRANCAR o seu celular num cofre até a saída. Você vota A ou B?",
+  "titulo_curto": "LEI Nº 2: CELULAR",
+  "thumb_texto": "NO COFRE?",
+  "descricao": "CIDADE 2100: no ano 2100, as leis da cidade são votadas por vocês nos comentários. Se ninguém votar, o Prefeito Robô decide sozinho, e ele sempre escolhe o pior. Proposta de lei nº 2: trancar os celulares da escola num cofre até a saída. Fato: em 2025 o Brasil aprovou uma lei que limita o uso do celular nas escolas. Ficção sobre o futuro.",
+  "comentario_fixado": "A: trancar os celulares. B: liberar os celulares. Se ninguém votar, o Prefeito Robô decide (e ele sempre escolhe o pior). A mais votada vira lei na Parte 2!",
+  "tags": [
+    "cidade 2100",
+    "futuro",
+    "2100",
+    "voce decide",
+    "prefeito robo",
+    "celular",
+    "escola"
+  ],
+  "votacao": {
+    "A": {
+      "rotulo": "A: trancar os celulares",
+      "palavras": [
+        "a",
+        "trancar",
+        "cofre"
+      ]
+    },
+    "B": {
+      "rotulo": "B: liberar os celulares",
+      "palavras": [
+        "b",
+        "liberar",
+        "libera"
+      ]
+    }
+  },
+  "cidade2100": {
+    "lei": 2,
+    "proposta": "trancar os celulares da escola num cofre até a saída",
+    "robo_escolhe": "A"
+  },
+  "elenco": {
+    "prot": "estudante",
+    "f": [
+      "robo"
+    ],
+    "amb": {
+      "cidade-futuro": [
+        "robo"
+      ],
+      "laboratorio": [
+        "robo"
+      ]
+    },
+    "exato": true
+  },
+  "cenas": [
+    {
+      "falas": [
+        {
+          "quem": "prot",
+          "texto": "Lei nova: todo celular da escola vai ficar trancado num cofre até a saída!"
+        }
+      ],
+      "emocao": "surpreso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "Lei nova: todo celular da escola vai ficar trancado num cofre até a saída!",
+      "hora": "dia",
+      "destaques": [
+        "cofre"
+      ],
+      "ano": "ANO 2100"
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Ano 2100. Na Cidade 2100, quem aprova as leis são vocês, nos comentários."
+        }
+      ],
+      "emocao": "misterioso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "Ano 2100. Na Cidade 2100, quem aprova as leis são vocês, nos comentários.",
+      "hora": "dia",
+      "destaques": [
+        "vocês"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "f0",
+          "texto": "Aluno sem celular presta mais atenção. Eu calculei. Três vezes."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "laboratorio",
+      "fala": "Aluno sem celular presta mais atenção. Eu calculei. Três vezes.",
+      "hora": "dia",
+      "destaques": [
+        "calculei"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "prot",
+          "texto": "E se a minha mãe ligar? E a minha sequência no jogo?"
+        }
+      ],
+      "emocao": "preocupado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "E se a minha mãe ligar? E a minha sequência no jogo?",
+      "hora": "dia",
+      "destaques": [
+        "sequência"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Fato: em 2025, o Brasil aprovou uma lei que limita o uso do celular nas escolas."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "laboratorio",
+      "fala": "Fato: em 2025, o Brasil aprovou uma lei que limita o uso do celular nas escolas.",
+      "hora": "dia",
+      "destaques": [
+        "2025"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "A: trancar os celulares no cofre. B: liberar os celulares."
+        }
+      ],
+      "emocao": "preocupado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "A: trancar os celulares no cofre. B: liberar os celulares.",
+      "hora": "dia",
+      "destaques": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Comenta A ou B. Se ninguém votar, o Robô decide. E a chave do cofre já está com ele."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "Comenta A ou B. Se ninguém votar, o Robô decide. E a chave do cofre já está com ele.",
+      "hora": "dia",
+      "destaques": [
+        "a chave"
+      ]
+    }
+  ]
+}
