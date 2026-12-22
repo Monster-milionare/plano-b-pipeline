@@ -1,6 +1,6 @@
 {
   "serie": "cidade2100",
-  "atualizado": "2026-12-20",
+  "atualizado": "2026-12-22",
   "regra": "se ninguem votar, o Prefeito Robo decide e escolhe robo_escolhe",
   "leis": [
     {
@@ -33,14 +33,14 @@
       "lei": 3,
       "id": "143-cidade2100-lei-03-dinossauro-de-estimacao",
       "proposta": "liberar dinossauro de estimacao",
-      "video": null,
-      "status": "na fila",
+      "video": "1YEPwHvWiH8",
+      "status": "votada (Parte 2 na fila)",
       "votos": {
         "A": 0,
-        "B": 0
+        "B": 1
       },
-      "resultado": null,
-      "parte2": null
+      "resultado": "B: REJEITADA (dinossauro proibido)",
+      "parte2": "143c-cidade2100-lei-03-parte-2-a-galinha-dinossauro"
     },
     {
       "lei": 4,
@@ -106,6 +106,20 @@
       },
       "resultado": null,
       "parte2": null
+    },
+    {
+      "lei": 9,
+      "id": "143c-cidade2100-lei-03-parte-2-a-galinha-dinossauro",
+      "proposta": "proibir galinha, porque galinha é dinossauro",
+      "video": null,
+      "status": "na fila (anunciada na Parte 2 da lei 3)",
+      "votos": {
+        "A": 0,
+        "B": 0
+      },
+      "resultado": null,
+      "parte2": null,
+      "robo_escolhe": "A"
     }
   ]
 }
