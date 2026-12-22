@@ -1,0 +1,197 @@
+{
+  "id": "143c-cidade2100-lei-03-parte-2-a-galinha-dinossauro",
+  "ordem": 0,
+  "continuacao_de": "1YEPwHvWiH8",
+  "formato": "futuro",
+  "estilo": "neon",
+  "motor": "3d",
+  "perfil": "futuro",
+  "tema": "dino",
+  "titulo": "Cidade 2100, Lei nº 3 REJEITADA: vocês proibiram o dinossauro, e o Robô disse que o T-rex é galinha. A ou B?",
+  "titulo_youtube": "2100: vocês PROIBIRAM o dinossauro, e o Robô disse que o T-rex é uma GALINHA. Você vota A ou B?",
+  "titulo_curto": "LEI Nº 3: REJEITADA",
+  "thumb_texto": "T-REX É GALINHA?",
+  "descricao": "CIDADE 2100, Parte 2: vocês votaram B e a Lei nº 3 (dinossauro de estimação) foi REJEITADA. Mas o Prefeito Robô achou uma brecha: o T-rex do vizinho agora é, oficialmente, uma galinha grande. Fato: as aves de hoje são dinossauros que sobreviveram. Nova proposta, Lei nº 9: proibir galinha. Comenta A ou B! Se ninguém votar, o Robô decide sozinho, e ele sempre escolhe o pior. Valeu pela sugestão nos comentários: dinossauro com mais de seis meses vai para o criador. Ficção sobre o futuro.",
+  "comentario_fixado": "A: proibir a galinha (o Robô quer). B: a galinha fica. Se ninguém votar, o Prefeito Robô decide (e ele sempre escolhe o pior). A mais votada vira lei na Parte 2!",
+  "tags": [
+    "cidade 2100",
+    "futuro",
+    "2100",
+    "voce decide",
+    "prefeito robo",
+    "parte 2",
+    "dinossauro",
+    "galinha"
+  ],
+  "votacao": {
+    "A": {
+      "rotulo": "A: proibir a galinha",
+      "palavras": [
+        "a",
+        "proibir",
+        "proibe"
+      ]
+    },
+    "B": {
+      "rotulo": "B: a galinha fica",
+      "palavras": [
+        "b",
+        "fica",
+        "ficar"
+      ]
+    }
+  },
+  "cidade2100": {
+    "lei": 9,
+    "proposta": "proibir galinha, porque galinha é dinossauro",
+    "robo_escolhe": "A",
+    "parte2_de_lei": 3,
+    "resultado_lei_3": "B (rejeitada)"
+  },
+  "elenco": {
+    "prot": "estudante",
+    "f": [
+      "robo",
+      "dino"
+    ],
+    "amb": {
+      "laboratorio": [
+        "robo"
+      ],
+      "cidade-futuro": [
+        "dino"
+      ]
+    },
+    "exato": true
+  },
+  "cenas": [
+    {
+      "falas": [
+        {
+          "quem": "prot",
+          "texto": "Vocês votaram B! A Lei nº 3 foi rejeitada: dinossauro proibido!"
+        }
+      ],
+      "emocao": "surpreso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "Vocês votaram B! A Lei nº 3 foi rejeitada: dinossauro proibido!",
+      "hora": "dia",
+      "destaques": [
+        "rejeitada"
+      ],
+      "ano": "ANO 2100"
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Ano 2100. Na Cidade 2100, quem manda são vocês. Dessa vez, o Robô perdeu."
+        }
+      ],
+      "emocao": "misterioso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "Ano 2100. Na Cidade 2100, quem manda são vocês. Dessa vez, o Robô perdeu.",
+      "hora": "dia",
+      "destaques": [
+        "vocês"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "f0",
+          "texto": "Calculei. Dinossauro proibido. Então o T-rex do vizinho é, oficialmente, uma galinha grande."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "laboratorio",
+      "fala": "Calculei. Dinossauro proibido. Então o T-rex do vizinho é, oficialmente, uma galinha grande.",
+      "hora": "dia",
+      "destaques": [
+        "galinha grande"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "prot",
+          "texto": "Galinha?! Ela acabou de comer o portão outra vez!"
+        }
+      ],
+      "emocao": "preocupado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "Galinha?! Ela acabou de comer o portão outra vez!",
+      "hora": "dia",
+      "destaques": [
+        "portão"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Fato: as aves de hoje são dinossauros que sobreviveram. Cientistas dizem que a galinha é parente do T-rex."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "laboratorio",
+      "fala": "Fato: as aves de hoje são dinossauros que sobreviveram. Cientistas dizem que a galinha é parente do T-rex.",
+      "hora": "dia",
+      "destaques": [
+        "aves"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Nova Lei nº 9: se galinha é dinossauro, proibir galinha. A: proibir a galinha. B: a galinha fica."
+        }
+      ],
+      "emocao": "preocupado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "Nova Lei nº 9: se galinha é dinossauro, proibir galinha. A: proibir a galinha. B: a galinha fica.",
+      "hora": "dia",
+      "destaques": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Comenta A ou B. Se ninguém votar, o Robô decide. E ele já tirou o ovo do seu café da manhã."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "Comenta A ou B. Se ninguém votar, o Robô decide. E ele já tirou o ovo do seu café da manhã.",
+      "hora": "dia",
+      "destaques": [
+        "o Robô decide"
+      ]
+    }
+  ]
+}
