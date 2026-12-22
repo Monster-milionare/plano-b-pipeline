@@ -80,7 +80,10 @@ def _fila_valida():
     except Exception:
         pass
     # promessa cumprida primeiro: episodio de continuacao (voto dos comentarios) entra antes de qualquer outro
-    return [c for c in ok if c.get("continuacao_de")] + [c for c in ok if not c.get("continuacao_de")]
+    # Cidade 2100 (desde 20/12): as leis novas vem antes dos roteiros antigos de reserva
+    cont = [c for c in ok if c.get("continuacao_de")]
+    lei = [c for c in ok if not c.get("continuacao_de") and c.get("cidade2100")]
+    return cont + lei + [c for c in ok if not c.get("continuacao_de") and not c.get("cidade2100")]
 
 
 def planejar(d: date, gravar: bool = True) -> dict:
