@@ -148,6 +148,20 @@
       "resultado": null,
       "parte2": null,
       "robo_escolhe": "A"
+    },
+    {
+      "lei": 12,
+      "id": "149-cidade2100-lei-12-robo-juiz-no-recreio",
+      "proposta": "robô juiz com VAR em todo lance do futebol do recreio",
+      "video": null,
+      "status": "na fila",
+      "votos": {
+        "A": 0,
+        "B": 0
+      },
+      "resultado": null,
+      "parte2": null,
+      "robo_escolhe": "A"
     }
   ]
 }
