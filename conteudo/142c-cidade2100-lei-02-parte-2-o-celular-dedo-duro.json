@@ -1,0 +1,197 @@
+{
+  "id": "142c-cidade2100-lei-02-parte-2-o-celular-dedo-duro",
+  "ordem": 0,
+  "continuacao_de": "-2onHNxxeYg",
+  "formato": "futuro",
+  "estilo": "neon",
+  "motor": "3d",
+  "perfil": "futuro",
+  "tema": "celular",
+  "titulo": "Cidade 2100, Lei nº 2 REJEITADA: vocês liberaram o celular, e o Robô quer transformar ele em dedo-duro. A ou B?",
+  "titulo_youtube": "2100: vocês LIBERARAM o celular, e agora o Robô quer que ele te DEDURE. Você vota A ou B?",
+  "titulo_curto": "LEI Nº 2: REJEITADA",
+  "thumb_texto": "CELULAR DEDO-DURO",
+  "descricao": "CIDADE 2100, Parte 2: vocês votaram B e a Lei nº 2 (celular no cofre) foi REJEITADA. O Prefeito Robô devolveu os celulares com uma condição: toda vez que você se distrai, o aparelho avisa a sua mãe. Fato: um estudo de 2015 mostrou que só ouvir a notificação já atrapalha a atenção, mesmo sem pegar no celular. Comenta A ou B! Se ninguém votar, o Robô decide sozinho. Ficção sobre o futuro.",
+  "comentario_fixado": "A: o celular avisa a sua mãe (o Robô quer). B: celular não é dedo-duro. Se ninguém votar, o Prefeito Robô decide (e ele sempre escolhe o pior). A mais votada vira lei na Parte 2!",
+  "tags": [
+    "cidade 2100",
+    "futuro",
+    "2100",
+    "voce decide",
+    "prefeito robo",
+    "parte 2",
+    "celular na escola",
+    "escola"
+  ],
+  "votacao": {
+    "A": {
+      "rotulo": "A: o celular avisa a mãe",
+      "palavras": [
+        "a",
+        "avisa",
+        "mae"
+      ]
+    },
+    "B": {
+      "rotulo": "B: celular não é dedo-duro",
+      "palavras": [
+        "b",
+        "dedo-duro",
+        "segredo"
+      ]
+    }
+  },
+  "cidade2100": {
+    "lei": 10,
+    "proposta": "celular avisa a sua mãe toda vez que você se distrai",
+    "robo_escolhe": "A",
+    "parte2_de_lei": 2,
+    "resultado_lei_2": "B (rejeitada)"
+  },
+  "elenco": {
+    "prot": "estudante",
+    "f": [
+      "robo",
+      "cidada-futuro"
+    ],
+    "amb": {
+      "laboratorio": [
+        "robo"
+      ],
+      "cidade-futuro": [
+        "cidada-futuro"
+      ]
+    },
+    "exato": true
+  },
+  "cenas": [
+    {
+      "falas": [
+        {
+          "quem": "prot",
+          "texto": "Vocês votaram B! A Lei nº 2 caiu: o celular saiu do cofre!"
+        }
+      ],
+      "emocao": "surpreso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "Vocês votaram B! A Lei nº 2 caiu: o celular saiu do cofre!",
+      "hora": "dia",
+      "destaques": [
+        "saiu do cofre"
+      ],
+      "ano": "ANO 2100"
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Ano 2100. Na Cidade 2100, o voto de vocês abriu o cofre."
+        }
+      ],
+      "emocao": "misterioso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "Ano 2100. Na Cidade 2100, o voto de vocês abriu o cofre.",
+      "hora": "dia",
+      "destaques": [
+        "abriu o cofre"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "f0",
+          "texto": "Celular liberado. Mas, se o aluno se distrai, o aparelho liga para a mãe. Eu calculei."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "laboratorio",
+      "fala": "Celular liberado. Mas, se o aluno se distrai, o aparelho liga para a mãe. Eu calculei.",
+      "hora": "dia",
+      "destaques": [
+        "liga para a mãe"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "f0",
+          "texto": "Meu bem, é a décima ligação hoje. Você olhou pra uma mosca?"
+        }
+      ],
+      "emocao": "preocupado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "Meu bem, é a décima ligação hoje. Você olhou pra uma mosca?",
+      "hora": "dia",
+      "destaques": [
+        "décima ligação"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Fato: um estudo de 2015 mostrou que só ouvir a notificação já atrapalha a atenção."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "laboratorio",
+      "fala": "Fato: um estudo de 2015 mostrou que só ouvir a notificação já atrapalha a atenção.",
+      "hora": "dia",
+      "destaques": [
+        "notificação"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Nova Lei nº 10. A: o celular avisa a sua mãe. B: celular não é dedo-duro."
+        }
+      ],
+      "emocao": "preocupado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "Nova Lei nº 10. A: o celular avisa a sua mãe. B: celular não é dedo-duro.",
+      "hora": "dia",
+      "destaques": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Comenta A ou B. Se ninguém votar, o Robô decide. E ele já salvou o número da sua avó."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "Comenta A ou B. Se ninguém votar, o Robô decide. E ele já salvou o número da sua avó.",
+      "hora": "dia",
+      "destaques": [
+        "o Robô decide"
+      ]
+    }
+  ]
+}

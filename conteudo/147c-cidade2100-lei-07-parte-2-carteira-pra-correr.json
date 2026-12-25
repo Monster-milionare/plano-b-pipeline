@@ -1,0 +1,197 @@
+{
+  "id": "147c-cidade2100-lei-07-parte-2-carteira-pra-correr",
+  "ordem": 0,
+  "continuacao_de": "1DjUXfNJsSI",
+  "formato": "futuro",
+  "estilo": "neon",
+  "motor": "3d",
+  "perfil": "futuro",
+  "tema": "esporte",
+  "titulo": "Cidade 2100, Lei nº 7 REJEITADA: andar pode, mas o Robô quer carteira pra correr. A ou B?",
+  "titulo_youtube": "2100: vocês liberaram as PERNAS, e o Robô criou a CARTEIRA pra correr. Você vota A ou B?",
+  "titulo_curto": "LEI Nº 7: REJEITADA",
+  "thumb_texto": "CARTEIRA PRA CORRER",
+  "descricao": "CIDADE 2100, Parte 2: vocês votaram B e a Lei nº 7 (proibido andar) foi REJEITADA. A galinha da Lei nº 9 também ficou. Mas o Prefeito Robô achou uma brecha: andar pode, correr só com carteira. Fato: o recorde mundial dos cem metros é de Usain Bolt, com 9,58 segundos, em 2009. Comenta A ou B! Se ninguém votar, o Robô decide sozinho. Ficção sobre o futuro.",
+  "comentario_fixado": "A: carteira pra correr (o Robô quer). B: correr é livre. Se ninguém votar, o Prefeito Robô decide (e ele sempre escolhe o pior). A mais votada vira lei na Parte 2!",
+  "tags": [
+    "cidade 2100",
+    "futuro",
+    "2100",
+    "voce decide",
+    "prefeito robo",
+    "parte 2",
+    "corrida",
+    "esporte"
+  ],
+  "votacao": {
+    "A": {
+      "rotulo": "A: carteira pra correr",
+      "palavras": [
+        "a",
+        "carteira"
+      ]
+    },
+    "B": {
+      "rotulo": "B: correr é livre",
+      "palavras": [
+        "b",
+        "livre",
+        "correr"
+      ]
+    }
+  },
+  "cidade2100": {
+    "lei": 11,
+    "proposta": "só corre quem tem carteira de corredor",
+    "robo_escolhe": "A",
+    "parte2_de_lei": 7,
+    "resultado_lei_7": "B (rejeitada)",
+    "resultado_lei_9": "B (a galinha fica)"
+  },
+  "elenco": {
+    "prot": "estudante",
+    "f": [
+      "robo",
+      "entregador"
+    ],
+    "amb": {
+      "laboratorio": [
+        "robo"
+      ],
+      "cidade-futuro": [
+        "entregador"
+      ]
+    },
+    "exato": true
+  },
+  "cenas": [
+    {
+      "falas": [
+        {
+          "quem": "prot",
+          "texto": "Vocês votaram B! A Lei nº 7 foi rejeitada: as pernas estão livres!"
+        }
+      ],
+      "emocao": "surpreso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "Vocês votaram B! A Lei nº 7 foi rejeitada: as pernas estão livres!",
+      "hora": "dia",
+      "destaques": [
+        "livres"
+      ],
+      "ano": "ANO 2100"
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Ano 2100. Na Cidade 2100, quem decide são vocês. E a galinha da Lei nº 9 também ficou."
+        }
+      ],
+      "emocao": "feliz",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "Ano 2100. Na Cidade 2100, quem decide são vocês. E a galinha da Lei nº 9 também ficou.",
+      "hora": "dia",
+      "destaques": [
+        "vocês"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "f0",
+          "texto": "Andar, pode. Correr, só com carteira de corredor. São quarenta aulas e uma baliza."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "laboratorio",
+      "fala": "Andar, pode. Correr, só com carteira de corredor. São quarenta aulas e uma baliza.",
+      "hora": "dia",
+      "destaques": [
+        "carteira de corredor"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "f0",
+          "texto": "Fui reprovado na baliza. Bati o joelho no cone!"
+        }
+      ],
+      "emocao": "preocupado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "Fui reprovado na baliza. Bati o joelho no cone!",
+      "hora": "dia",
+      "destaques": [
+        "reprovado"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Fato: o recorde dos cem metros é do Usain Bolt. Nove segundos e cinquenta e oito centésimos, em 2009."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "laboratorio",
+      "fala": "Fato: o recorde dos cem metros é do Usain Bolt. Nove segundos e cinquenta e oito centésimos, em 2009.",
+      "hora": "dia",
+      "destaques": [
+        "Usain Bolt"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Nova Lei nº 11. A: só corre quem tem carteira. B: correr é livre."
+        }
+      ],
+      "emocao": "preocupado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "Nova Lei nº 11. A: só corre quem tem carteira. B: correr é livre.",
+      "hora": "dia",
+      "destaques": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Comenta A ou B. Se ninguém votar, o Robô decide. E ele já multou o seu tênis."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "Comenta A ou B. Se ninguém votar, o Robô decide. E ele já multou o seu tênis.",
+      "hora": "dia",
+      "destaques": [
+        "o Robô decide"
+      ]
+    }
+  ]
+}
