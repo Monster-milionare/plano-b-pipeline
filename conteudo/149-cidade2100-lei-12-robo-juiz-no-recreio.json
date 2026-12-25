@@ -1,0 +1,195 @@
+{
+  "id": "149-cidade2100-lei-12-robo-juiz-no-recreio",
+  "ordem": 12,
+  "formato": "futuro",
+  "estilo": "epico",
+  "motor": "3d",
+  "perfil": "futuro",
+  "tema": "esporte",
+  "titulo": "Cidade 2100: o Prefeito Robô quer um robô juiz com VAR no futebol do recreio. A ou B?",
+  "titulo_youtube": "2100: o futebol do recreio agora tem ROBÔ JUIZ com VAR. Você vota A ou B?",
+  "titulo_curto": "LEI Nº 12: ROBÔ JUIZ",
+  "thumb_texto": "VAR NO RECREIO?",
+  "descricao": "CIDADE 2100: no ano 2100, as leis da cidade são votadas por vocês nos comentários. Se ninguém votar, o Prefeito Robô decide sozinho, e ele sempre escolhe o pior. Proposta de lei nº 12: um robô juiz com VAR em todo lance do futebol do recreio. Fato: o VAR estreou numa Copa do Mundo em 2018, na Rússia. Ficção sobre o futuro.",
+  "comentario_fixado": "A: robô juiz com VAR em todo lance. B: o dono da bola apita, como sempre. Se ninguém votar, o Prefeito Robô decide (e ele sempre escolhe o pior). A mais votada vira lei na Parte 2!",
+  "tags": [
+    "cidade 2100",
+    "futuro",
+    "2100",
+    "voce decide",
+    "prefeito robo",
+    "futebol",
+    "var",
+    "recreio"
+  ],
+  "votacao": {
+    "A": {
+      "rotulo": "A: robô juiz com VAR em todo lance",
+      "palavras": [
+        "a",
+        "robo",
+        "var",
+        "juiz"
+      ]
+    },
+    "B": {
+      "rotulo": "B: o dono da bola apita",
+      "palavras": [
+        "b",
+        "dono",
+        "bola",
+        "apita"
+      ]
+    }
+  },
+  "cidade2100": {
+    "lei": 12,
+    "proposta": "robô juiz com VAR em todo lance do futebol do recreio",
+    "robo_escolhe": "A"
+  },
+  "elenco": {
+    "prot": "estudante",
+    "f": [
+      "robo"
+    ],
+    "amb": {
+      "cidade-futuro": [
+        "robo"
+      ],
+      "laboratorio": [
+        "robo"
+      ]
+    },
+    "exato": true
+  },
+  "cenas": [
+    {
+      "falas": [
+        {
+          "quem": "prot",
+          "texto": "Lei nova: o futebol do recreio agora tem robô juiz com VAR!"
+        }
+      ],
+      "emocao": "surpreso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "Lei nova: o futebol do recreio agora tem robô juiz com VAR!",
+      "hora": "dia",
+      "destaques": [
+        "robô juiz"
+      ],
+      "ano": "ANO 2100"
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Ano 2100. Na Cidade 2100, quem manda nas leis são vocês, nos comentários."
+        }
+      ],
+      "emocao": "misterioso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "Ano 2100. Na Cidade 2100, quem manda nas leis são vocês, nos comentários.",
+      "hora": "dia",
+      "destaques": [
+        "vocês"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "f0",
+          "texto": "Revisei o lance quarenta e uma vezes. O gol é válido. O recreio acabou."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "Revisei o lance quarenta e uma vezes. O gol é válido. O recreio acabou.",
+      "hora": "dia",
+      "destaques": [
+        "quarenta e uma vezes"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "prot",
+          "texto": "Desde a Lei nº 7 eu posso andar até a quadra. Deixa eu chutar!"
+        }
+      ],
+      "emocao": "preocupado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "Desde a Lei nº 7 eu posso andar até a quadra. Deixa eu chutar!",
+      "hora": "dia",
+      "destaques": [
+        "Lei nº 7"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Fato: o VAR estreou numa Copa do Mundo em 2018, na Rússia."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "laboratorio",
+      "fala": "Fato: o VAR estreou numa Copa do Mundo em 2018, na Rússia.",
+      "hora": "dia",
+      "destaques": [
+        "2018"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "A: robô juiz com VAR em todo lance. B: o dono da bola apita, como sempre."
+        }
+      ],
+      "emocao": "preocupado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "A: robô juiz com VAR em todo lance. B: o dono da bola apita, como sempre.",
+      "hora": "dia",
+      "destaques": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Comenta A ou B. Se ninguém votar, o Robô decide. E o intervalo vira revisão de lance."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "Comenta A ou B. Se ninguém votar, o Robô decide. E o intervalo vira revisão de lance.",
+      "hora": "dia",
+      "destaques": [
+        "revisão"
+      ]
+    }
+  ]
+}
