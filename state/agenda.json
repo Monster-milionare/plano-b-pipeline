@@ -1,19 +1,19 @@
 {
- "data": "2026-12-24",
+ "data": "2026-12-25",
  "shorts": [
   {
    "slot": 0,
-   "id": "147-cidade2100-lei-07-proibido-andar",
+   "id": "147c-cidade2100-lei-07-parte-2-carteira-pra-correr",
    "motor": "3d",
-   "publicar_em": "2026-12-24T16:00:00Z"
+   "publicar_em": "2026-12-25T15:00:00Z"
   },
   {
    "slot": 1,
-   "id": "142-cidade2100-lei-02-celular-no-cofre",
+   "id": "142c-cidade2100-lei-02-parte-2-o-celular-dedo-duro",
    "motor": "3d",
-   "publicar_em": "2026-12-24T20:10:00Z"
+   "publicar_em": "2026-12-25T19:10:00Z"
   }
  ],
  "longo": null,
- "gerado_em": "2026-12-24T20:02:31+00:00"
+ "gerado_em": "2026-12-25T08:58:39+00:00"
 }
