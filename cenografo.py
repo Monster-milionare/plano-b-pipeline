@@ -214,4 +214,21 @@ def preparar(c: dict, semente: str | None = None) -> dict:
             else:
                 cams = [x for x in cams if not (re.match(r"^f(\d)c?$", x) and int(re.match(r"^f(\d)", x).group(1)) >= n_f)] or ["ampla"]
             cena["cams"] = cams
+    _variar_meio(c)
     return c
+
+
+# A aba de Shorts do YouTube usa como capa o quadro do MEIO do video (ignora a capa enviada pela API). Na Cidade 2100
+# o meio cai sempre na cena do "Fato", que tinha a mesma camera em todo episodio: as capas ficavam iguais (25/12).
+MEIO = [("laboratorio", ["f0c", "ampla"]), ("cidade-futuro", ["f0c", "panoramica"]), ("cidade-futuro", ["eu-frente", "ampla"]),
+        ("laboratorio", ["f0", "panoramica"]), ("cidade-futuro", ["f0", "alto"]), ("cidade-futuro", ["ampla", "f0c"])]
+
+
+def _variar_meio(c: dict):
+    lei = (c.get("cidade2100") or {}).get("lei")
+    if not lei:
+        return
+    amb, cams = MEIO[int(lei) % len(MEIO)]
+    for cena in c["cenas"]:
+        if (cena.get("fala") or "").lower().startswith("fato") and ((c.get("elenco") or {}).get("amb") or {}).get(amb):
+            cena["amb"], cena["cams"] = amb, list(cams)
