@@ -1,9 +1,12 @@
-# Supervisor geral - Plano B (25/12/2026 07:35 UTC)
+# Supervisor geral - Plano B (26/12/2026 07:10 UTC)
 
 ## Alertas
 
-- CENARIO repetido: 'laboratorio' aparece em 5 dos ultimos 8 Shorts.
-- CONTINUACAO: 2 video(s) com voto vencedor ainda sem episodio seguinte: 143-cidade2100-lei-03-dinossauro-de-estimacao, 143c-cidade2100-lei-03-parte-2-a-galinha-dinossauro
+- CENARIO repetido: 'cidade-futuro' aparece em 5 dos ultimos 8 Shorts.
+- CENARIO repetido: 'laboratorio' aparece em 6 dos ultimos 8 Shorts.
+- MODELO repetido: 'robo' aparece em 5 dos ultimos 8 Shorts.
+- MODELO repetido: 'estudante' aparece em 5 dos ultimos 8 Shorts.
+- CONTINUACAO: 4 video(s) com voto vencedor ainda sem episodio seguinte: 142-cidade2100-lei-02-celular-no-cofre, 143-cidade2100-lei-03-dinossauro-de-estimacao, 143c-cidade2100-lei-03-parte-2-a-galinha-dinossauro, 147-cidade2100-lei-07-proibido-andar
 
 ## O que fazer
 
@@ -11,55 +14,57 @@
 
 ## Estoque liberado (fila)
 
-- 2D: 0 | 3D: 16
-- Por tema: futuro=7, brasil1500=4, comida=1, ia=1, sono=1, escola=1, dinheiro=1
+- 2D: 0 | 3D: 17
+- Por tema: futuro=7, brasil1500=4, comida=1, ia=1, sono=1, escola=1, dinheiro=1, esporte=1
 
 ## Foco por tema (views/dia, peso 0.5-2.0)
 
 | tema | videos | views/dia | peso |
 |---|---|---|---|
-| dino | 6 | 315 | 1.812 |
-| dumont | 2 | 326 | 1.579 |
-| futuro | 13 | 201 | 1.283 |
-| internet | 1 | 264 | 1.247 |
-| viking | 3 | 213 | 1.244 |
-| imperador-norton | 1 | 256 | 1.231 |
-| titanic | 3 | 209 | 1.228 |
-| guerra-curta | 1 | 252 | 1.221 |
-| onoda | 1 | 242 | 1.199 |
-| roma | 11 | 178 | 1.15 |
-| dompedro | 3 | 182 | 1.122 |
-| cretaceo | 4 | 179 | 1.12 |
-| napoleao | 5 | 174 | 1.109 |
-| nasa | 6 | 154 | 1.013 |
-| ciencia | 4 | 127 | 0.892 |
-| peste | 2 | 87 | 0.787 |
-| holandes | 1 | 50 | 0.776 |
-| pombos | 1 | 37 | 0.748 |
-| golpe | 1 | 34 | 0.741 |
-| apollo | 1 | 32 | 0.736 |
-| samurai | 2 | 69 | 0.728 |
-| joao | 1 | 24 | 0.719 |
-| generico | 1 | 24 | 0.718 |
-| brasil1500 | 1 | 12 | 0.693 |
-| tiradentes | 1 | 5 | 0.678 |
+| saude | 1 | 645 | 2.0 |
+| celular | 1 | 619 | 1.999 |
+| dino | 6 | 271 | 1.559 |
+| dumont | 2 | 326 | 1.553 |
+| internet | 1 | 264 | 1.233 |
+| viking | 3 | 213 | 1.224 |
+| imperador-norton | 1 | 256 | 1.217 |
+| titanic | 3 | 209 | 1.208 |
+| guerra-curta | 1 | 252 | 1.208 |
+| futuro | 13 | 190 | 1.199 |
+| onoda | 1 | 242 | 1.187 |
+| roma | 11 | 178 | 1.127 |
+| dompedro | 3 | 182 | 1.105 |
+| cretaceo | 4 | 179 | 1.101 |
+| nasa | 6 | 154 | 0.995 |
+| napoleao | 5 | 140 | 0.933 |
+| ciencia | 4 | 127 | 0.879 |
+| peste | 2 | 87 | 0.78 |
+| holandes | 1 | 50 | 0.773 |
+| pombos | 1 | 37 | 0.746 |
+| golpe | 1 | 34 | 0.739 |
+| apollo | 1 | 32 | 0.734 |
+| samurai | 2 | 69 | 0.722 |
+| joao | 1 | 24 | 0.718 |
+| generico | 1 | 24 | 0.717 |
+| brasil1500 | 1 | 10 | 0.689 |
+| tiradentes | 1 | 5 | 0.677 |
 | ingles | 1 | 2 | 0.672 |
-| cabral | 4 | 60 | 0.597 |
-| medieval | 3 | 37 | 0.546 |
-| chernobyl | 3 | 37 | 0.545 |
-| egito | 4 | 45 | 0.531 |
-| mongol | 3 | 32 | 0.528 |
+| cabral | 4 | 60 | 0.591 |
+| medieval | 3 | 37 | 0.543 |
+| chernobyl | 3 | 37 | 0.542 |
+| mongol | 3 | 32 | 0.525 |
+| egito | 4 | 36 | 0.5 |
 
 ## Foco por formato
 
 | formato | videos | views/dia | peso |
 |---|---|---|---|
-| futuro | 17 | 251 | 1.588 |
-| debate | 1 | 355 | 1.448 |
-| aconteceu | 7 | 195 | 1.225 |
-| pov3d | 1 | 214 | 1.139 |
-| e-se | 21 | 147 | 0.976 |
-| quem-venceria | 10 | 142 | 0.949 |
-| voce-acorda | 6 | 138 | 0.935 |
-| escolha | 28 | 90 | 0.623 |
-| pov | 3 | 53 | 0.61 |
+| futuro | 19 | 270 | 1.67 |
+| debate | 1 | 355 | 1.43 |
+| pov3d | 1 | 214 | 1.128 |
+| aconteceu | 7 | 171 | 1.08 |
+| e-se | 21 | 146 | 0.945 |
+| quem-venceria | 10 | 142 | 0.93 |
+| voce-acorda | 6 | 138 | 0.919 |
+| escolha | 28 | 90 | 0.609 |
+| pov | 3 | 53 | 0.605 |
