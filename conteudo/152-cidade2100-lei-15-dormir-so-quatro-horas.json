@@ -1,0 +1,194 @@
+{
+  "id": "152-cidade2100-lei-15-dormir-so-quatro-horas",
+  "ordem": 15,
+  "formato": "futuro",
+  "estilo": "neon",
+  "motor": "3d",
+  "perfil": "futuro",
+  "tema": "sono",
+  "titulo": "Cidade 2100: o Prefeito Robô quer que você durma só 4 horas por noite. A ou B?",
+  "titulo_youtube": "2100: o Robô quer que você durma SÓ 4 HORAS por noite. Você vota A ou B?",
+  "titulo_curto": "LEI Nº 15: SÓ 4 HORAS",
+  "thumb_texto": "DORMIR 4 HORAS?",
+  "descricao": "CIDADE 2100: no ano 2100, as leis da cidade são votadas por vocês nos comentários. Se ninguém votar, o Prefeito Robô decide sozinho, e ele sempre escolhe o pior. Proposta de lei nº 15: dormir só quatro horas por noite. Fato: adolescentes precisam de oito a dez horas de sono, segundo o CDC americano. Ficção sobre o futuro.",
+  "comentario_fixado": "A: dormir só quatro horas. B: dormir o tanto que precisar. Se ninguém votar, o Prefeito Robô decide (e ele sempre escolhe o pior). A mais votada vira lei na Parte 2!",
+  "tags": [
+    "cidade 2100",
+    "futuro",
+    "2100",
+    "voce decide",
+    "prefeito robo",
+    "sono",
+    "escola"
+  ],
+  "votacao": {
+    "A": {
+      "rotulo": "A: dormir só quatro horas",
+      "palavras": [
+        "a",
+        "dormir",
+        "quatro",
+        "horas"
+      ]
+    },
+    "B": {
+      "rotulo": "B: dormir o tanto que precisar",
+      "palavras": [
+        "b",
+        "dormir",
+        "precisar"
+      ]
+    }
+  },
+  "cidade2100": {
+    "lei": 15,
+    "proposta": "dormir só quatro horas por noite",
+    "robo_escolhe": "A"
+  },
+  "elenco": {
+    "prot": "estudante",
+    "f": [
+      "robo",
+      "dino"
+    ],
+    "amb": {
+      "laboratorio": [
+        "robo"
+      ],
+      "cidade-futuro": [
+        "dino"
+      ]
+    },
+    "exato": true
+  },
+  "cenas": [
+    {
+      "falas": [
+        {
+          "quem": "prot",
+          "texto": "Lei nova: dormir só quatro horas por noite!"
+        }
+      ],
+      "emocao": "surpreso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "Lei nova: dormir só quatro horas por noite!",
+      "hora": "dia",
+      "destaques": [
+        "quatro horas"
+      ],
+      "ano": "ANO 2100"
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Ano 2100. Na Cidade 2100, toda lei é votada por vocês, nos comentários."
+        }
+      ],
+      "emocao": "misterioso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "Ano 2100. Na Cidade 2100, toda lei é votada por vocês, nos comentários.",
+      "hora": "dia",
+      "destaques": [
+        "vocês"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "f0",
+          "texto": "Dormir é bug de oito horas. Eu nunca dormi e estou ótimo. Quatro horas bastam."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "laboratorio",
+      "fala": "Dormir é bug de oito horas. Eu nunca dormi e estou ótimo. Quatro horas bastam.",
+      "hora": "dia",
+      "destaques": [
+        "bug"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "f0",
+          "texto": "Eu dormi sessenta e seis milhões de anos e ainda quero cinco minutinhos!"
+        }
+      ],
+      "emocao": "preocupado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "Eu dormi sessenta e seis milhões de anos e ainda quero cinco minutinhos!",
+      "hora": "dia",
+      "destaques": [
+        "cinco minutinhos"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Fato: adolescentes precisam de oito a dez horas de sono por noite, segundo o CDC americano."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "laboratorio",
+      "fala": "Fato: adolescentes precisam de oito a dez horas de sono por noite, segundo o CDC americano.",
+      "hora": "dia",
+      "destaques": [
+        "oito a dez horas"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Nova Lei nº 15. A: dormir só quatro horas. B: dormir o tanto que precisar."
+        }
+      ],
+      "emocao": "preocupado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "Nova Lei nº 15. A: dormir só quatro horas. B: dormir o tanto que precisar.",
+      "hora": "dia",
+      "destaques": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Comenta A ou B. Se ninguém votar, o Robô decide. E ele já trocou o seu travesseiro por uma pedra."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "Comenta A ou B. Se ninguém votar, o Robô decide. E ele já trocou o seu travesseiro por uma pedra.",
+      "hora": "dia",
+      "destaques": [
+        "o Robô decide"
+      ]
+    }
+  ]
+}

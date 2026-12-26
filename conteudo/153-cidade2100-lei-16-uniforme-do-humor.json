@@ -1,0 +1,194 @@
+{
+  "id": "153-cidade2100-lei-16-uniforme-do-humor",
+  "ordem": 16,
+  "formato": "futuro",
+  "estilo": "noir",
+  "motor": "3d",
+  "perfil": "futuro",
+  "tema": "escola",
+  "titulo": "Cidade 2100: o Prefeito Robô quer um uniforme que muda de cor com o humor. A ou B?",
+  "titulo_youtube": "2100: o UNIFORME agora muda de cor com o seu humor. Você vota A ou B?",
+  "titulo_curto": "LEI Nº 16: UNIFORME DO HUMOR",
+  "thumb_texto": "UNIFORME DO HUMOR",
+  "descricao": "CIDADE 2100: no ano 2100, as leis da cidade são votadas por vocês nos comentários. Se ninguém votar, o Prefeito Robô decide sozinho, e ele sempre escolhe o pior. Proposta de lei nº 16: uniforme escolar que muda de cor conforme o humor. Fato: o anel do humor, que muda de cor com a temperatura da pele, surgiu em 1975. Ficção sobre o futuro.",
+  "comentario_fixado": "A: uniforme que muda de cor com o humor. B: uniforme sempre azul. Se ninguém votar, o Prefeito Robô decide (e ele sempre escolhe o pior). A mais votada vira lei na Parte 2!",
+  "tags": [
+    "cidade 2100",
+    "futuro",
+    "2100",
+    "voce decide",
+    "prefeito robo",
+    "uniforme",
+    "escola"
+  ],
+  "votacao": {
+    "A": {
+      "rotulo": "A: uniforme que muda de cor com o humor",
+      "palavras": [
+        "a",
+        "uniforme",
+        "cor",
+        "humor"
+      ]
+    },
+    "B": {
+      "rotulo": "B: uniforme sempre azul",
+      "palavras": [
+        "b",
+        "uniforme",
+        "azul"
+      ]
+    }
+  },
+  "cidade2100": {
+    "lei": 16,
+    "proposta": "uniforme escolar que muda de cor conforme o humor",
+    "robo_escolhe": "A"
+  },
+  "elenco": {
+    "prot": "estudante",
+    "f": [
+      "robo",
+      "entregador"
+    ],
+    "amb": {
+      "laboratorio": [
+        "robo"
+      ],
+      "cidade-futuro": [
+        "entregador"
+      ]
+    },
+    "exato": true
+  },
+  "cenas": [
+    {
+      "falas": [
+        {
+          "quem": "prot",
+          "texto": "Lei nova: o uniforme da escola muda de cor com o seu humor!"
+        }
+      ],
+      "emocao": "surpreso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "Lei nova: o uniforme da escola muda de cor com o seu humor!",
+      "hora": "dia",
+      "destaques": [
+        "muda de cor"
+      ],
+      "ano": "ANO 2100"
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Ano 2100. Na Cidade 2100, quem manda nas leis são vocês, nos comentários."
+        }
+      ],
+      "emocao": "misterioso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "Ano 2100. Na Cidade 2100, quem manda nas leis são vocês, nos comentários.",
+      "hora": "dia",
+      "destaques": [
+        "vocês"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "f0",
+          "texto": "Verde, alegre. Vermelho, bravo. Preto, prova de matemática. Eu leio todo mundo."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "laboratorio",
+      "fala": "Verde, alegre. Vermelho, bravo. Preto, prova de matemática. Eu leio todo mundo.",
+      "hora": "dia",
+      "destaques": [
+        "Eu leio todo mundo"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "f0",
+          "texto": "Eu fiquei laranja o dia inteiro e era só fome!"
+        }
+      ],
+      "emocao": "preocupado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "Eu fiquei laranja o dia inteiro e era só fome!",
+      "hora": "dia",
+      "destaques": [
+        "só fome"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Fato: o anel do humor, que muda de cor com o calor da pele, é de 1975."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "laboratorio",
+      "fala": "Fato: o anel do humor, que muda de cor com o calor da pele, é de 1975.",
+      "hora": "dia",
+      "destaques": [
+        "1975"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Nova Lei nº 16. A: uniforme que muda de cor com o humor. B: uniforme sempre azul."
+        }
+      ],
+      "emocao": "preocupado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "Nova Lei nº 16. A: uniforme que muda de cor com o humor. B: uniforme sempre azul.",
+      "hora": "dia",
+      "destaques": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Comenta A ou B. Se ninguém votar, o Robô decide. E o seu humor já ficou cinza."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "Comenta A ou B. Se ninguém votar, o Robô decide. E o seu humor já ficou cinza.",
+      "hora": "dia",
+      "destaques": [
+        "o Robô decide"
+      ]
+    }
+  ]
+}

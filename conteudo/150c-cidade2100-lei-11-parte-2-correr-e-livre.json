@@ -1,0 +1,197 @@
+{
+  "id": "150c-cidade2100-lei-11-parte-2-correr-e-livre",
+  "ordem": 0,
+  "continuacao_de": "TW34i5rxI2U",
+  "formato": "futuro",
+  "estilo": "noir",
+  "motor": "3d",
+  "perfil": "futuro",
+  "tema": "esporte",
+  "titulo": "Cidade 2100, Lei nº 11 REJEITADA: vocês liberaram a corrida, e o Robô proibiu o tênis. A ou B?",
+  "titulo_youtube": "2100: vocês liberaram a CORRIDA, e o Robô proibiu o TÊNIS. Você vota A ou B?",
+  "titulo_curto": "LEI Nº 11: REJEITADA",
+  "thumb_texto": "SEM TÊNIS!",
+  "descricao": "CIDADE 2100, Parte 2: vocês votaram B e a Lei nº 11 (carteira pra correr) foi REJEITADA: correr é livre! Mas o Prefeito Robô achou outra brecha: correr pode, de tênis não. Fato: em 1960, o etíope Abebe Bikila ganhou a maratona olímpica de Roma descalço. Comenta A ou B! Se ninguém votar, o Robô decide sozinho. Ficção sobre o futuro.",
+  "comentario_fixado": "A: proibido tênis, só descalço (o Robô quer). B: tênis liberado. Se ninguém votar, o Prefeito Robô decide (e ele sempre escolhe o pior). A mais votada vira lei na Parte 2!",
+  "tags": [
+    "cidade 2100",
+    "futuro",
+    "2100",
+    "voce decide",
+    "prefeito robo",
+    "parte 2",
+    "tenis",
+    "corrida"
+  ],
+  "votacao": {
+    "A": {
+      "rotulo": "A: proibido tênis, só descalço",
+      "palavras": [
+        "a",
+        "tenis",
+        "descalco"
+      ]
+    },
+    "B": {
+      "rotulo": "B: tênis liberado",
+      "palavras": [
+        "b",
+        "tenis",
+        "liberado"
+      ]
+    }
+  },
+  "cidade2100": {
+    "lei": 13,
+    "proposta": "proibir o tênis: só se corre descalço",
+    "robo_escolhe": "A",
+    "parte2_de_lei": 11,
+    "resultado_lei_11": "B (rejeitada)"
+  },
+  "elenco": {
+    "prot": "estudante",
+    "f": [
+      "robo",
+      "cientista"
+    ],
+    "amb": {
+      "laboratorio": [
+        "robo"
+      ],
+      "cidade-futuro": [
+        "cientista"
+      ]
+    },
+    "exato": true
+  },
+  "cenas": [
+    {
+      "falas": [
+        {
+          "quem": "prot",
+          "texto": "Vocês votaram B! A Lei nº 11 foi rejeitada: correr é livre!"
+        }
+      ],
+      "emocao": "surpreso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "Vocês votaram B! A Lei nº 11 foi rejeitada: correr é livre!",
+      "hora": "dia",
+      "destaques": [
+        "livre"
+      ],
+      "ano": "ANO 2100"
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Ano 2100. Na Cidade 2100, toda lei é votada por vocês, nos comentários."
+        }
+      ],
+      "emocao": "feliz",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "Ano 2100. Na Cidade 2100, toda lei é votada por vocês, nos comentários.",
+      "hora": "dia",
+      "destaques": [
+        "vocês"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "f0",
+          "texto": "Correr é livre. Mas tênis é trapaça de borracha. Proibido tênis: só descalço."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "laboratorio",
+      "fala": "Correr é livre. Mas tênis é trapaça de borracha. Proibido tênis: só descalço.",
+      "hora": "dia",
+      "destaques": [
+        "proibido tênis"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "f0",
+          "texto": "Descalço no asfalto de quarenta graus? Sou cientista e meus pés já pediram demissão!"
+        }
+      ],
+      "emocao": "preocupado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "Descalço no asfalto de quarenta graus? Sou cientista e meus pés já pediram demissão!",
+      "hora": "dia",
+      "destaques": [
+        "quarenta graus"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Fato: em 1960, o etíope Abebe Bikila ganhou a maratona olímpica de Roma descalço."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "laboratorio",
+      "fala": "Fato: em 1960, o etíope Abebe Bikila ganhou a maratona olímpica de Roma descalço.",
+      "hora": "dia",
+      "destaques": [
+        "Abebe Bikila"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Nova Lei nº 13. A: proibido tênis, só descalço. B: tênis liberado."
+        }
+      ],
+      "emocao": "preocupado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "Nova Lei nº 13. A: proibido tênis, só descalço. B: tênis liberado.",
+      "hora": "dia",
+      "destaques": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Comenta A ou B. Se ninguém votar, o Robô decide. E ele já escondeu o seu par de meias."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "Comenta A ou B. Se ninguém votar, o Robô decide. E ele já escondeu o seu par de meias.",
+      "hora": "dia",
+      "destaques": [
+        "o Robô decide"
+      ]
+    }
+  ]
+}

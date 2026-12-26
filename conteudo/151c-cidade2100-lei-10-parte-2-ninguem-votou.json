@@ -1,0 +1,198 @@
+{
+  "id": "151c-cidade2100-lei-10-parte-2-ninguem-votou",
+  "ordem": 0,
+  "continuacao_de": "PXNHFRH9Quw",
+  "formato": "futuro",
+  "estilo": "neon",
+  "motor": "3d",
+  "perfil": "futuro",
+  "tema": "celular",
+  "titulo": "Cidade 2100, Lei nº 10: ninguém votou, e o Prefeito Robô decidiu sozinho. A ou B?",
+  "titulo_youtube": "2100: ninguém votou, e o CELULAR avisou a sua mãe 412 vezes. Você vota A ou B?",
+  "titulo_curto": "LEI Nº 10: O ROBÔ DECIDIU",
+  "thumb_texto": "412 AVISOS",
+  "descricao": "CIDADE 2100, Parte 2: ninguém votou na Lei nº 10, então o Prefeito Robô decidiu sozinho, e a lei passou: o celular avisou a mãe 412 vezes num só dia. Fato: segundo um estudo de 2017, só ter o celular por perto já atrapalha a atenção. Comenta A ou B! Se ninguém votar, o Robô decide sozinho de novo. Ficção sobre o futuro.",
+  "comentario_fixado": "A: o celular da mãe avisa você também (o Robô quer). B: aviso só em emergência. Se ninguém votar, o Prefeito Robô decide (e ele sempre escolhe o pior). A mais votada vira lei na Parte 2!",
+  "tags": [
+    "cidade 2100",
+    "futuro",
+    "2100",
+    "voce decide",
+    "prefeito robo",
+    "parte 2",
+    "celular",
+    "mae"
+  ],
+  "votacao": {
+    "A": {
+      "rotulo": "A: o celular da mãe avisa você também",
+      "palavras": [
+        "a",
+        "celular",
+        "mae",
+        "avisa"
+      ]
+    },
+    "B": {
+      "rotulo": "B: aviso só em emergência",
+      "palavras": [
+        "b",
+        "emergencia",
+        "aviso"
+      ]
+    }
+  },
+  "cidade2100": {
+    "lei": 14,
+    "proposta": "o celular da mãe também avisa você quando ela se distrai",
+    "robo_escolhe": "A",
+    "parte2_de_lei": 10,
+    "resultado_lei_10": "ninguém votou: o Robô decidiu (A, aprovada)"
+  },
+  "elenco": {
+    "prot": "estudante",
+    "f": [
+      "robo",
+      "cidada-futuro"
+    ],
+    "amb": {
+      "laboratorio": [
+        "robo"
+      ],
+      "cidade-futuro": [
+        "cidada-futuro"
+      ]
+    },
+    "exato": true
+  },
+  "cenas": [
+    {
+      "falas": [
+        {
+          "quem": "prot",
+          "texto": "Ninguém votou! Então o Robô decidiu sozinho: a Lei nº 10 passou!"
+        }
+      ],
+      "emocao": "surpreso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "Ninguém votou! Então o Robô decidiu sozinho: a Lei nº 10 passou!",
+      "hora": "dia",
+      "destaques": [
+        "Ninguém votou"
+      ],
+      "ano": "ANO 2100"
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Ano 2100. Na Cidade 2100, quem não vota deixa o Robô mandar."
+        }
+      ],
+      "emocao": "misterioso",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "Ano 2100. Na Cidade 2100, quem não vota deixa o Robô mandar.",
+      "hora": "dia",
+      "destaques": [
+        "Robô"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "f0",
+          "texto": "Cálculo perfeito: a mãe recebeu quatrocentas e doze ligações."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "laboratorio",
+      "fala": "Cálculo perfeito: a mãe recebeu quatrocentas e doze ligações.",
+      "hora": "dia",
+      "destaques": [
+        "412 vezes"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "f0",
+          "texto": "Filho, eu só queria almoçar! O celular me avisou até quando você piscou!"
+        }
+      ],
+      "emocao": "preocupado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "Filho, eu só queria almoçar! O celular me avisou até quando você piscou!",
+      "hora": "dia",
+      "destaques": [
+        "almoçar"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Fato: segundo um estudo de 2017, só ter o celular por perto já atrapalha a atenção."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "laboratorio",
+      "fala": "Fato: segundo um estudo de 2017, só ter o celular por perto já atrapalha a atenção.",
+      "hora": "dia",
+      "destaques": [
+        "2017"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Nova Lei nº 14. A: o celular da mãe avisa você também. B: aviso só em emergência."
+        }
+      ],
+      "emocao": "preocupado",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "Nova Lei nº 14. A: o celular da mãe avisa você também. B: aviso só em emergência.",
+      "hora": "dia",
+      "destaques": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Comenta A ou B. Se ninguém votar, o Robô decide. E ele já pôs o seu nome na fila do cofre."
+        }
+      ],
+      "emocao": "neutro",
+      "visuais": [
+        "cinematic scene"
+      ],
+      "amb": "cidade-futuro",
+      "fala": "Comenta A ou B. Se ninguém votar, o Robô decide. E ele já pôs o seu nome na fila do cofre.",
+      "hora": "dia",
+      "destaques": [
+        "o Robô decide"
+      ]
+    }
+  ]
+}
