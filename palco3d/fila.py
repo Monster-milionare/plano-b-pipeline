@@ -16,4 +16,4 @@ def geladeira(ja):
 if __name__ == "__main__":
     ja = guardados(); (fp, np_), (fg, ng) = plano_b(ja), geladeira(ja); print("prontos:", np_, "PB,", ng, "geladeira; faltam", fp[:3], fg[:3], file=sys.stderr)
     # quem estiver com menos estoque (proporcional ao alvo) vai primeiro
-    op = [(np_ / 4, fp)] * (np_ < 4 and bool(fp)) + [(ng / 3 - .01, fg)] * (ng < 4 and bool(fg)); print("id=" + (min(op, key=lambda x: x[0])[1][0] if op else ""))
+    op = [(np_ / 4, fp)] * (np_ < 4 and bool(fp)) + [(ng / 3 - .01, fg)] * bool(fg); print("id=" + (min(op, key=lambda x: x[0])[1][0] if op else ""))
