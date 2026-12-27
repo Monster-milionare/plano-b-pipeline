@@ -30,7 +30,7 @@ class Rosto:
         if b < .06:
             s.fundo.scale = s.dente.scale = s.lingua.scale = (.0001,) * 3; s.sor.scale = (1, 1, 1) if humor >= 0 else (.0001,) * 3; s.tri.scale = (1, 1, 1) if humor < 0 else (.0001,) * 3
         else:
-            s.sor.scale = s.tri.scale = (.0001,) * 3; h = .03 + .125 * b; w = (.12 + .03 * humor - .03 * b) * larg; s.fundo.scale = (w, .035, h); s.dente.location.z = h * .72; s.dente.scale = (w * 1.25, .04, min(.045, h * .5)); s.lingua.location.z = -h * .55; s.lingua.scale = (w * .6, .034, h * .38)
+            s.sor.scale = s.tri.scale = (.0001,) * 3; g = max(0, b - .85); h = .03 + .125 * min(b, .95) + .05 * g; w = (.125 + .025 * max(0, humor) - .025 * min(b, .85) + .16 * g) * larg; s.fundo.scale = (w, .035, h); s.dente.location.z = h * .72; s.dente.scale = (w * 1.25, .04, min(.045, h * .5)); s.lingua.location.z = -h * .55; s.lingua.scale = (w * .6, .034, h * .38)
 
 
 class Ator:
