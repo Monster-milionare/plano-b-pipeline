@@ -30,7 +30,7 @@ def som():
 def t_voto():
     for f in T["falas"]:
         t = f["texto"]
-        if "A:" in t or " A," in t or t.startswith("A,") or "A ou B" in t: return f["ini"]
+        if re.search(r"\bA:|\bA,|\bA ou B\b", t): return f["ini"]
     return T["falas"][-1]["ini"]
 som(); cred = ""; mus = None
 try:
