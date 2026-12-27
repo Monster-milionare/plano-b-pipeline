@@ -86,6 +86,20 @@ def _fila_valida():
     return cont + lei + [c for c in ok if not c.get("continuacao_de") and not c.get("cidade2100")]
 
 
+def _prontos_cinema(ids: list) -> set:
+    """quais destes ids a fabrica 3D ja deixou renderizados na release prontos3d (motor de cinema)."""
+    ok = set()
+    try:
+        import requests
+        for i in ids[:25]:
+            r = requests.head(f"https://github.com/Monster-milionare/plano-b-pipeline/releases/download/prontos3d/{i}.mp4", allow_redirects=False, timeout=20)
+            if r.status_code in (200, 302):
+                ok.add(i)
+    except Exception as exc:
+        print(f"[programador] nao deu pra ver a fabrica 3D ({str(exc)[:80]})")
+    return ok
+
+
 def planejar(d: date, gravar: bool = True) -> dict:
     import publish
     agora = datetime.now(timezone.utc)
@@ -95,6 +109,7 @@ def planejar(d: date, gravar: bool = True) -> dict:
     pubs = {x["id"]: x for x in _ler(PUB, [])}
     horas = horas_do_dia(d)
     fila = _fila_valida()
+    cinema = _prontos_cinema([c["id"] for c in fila])
     pedidos = (_ler(PEDIDOS, {}).get(d.isoformat()) or {})
     por_id = {c["id"]: c for c in fila}
     usados = {s["id"] for s in ag["shorts"]} | set(pedidos.values())
@@ -109,6 +124,7 @@ def planejar(d: date, gravar: bool = True) -> dict:
             continue
         quer = ORDEM_MOTOR[i % len(ORDEM_MOTOR)]
         livres = [c for c in fila if c["id"] not in usados and c["id"] not in pubs]
+        livres = [c for c in livres if c["id"] in cinema] or livres      # render de cinema pronto sai antes; so sem nenhum pronto usa o motor antigo
         pedido = por_id.get(pedidos.get(str(i)))
         if pedido and pedido["id"] not in pubs:
             escolha = pedido               # slot escolhido a mao (state/pedidos.json)
