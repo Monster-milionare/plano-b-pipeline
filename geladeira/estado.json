@@ -1,0 +1,8 @@
+{
+ "temporada": 1,
+ "dentro": ["tomate", "queijo", "ovo", "pudim", "leite", "pimenta", "brocolis", "cenoura"],
+ "fora": [],
+ "votacoes": [
+  {"episodio": "gel-r01-a-porta-abriu", "A": "salva tomate", "B": "salva leite", "video": "", "votos": null, "resultado": ""}
+ ]
+}
