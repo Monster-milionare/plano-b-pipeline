@@ -1,0 +1,113 @@
+name: Fabrica 3D (Plano B e Barraco na Geladeira)
+
+# Le o roteiro (texto), grava as vozes, renderiza em 18 maquinas com os 12 comandos de cinema e guarda na release "prontos3d".
+# No fim se chama de novo ate encher o estoque. Nao usa o plano Claude. O publish.py do Plano B e o canal da geladeira so baixam o video pronto.
+on:
+  schedule:
+    - cron: "25 */3 * * *"
+  workflow_dispatch:
+    inputs:
+      id:
+        description: "Episodio especifico (vazio = o proximo da fila)"
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
+concurrency:
+  group: fabrica-palco
+  cancel-in-progress: false
+
+env:
+  TZ: America/Sao_Paulo
+
+jobs:
+  escolher:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    outputs:
+      id: ${{ steps.c.outputs.id }}
+      partes: ${{ steps.c.outputs.partes }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main, persist-credentials: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.13"}
+      - run: which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+      - run: pip install -q "edge-tts>=7" numpy
+      - name: Escolher, gravar as vozes e dividir
+        id: c
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PEDIDO: ${{ github.event.inputs.id }}
+        run: |
+          ID="$PEDIDO"; [ -z "$ID" ] && ID=$(python palco3d/fila.py | sed -n 's/^id=//p')
+          if [ -z "$ID" ]; then echo "estoque cheio"; exit 0; fi
+          echo "$ID" | grep -qE '^[a-z0-9-]+$' || { echo "id invalido"; exit 1; }
+          P=$(python palco3d/preparar.py "$ID" ep 18); echo "$P" >> "$GITHUB_OUTPUT"; echo "id=$ID" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v4
+        if: steps.c.outputs.id != ''
+        with: {name: ep, path: ep, retention-days: 7}
+
+  quadros:
+    needs: escolher
+    if: needs.escolher.outputs.id != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      max-parallel: 18
+      matrix:
+        parte: ${{ fromJson(needs.escolher.outputs.partes) }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main, persist-credentials: false}
+      - uses: actions/download-artifact@v4
+        with: {name: ep, path: ep}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.13"}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq libxkbcommon0 libsm6 libxi6 libxxf86vm1 libxfixes3 libgl1 libegl1 libxrender1 >/dev/null
+      - run: pip install -q bpy==5.3.1
+      - run: python palco3d/render.py ep quadros=${{ matrix.parte }} o=q/
+      - uses: actions/upload-artifact@v4
+        with: {name: "q-${{ matrix.parte }}", path: q/*.jpg, retention-days: 3}
+
+  montar:
+    needs: [escolher, quadros]
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      ID: ${{ needs.escolher.outputs.id }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main, persist-credentials: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - uses: actions/download-artifact@v4
+        with: {name: ep, path: ep}
+      - uses: actions/download-artifact@v4
+        with: {pattern: "q-*", path: q, merge-multiple: true}
+      - run: which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+      - run: pip install -q numpy pillow requests opencv-python-headless python-dotenv && python palco3d/montar.py ep q final.mp4
+      - run: mkdir f && mv final.mp4 "f/$ID.mp4" && mv capa.jpg "f/$ID.jpg" && mv creditos.txt "f/$ID.txt" && cp ep/ep.json "f/$ID.json"
+      - uses: actions/upload-artifact@v4
+        with: {name: final, path: f, retention-days: 7}
+
+  guardar:
+    needs: [escolher, montar]
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      actions: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/download-artifact@v4
+        with: {name: final, path: f}
+      - run: |
+          gh release view prontos3d >/dev/null 2>&1 || gh release create prontos3d --title "Episodios 3D prontos" --notes "Fila da fabrica 3D (Plano B e Barraco na Geladeira)"
+          gh release upload prontos3d f/* --clobber
+          gh workflow run fabrica_palco.yml
