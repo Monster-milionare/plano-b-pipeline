@@ -1,6 +1,6 @@
 {
   "serie": "cidade2100",
-  "atualizado": "2026-12-26",
+  "atualizado": "2026-12-27",
   "regra": "se ninguem votar, o Prefeito Robo decide e escolhe robo_escolhe",
   "leis": [
     {
@@ -47,26 +47,26 @@
       "id": "144-cidade2100-lei-04-robo-faz-a-licao",
       "proposta": "o robo faz a licao de casa",
       "video": "sPg5vJC3hxA",
-      "status": "agendada (publica 26/12 19:10Z)",
+      "status": "votada (Parte 2 na fila)",
       "votos": {
-        "A": 0,
+        "A": 1,
         "B": 0
       },
-      "resultado": null,
-      "parte2": null
+      "resultado": "A: APROVADA (o robo faz a licao)",
+      "parte2": "154c-cidade2100-lei-04-parte-2-a-licao-do-robo"
     },
     {
       "lei": 5,
       "id": "145-cidade2100-lei-05-telas-desligam-as-nove",
       "proposta": "desligar as telas as 21h",
       "video": "Jzevi6RYeOQ",
-      "status": "agendada (publica 26/12 14:00Z)",
+      "status": "votada: ninguem votou, Robo decidiu A (Parte 2 na fila)",
       "votos": {
         "A": 0,
         "B": 0
       },
-      "resultado": null,
-      "parte2": null
+      "resultado": "Ninguem votou: o Robo decidiu (A aprovada)",
+      "parte2": "155c-cidade2100-lei-05-parte-2-ninguem-votou"
     },
     {
       "lei": 6,
@@ -209,6 +209,34 @@
       "lei": 16,
       "id": "153-cidade2100-lei-16-uniforme-do-humor",
       "proposta": "uniforme escolar que muda de cor conforme o humor",
+      "video": null,
+      "status": "na fila",
+      "votos": {
+        "A": 0,
+        "B": 0
+      },
+      "resultado": null,
+      "parte2": null,
+      "robo_escolhe": "A"
+    },
+    {
+      "lei": 17,
+      "id": "154c-cidade2100-lei-04-parte-2-a-licao-do-robo",
+      "proposta": "o Robo faz a prova tambem",
+      "video": null,
+      "status": "na fila",
+      "votos": {
+        "A": 0,
+        "B": 0
+      },
+      "resultado": null,
+      "parte2": null,
+      "robo_escolhe": "A"
+    },
+    {
+      "lei": 18,
+      "id": "155c-cidade2100-lei-05-parte-2-ninguem-votou",
+      "proposta": "todas as telas ligam as seis da manha",
       "video": null,
       "status": "na fila",
       "votos": {
