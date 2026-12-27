@@ -1,0 +1,93 @@
+{
+ "id": "gel-b04-cenoura-rama",
+ "canal": "gel",
+ "tipo": "bronca",
+ "ordem": 4,
+ "clima": "padrao",
+ "titulo": "Corta a minha rama!",
+ "titulo_youtube": "A CENOURA fitness murchou e foi tirar satisfação com você",
+ "capa_texto": [
+  [
+   "VOCÊ ME",
+   [
+    255,
+    255,
+    255
+   ],
+   130
+  ],
+  [
+   "MURCHOU!",
+   [
+    255,
+    90,
+    70
+   ],
+   210
+  ]
+ ],
+ "falas": [
+  {
+   "quem": "cenoura",
+   "texto": "Olha o meu shape! Olha o que você fez com o meu shape!",
+   "local": "prateleira",
+   "humor": "bravo",
+   "grito": true
+  },
+  {
+   "quem": "cenoura",
+   "texto": "Me guardou com a rama, sua anta! Esse matagal bebe a minha água toda!",
+   "local": "prateleira",
+   "humor": "bravo",
+   "com": [
+    "brocolis"
+   ]
+  },
+  {
+   "quem": "brocolis",
+   "texto": "Pelo menos te guardaram. Eu tô na gaveta desde terça. Ninguém me ama.",
+   "local": "prateleira",
+   "humor": "triste",
+   "com": [
+    "cenoura"
+   ]
+  },
+  {
+   "quem": "cenoura",
+   "texto": "Corta a rama antes de guardar, {porra}! E refoga ela, que rama também é comida!",
+   "local": "confessionario",
+   "humor": "bravo",
+   "grito": true
+  },
+  {
+   "quem": "narrador",
+   "texto": "O que você faz com a rama? A: uso. B: jogo fora. Comenta e segue o barraco.",
+   "local": "prateleira",
+   "humor": "surpreso",
+   "com": [
+    "cenoura",
+    "brocolis"
+   ]
+  }
+ ],
+ "pergunta": [
+  "A: EU USO",
+  "B: JOGO FORA"
+ ],
+ "descricao": "As folhas puxam a umidade da cenoura e ela murcha mais rápido. Corte a rama antes de guardar e aproveite as folhas em refogados e caldos. Barraco na Geladeira: animação 3D original, humor para maiores de 16.",
+ "comentario_fixado": "A: eu uso ou B: jogo fora? Conta aqui. Qual comida vai dar barraco no próximo?",
+ "chama": "COMENTA E SEGUE O BARRACO",
+ "selo": "BARRACO Nº 4",
+ "tags": [
+  "barraco na geladeira",
+  "festa das comidas",
+  "comida falante",
+  "alimentos falantes",
+  "animação 3d",
+  "humor",
+  "comédia",
+  "reality",
+  "dica de cozinha"
+ ],
+ "semente_musica": 23
+}

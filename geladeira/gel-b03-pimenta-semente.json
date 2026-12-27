@@ -1,0 +1,92 @@
+{
+ "id": "gel-b03-pimenta-semente",
+ "canal": "gel",
+ "tipo": "bronca",
+ "ordem": 3,
+ "clima": "padrao",
+ "titulo": "A ardência não é da semente",
+ "titulo_youtube": "A PIMENTA humilhou quem tira a semente pra não arder",
+ "capa_texto": [
+  [
+   "NÃO É NA",
+   [
+    255,
+    255,
+    255
+   ],
+   130
+  ],
+  [
+   "SEMENTE!",
+   [
+    255,
+    90,
+    70
+   ],
+   210
+  ]
+ ],
+ "falas": [
+  {
+   "quem": "pimenta",
+   "texto": "Tirou a minha semente e achou que eu amansei, otário?",
+   "local": "prateleira",
+   "humor": "ironico"
+  },
+  {
+   "quem": "pimenta",
+   "texto": "A ardência mora na parte branca, aqui dentro! A semente só leva a fama, coitada!",
+   "local": "prateleira",
+   "humor": "feliz",
+   "com": [
+    "tomate"
+   ]
+  },
+  {
+   "quem": "tomate",
+   "texto": "Eu encostei nessa doida e tô chorando desde terça!",
+   "local": "prateleira",
+   "humor": "medo",
+   "com": [
+    "pimenta"
+   ],
+   "grito": true
+  },
+  {
+   "quem": "pimenta",
+   "texto": "E não adianta beber água, seu burro! Toma leite, que ele carrega a ardência embora.",
+   "local": "confessionario",
+   "humor": "ironico"
+  },
+  {
+   "quem": "narrador",
+   "texto": "Você encara pimenta? A: encaro. B: já chorei no banheiro. Comenta e segue o barraco.",
+   "local": "prateleira",
+   "humor": "surpreso",
+   "com": [
+    "pimenta",
+    "tomate"
+   ]
+  }
+ ],
+ "pergunta": [
+  "A: ENCARO",
+  "B: JÁ CHOREI"
+ ],
+ "descricao": "A capsaicina, que faz a pimenta arder, se concentra na parte branca que segura as sementes. Água não resolve porque a capsaicina não se dissolve nela; leite ajuda. Barraco na Geladeira: animação 3D original, humor para maiores de 16.",
+ "comentario_fixado": "A: encaro ou B: já chorei? Conta aqui. Qual comida vai dar barraco no próximo?",
+ "chama": "COMENTA E SEGUE O BARRACO",
+ "selo": "BARRACO Nº 3",
+ "tags": [
+  "barraco na geladeira",
+  "festa das comidas",
+  "comida falante",
+  "alimentos falantes",
+  "animação 3d",
+  "humor",
+  "comédia",
+  "reality",
+  "dica de cozinha"
+ ],
+ "semente_musica": 18
+}

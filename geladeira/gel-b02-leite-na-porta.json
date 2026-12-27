@@ -1,0 +1,93 @@
+{
+ "id": "gel-b02-leite-na-porta",
+ "canal": "gel",
+ "tipo": "bronca",
+ "ordem": 2,
+ "clima": "padrao",
+ "titulo": "Me tira da porta!",
+ "titulo_youtube": "O LEITE perdeu a linha com quem guarda ele na porta",
+ "capa_texto": [
+  [
+   "O LEITE",
+   [
+    255,
+    255,
+    255
+   ],
+   130
+  ],
+  [
+   "AZEDOU!",
+   [
+    255,
+    90,
+    70
+   ],
+   220
+  ]
+ ],
+ "falas": [
+  {
+   "quem": "leite",
+   "texto": "Quem foi o jumento que me botou na porta?!",
+   "local": "prateleira",
+   "humor": "bravo",
+   "grito": true
+  },
+  {
+   "quem": "leite",
+   "texto": "Toda vez que você abre essa {merda} pra pensar na vida, eu tomo um bafo quente na cara!",
+   "local": "prateleira",
+   "humor": "bravo",
+   "com": [
+    "cenoura"
+   ]
+  },
+  {
+   "quem": "cenoura",
+   "texto": "Quinze vezes por dia! Abre, olha, fecha! Vai fazer um agachamento, criatura!",
+   "local": "prateleira",
+   "humor": "bravo",
+   "com": [
+    "leite"
+   ],
+   "grito": true
+  },
+  {
+   "quem": "leite",
+   "texto": "Leite aberto fica lá dentro, no fundo, no friozinho. E lê o meu rótulo, analfabeto!",
+   "local": "confessionario",
+   "humor": "ironico"
+  },
+  {
+   "quem": "narrador",
+   "texto": "Onde fica o leite na sua casa? A: na porta. B: lá dentro. Comenta e segue o barraco.",
+   "local": "prateleira",
+   "humor": "surpreso",
+   "com": [
+    "leite",
+    "cenoura"
+   ]
+  }
+ ],
+ "pergunta": [
+  "A: NA PORTA",
+  "B: LÁ DENTRO"
+ ],
+ "descricao": "A porta é o lugar que mais muda de temperatura na geladeira. Leite aberto dura melhor nas prateleiras de dentro. Depois de aberto, siga o prazo do rótulo. Barraco na Geladeira: animação 3D original, humor para maiores de 16.",
+ "comentario_fixado": "A: na porta ou B: lá dentro? Conta aqui. Qual comida vai dar barraco no próximo?",
+ "chama": "COMENTA E SEGUE O BARRACO",
+ "selo": "BARRACO Nº 2",
+ "tags": [
+  "barraco na geladeira",
+  "festa das comidas",
+  "comida falante",
+  "alimentos falantes",
+  "animação 3d",
+  "humor",
+  "comédia",
+  "reality",
+  "dica de cozinha"
+ ],
+ "semente_musica": 13
+}

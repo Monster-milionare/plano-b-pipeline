@@ -1,0 +1,125 @@
+{
+ "id": "gel-r01-a-porta-abriu",
+ "canal": "gel",
+ "tipo": "reality",
+ "ordem": 1,
+ "clima": "padrao",
+ "titulo": "Oito comidas, uma geladeira",
+ "titulo_youtube": "8 comidas presas numa GELADEIRA e deu barraco. Quem sai hoje? Ep. 1",
+ "capa_texto": [
+  [
+   "DEU BARRACO NA",
+   [
+    255,
+    255,
+    255
+   ],
+   110
+  ],
+  [
+   "GELADEIRA!",
+   [
+    255,
+    206,
+    40
+   ],
+   190
+  ]
+ ],
+ "falas": [
+  {
+   "quem": "tomate",
+   "texto": "Quem foi o desgraçado que {peidou} aqui dentro?!",
+   "local": "prateleira",
+   "humor": "bravo",
+   "com": [
+    "ovo"
+   ],
+   "humor_com": {
+    "ovo": "medo"
+   },
+   "grito": true
+  },
+  {
+   "quem": "queijo",
+   "texto": "Isso não é peido, seu molho de cachorro-quente. Isso é o meu perfume.",
+   "local": "prateleira",
+   "humor": "ironico",
+   "com": [
+    "tomate"
+   ]
+  },
+  {
+   "quem": "pinguim",
+   "texto": "Calem a boca! Começou o Barraco na Geladeira! São oito comidas, e a cada votação, uma vai pra {merda} da pia!",
+   "local": "porta",
+   "humor": "bravo"
+  },
+  {
+   "quem": "ovo",
+   "texto": "Eu não quero morrer! Eu nem nasci ainda!",
+   "local": "prateleira",
+   "humor": "medo",
+   "com": [
+    "pudim"
+   ],
+   "grito": true
+  },
+  {
+   "quem": "pudim",
+   "texto": "Amor, eu tenho calda, eu tenho fã. Você tem casca.",
+   "local": "prateleira",
+   "humor": "ironico",
+   "com": [
+    "ovo"
+   ]
+  },
+  {
+   "quem": "leite",
+   "texto": "Eu venço amanhã, {cacete}! Me respeitem que eu tô azedando de ódio!",
+   "local": "prateleira",
+   "humor": "bravo",
+   "com": [
+    "queijo"
+   ],
+   "grito": true
+  },
+  {
+   "quem": "pinguim",
+   "texto": "Paredão! Tomatino, o barraqueiro. E Seu Leite, o quase coalhada.",
+   "local": "porta",
+   "humor": "surpreso"
+  },
+  {
+   "quem": "narrador",
+   "texto": "Quem você salva? A: Tomatino. B: Seu Leite. Comenta a letra e segue, que o resultado abre o próximo barraco.",
+   "local": "paredao",
+   "humor": "medo",
+   "com": [
+    "tomate",
+    "leite"
+   ]
+  }
+ ],
+ "pergunta": [
+  "A: SALVA TOMATINO",
+  "B: SALVA SEU LEITE"
+ ],
+ "descricao": "Barraco na Geladeira, episódio 1. Oito comidas malcriadas moram na mesma geladeira e quem decide quem fica é você, nos comentários. No paredão de hoje: Tomatino, que briga até com a luz, e Seu Leite, que vence amanhã. Humor para maiores de 16.",
+ "comentario_fixado": "A: salva o Tomatino. B: salva o Seu Leite. O resultado abre o próximo episódio!",
+ "chama": "COMENTA E SEGUE: RESULTADO NO PRÓXIMO",
+ "selo": "TEMPORADA 1 • EP. 1",
+ "tags": [
+  "barraco na geladeira",
+  "festa das comidas",
+  "comida falante",
+  "alimentos falantes",
+  "animação 3d",
+  "humor",
+  "comédia",
+  "reality",
+  "votação",
+  "paredão"
+ ],
+ "semente_musica": 8
+}

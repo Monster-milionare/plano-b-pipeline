@@ -1,0 +1,93 @@
+{
+ "id": "gel-b05-tomate-gelado",
+ "canal": "gel",
+ "tipo": "bronca",
+ "ordem": 5,
+ "clima": "padrao",
+ "titulo": "Eu odeio essa geladeira",
+ "titulo_youtube": "O TOMATE quebrou o barraco: me tira dessa geladeira!",
+ "capa_texto": [
+  [
+   "ME TIRA",
+   [
+    255,
+    255,
+    255
+   ],
+   130
+  ],
+  [
+   "DO GELO!",
+   [
+    255,
+    90,
+    70
+   ],
+   210
+  ]
+ ],
+ "falas": [
+  {
+   "quem": "tomate",
+   "texto": "Que frio do cão! Quem me botou nesse inferno gelado?!",
+   "local": "prateleira",
+   "humor": "bravo",
+   "grito": true
+  },
+  {
+   "quem": "tomate",
+   "texto": "Verde e gelado eu não amadureço direito! Fico sem gosto, com textura de esponja velha!",
+   "local": "prateleira",
+   "humor": "triste",
+   "com": [
+    "leite"
+   ]
+  },
+  {
+   "quem": "leite",
+   "texto": "Você já veio sem gosto da feira, querido.",
+   "local": "prateleira",
+   "humor": "ironico",
+   "com": [
+    "tomate"
+   ]
+  },
+  {
+   "quem": "tomate",
+   "texto": "Me larga na fruteira até eu ficar vermelho! Maduro demais, aí sim, geladeira. E me come logo, {porra}!",
+   "local": "confessionario",
+   "humor": "bravo",
+   "grito": true
+  },
+  {
+   "quem": "narrador",
+   "texto": "Cadê o tomate da sua casa? A: na fruteira. B: na geladeira. Comenta e segue o barraco.",
+   "local": "prateleira",
+   "humor": "surpreso",
+   "com": [
+    "tomate",
+    "leite"
+   ]
+  }
+ ],
+ "pergunta": [
+  "A: NA FRUTEIRA",
+  "B: NA GELADEIRA"
+ ],
+ "descricao": "O frio atrapalha o amadurecimento e tira o sabor do tomate. Deixe em temperatura ambiente até ficar maduro; a geladeira serve para segurar o que já passou do ponto por mais alguns dias. Barraco na Geladeira: animação 3D original, humor para maiores de 16.",
+ "comentario_fixado": "A: na fruteira ou B: na geladeira? Conta aqui. Qual comida vai dar barraco no próximo?",
+ "chama": "COMENTA E SEGUE O BARRACO",
+ "selo": "BARRACO Nº 5",
+ "tags": [
+  "barraco na geladeira",
+  "festa das comidas",
+  "comida falante",
+  "alimentos falantes",
+  "animação 3d",
+  "humor",
+  "comédia",
+  "reality",
+  "dica de cozinha"
+ ],
+ "semente_musica": 28
+}

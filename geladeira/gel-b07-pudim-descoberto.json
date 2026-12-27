@@ -1,0 +1,93 @@
+{
+ "id": "gel-b07-pudim-descoberto",
+ "canal": "gel",
+ "tipo": "bronca",
+ "ordem": 7,
+ "clima": "padrao",
+ "titulo": "Me cobre, pelo amor!",
+ "titulo_youtube": "O PUDIM blogueiro pegou cheiro de cebola e SURTOU",
+ "capa_texto": [
+  [
+   "CHEIRO DE",
+   [
+    255,
+    255,
+    255
+   ],
+   130
+  ],
+  [
+   "CEBOLA?!",
+   [
+    255,
+    90,
+    70
+   ],
+   210
+  ]
+ ],
+ "falas": [
+  {
+   "quem": "pudim",
+   "texto": "Eu tô fedendo a cebola! A cebola, gente!",
+   "local": "prateleira",
+   "humor": "medo",
+   "grito": true
+  },
+  {
+   "quem": "pudim",
+   "texto": "Você me largou descoberta a noite inteira! Eu absorvo tudo, amor, eu sou sensível!",
+   "local": "prateleira",
+   "humor": "bravo",
+   "com": [
+    "queijo"
+   ]
+  },
+  {
+   "quem": "queijo",
+   "texto": "A cebola disse que foi você que se jogou nela.",
+   "local": "prateleira",
+   "humor": "ironico",
+   "com": [
+    "pudim"
+   ]
+  },
+  {
+   "quem": "pudim",
+   "texto": "Doce na geladeira é com tampa, seu mão de vaca! Eu mereço um pote decente, {porra}!",
+   "local": "confessionario",
+   "humor": "bravo",
+   "grito": true
+  },
+  {
+   "quem": "narrador",
+   "texto": "Você cobre o doce? A: sempre. B: nem dá tempo. Comenta e segue o barraco.",
+   "local": "prateleira",
+   "humor": "surpreso",
+   "com": [
+    "pudim",
+    "queijo"
+   ]
+  }
+ ],
+ "pergunta": [
+  "A: SEMPRE",
+  "B: NEM DÁ TEMPO"
+ ],
+ "descricao": "Sobremesas cremosas pegam cheiro de outros alimentos com facilidade e ressecam. Guarde sempre tampadas ou bem cobertas. Barraco na Geladeira: animação 3D original, humor para maiores de 16.",
+ "comentario_fixado": "A: sempre ou B: nem dá tempo? Conta aqui. Qual comida vai dar barraco no próximo?",
+ "chama": "COMENTA E SEGUE O BARRACO",
+ "selo": "BARRACO Nº 7",
+ "tags": [
+  "barraco na geladeira",
+  "festa das comidas",
+  "comida falante",
+  "alimentos falantes",
+  "animação 3d",
+  "humor",
+  "comédia",
+  "reality",
+  "dica de cozinha"
+ ],
+ "semente_musica": 38
+}

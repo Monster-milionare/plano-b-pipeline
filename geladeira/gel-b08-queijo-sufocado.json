@@ -1,0 +1,93 @@
+{
+ "id": "gel-b08-queijo-sufocado",
+ "canal": "gel",
+ "tipo": "bronca",
+ "ordem": 8,
+ "clima": "padrao",
+ "titulo": "Eu preciso respirar",
+ "titulo_youtube": "O QUEIJO velho xingou quem embrulha ele no plástico",
+ "capa_texto": [
+  [
+   "ME TIRA DO",
+   [
+    255,
+    255,
+    255
+   ],
+   130
+  ],
+  [
+   "PLÁSTICO!",
+   [
+    255,
+    206,
+    40
+   ],
+   200
+  ]
+ ],
+ "falas": [
+  {
+   "quem": "queijo",
+   "texto": "Socorro! Me embrulharam em plástico! De novo!",
+   "local": "prateleira",
+   "humor": "medo",
+   "grito": true
+  },
+  {
+   "quem": "queijo",
+   "texto": "Queijo respira, sua besta. No plástico apertado eu suo, e aí sim eu fico podre.",
+   "local": "prateleira",
+   "humor": "ironico",
+   "com": [
+    "ovo"
+   ]
+  },
+  {
+   "quem": "ovo",
+   "texto": "Pera, então isso aí ainda não era podre?!",
+   "local": "prateleira",
+   "humor": "surpreso",
+   "com": [
+    "queijo"
+   ],
+   "grito": true
+  },
+  {
+   "quem": "queijo",
+   "texto": "Papel manteiga primeiro. Depois um pote, sem apertar. Mais respeito com um senhor, {cacete}.",
+   "local": "confessionario",
+   "humor": "ironico"
+  },
+  {
+   "quem": "narrador",
+   "texto": "Como você guarda o queijo? A: no plástico. B: no papel. Comenta e segue o barraco.",
+   "local": "prateleira",
+   "humor": "surpreso",
+   "com": [
+    "queijo",
+    "ovo"
+   ]
+  }
+ ],
+ "pergunta": [
+  "A: NO PLÁSTICO",
+  "B: NO PAPEL"
+ ],
+ "descricao": "Plástico apertado prende a umidade do queijo. Papel manteiga por fora e um pote sem apertar conservam melhor a textura e o sabor. Barraco na Geladeira: animação 3D original, humor para maiores de 16.",
+ "comentario_fixado": "A: no plástico ou B: no papel? Conta aqui. Qual comida vai dar barraco no próximo?",
+ "chama": "COMENTA E SEGUE O BARRACO",
+ "selo": "BARRACO Nº 8",
+ "tags": [
+  "barraco na geladeira",
+  "festa das comidas",
+  "comida falante",
+  "alimentos falantes",
+  "animação 3d",
+  "humor",
+  "comédia",
+  "reality",
+  "dica de cozinha"
+ ],
+ "semente_musica": 43
+}

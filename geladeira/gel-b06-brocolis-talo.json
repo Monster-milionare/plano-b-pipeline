@@ -1,0 +1,92 @@
+{
+ "id": "gel-b06-brocolis-talo",
+ "canal": "gel",
+ "tipo": "bronca",
+ "ordem": 6,
+ "clima": "padrao",
+ "titulo": "Cadê o meu talo?",
+ "titulo_youtube": "O BRÓCOLIS chorou, gritou e jogou a verdade na sua cara",
+ "capa_texto": [
+  [
+   "CADÊ O",
+   [
+    255,
+    255,
+    255
+   ],
+   130
+  ],
+  [
+   "MEU TALO?",
+   [
+    255,
+    206,
+    40
+   ],
+   200
+  ]
+ ],
+ "falas": [
+  {
+   "quem": "brocolis",
+   "texto": "Você jogou metade de mim no lixo. Metade. Que nem a minha ex.",
+   "local": "prateleira",
+   "humor": "triste"
+  },
+  {
+   "quem": "brocolis",
+   "texto": "O talo se come, seu monstro! É só tirar a casca dura e cortar fininho!",
+   "local": "prateleira",
+   "humor": "bravo",
+   "com": [
+    "pudim"
+   ],
+   "grito": true
+  },
+  {
+   "quem": "pudim",
+   "texto": "Amor, ninguém come nem a parte bonita. Imagina o talo.",
+   "local": "prateleira",
+   "humor": "ironico",
+   "com": [
+    "brocolis"
+   ]
+  },
+  {
+   "quem": "brocolis",
+   "texto": "Vai no refogado, na sopa, no arroz. Eu sirvo pra tudo e ninguém me chama, {merda}!",
+   "local": "confessionario",
+   "humor": "triste"
+  },
+  {
+   "quem": "narrador",
+   "texto": "E o talo do brócolis? A: eu como. B: vai pro lixo. Comenta e segue o barraco.",
+   "local": "prateleira",
+   "humor": "surpreso",
+   "com": [
+    "brocolis",
+    "pudim"
+   ]
+  }
+ ],
+ "pergunta": [
+  "A: EU COMO",
+  "B: VAI PRO LIXO"
+ ],
+ "descricao": "O talo do brócolis é comestível e nutritivo. Descasque a parte mais dura, corte fino e use em refogados, sopas e no arroz. Barraco na Geladeira: animação 3D original, humor para maiores de 16.",
+ "comentario_fixado": "A: eu como ou B: vai pro lixo? Conta aqui. Qual comida vai dar barraco no próximo?",
+ "chama": "COMENTA E SEGUE O BARRACO",
+ "selo": "BARRACO Nº 6",
+ "tags": [
+  "barraco na geladeira",
+  "festa das comidas",
+  "comida falante",
+  "alimentos falantes",
+  "animação 3d",
+  "humor",
+  "comédia",
+  "reality",
+  "dica de cozinha"
+ ],
+ "semente_musica": 33
+}

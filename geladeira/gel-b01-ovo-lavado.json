@@ -1,0 +1,93 @@
+{
+ "id": "gel-b01-ovo-lavado",
+ "canal": "gel",
+ "tipo": "bronca",
+ "ordem": 1,
+ "clima": "padrao",
+ "titulo": "Não me lava!",
+ "titulo_youtube": "O OVO surtou: para de fazer isso antes de guardar!",
+ "capa_texto": [
+  [
+   "O OVO",
+   [
+    255,
+    255,
+    255
+   ],
+   130
+  ],
+  [
+   "SURTOU!",
+   [
+    255,
+    90,
+    70
+   ],
+   230
+  ]
+ ],
+ "falas": [
+  {
+   "quem": "ovo",
+   "texto": "Tira a mão de mim, seu maníaco da esponja!",
+   "local": "prateleira",
+   "humor": "bravo",
+   "grito": true
+  },
+  {
+   "quem": "ovo",
+   "texto": "Você me lavou, animal! Minha casca tem uma proteção! Agora a sujeira entra pelos furinhos!",
+   "local": "prateleira",
+   "humor": "medo",
+   "com": [
+    "queijo"
+   ]
+  },
+  {
+   "quem": "queijo",
+   "texto": "Furinho? Bem-vindo ao clube, garoto.",
+   "local": "prateleira",
+   "humor": "ironico",
+   "com": [
+    "ovo"
+   ]
+  },
+  {
+   "quem": "ovo",
+   "texto": "Lava só na hora de usar, {cacete}! E me tira da porta, que aqui eu chacoalho igual maraca!",
+   "local": "confessionario",
+   "humor": "bravo",
+   "grito": true
+  },
+  {
+   "quem": "narrador",
+   "texto": "E na sua casa, o ovo toma banho? A: toma. B: nunca. Comenta e segue o barraco.",
+   "local": "prateleira",
+   "humor": "surpreso",
+   "com": [
+    "ovo",
+    "queijo"
+   ]
+  }
+ ],
+ "pergunta": [
+  "A: TOMA BANHO",
+  "B: NUNCA"
+ ],
+ "descricao": "Lavar o ovo antes de guardar tira a proteção natural da casca. Lave só na hora de usar e guarde na parte de dentro da geladeira, não na porta. Barraco na Geladeira: animação 3D original, humor para maiores de 16.",
+ "comentario_fixado": "A: toma banho ou B: nunca? Conta aqui. Qual comida vai dar barraco no próximo?",
+ "chama": "COMENTA E SEGUE O BARRACO",
+ "selo": "BARRACO Nº 1",
+ "tags": [
+  "barraco na geladeira",
+  "festa das comidas",
+  "comida falante",
+  "alimentos falantes",
+  "animação 3d",
+  "humor",
+  "comédia",
+  "reality",
+  "dica de cozinha"
+ ],
+ "semente_musica": 8
+}
