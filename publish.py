@@ -11,6 +11,7 @@ O que ja foi publicado fica em state/publicados.json; o que foi medido em state/
 """
 import argparse
 import json
+import os
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
@@ -20,7 +21,29 @@ import estilos
 import render
 
 
+def _pronto_3d(c, saida):
+    import requests
+    base = f"https://github.com/{os.environ.get('GITHUB_REPOSITORY', 'Monster-milionare/plano-b-pipeline')}/releases/download/prontos3d/{c['id']}"
+    try:
+        v = requests.get(base + ".mp4", timeout=180)
+        if v.status_code != 200 or len(v.content) < 1_000_000:
+            return None
+        saida.parent.mkdir(parents=True, exist_ok=True); saida.write_bytes(v.content)
+        k = requests.get(base + ".jpg", timeout=60)
+        if k.status_code == 200:
+            (saida.parent / f"{c['id']}_pronto.jpg").write_bytes(k.content)
+        t = requests.get(base + ".txt", timeout=60)
+        print(f"[publish] {c['id']}: usando o render de cinema pronto da fabrica 3D", flush=True)
+        return {"faixas": [(0, 0, x) for x in (t.text if t.status_code == 200 else "").splitlines() if x.strip()]}
+    except Exception as exc:
+        print(f"[publish] release 3D indisponivel ({str(exc)[:100]}): render antigo", flush=True)
+        return None
+
+
 def _renderizar(c, saida, estilo):
+    r = _pronto_3d(c, saida)            # motor de cinema novo (palco3d): a fabrica ja deixou o video pronto na release
+    if r:
+        return r
     if c.get("motor") != "classico":
         import render3d
         return render3d.render_pov3d(c, saida, estilo)
@@ -28,7 +51,7 @@ def _renderizar(c, saida, estilo):
 
 PUB = config.STATE_DIR / "publicados.json"
 VIDEOS = config.STATE_DIR / "videos.json"
-HASHTAGS = "#shorts #historia #historiaalternativa #eseo #curiosidades #brasil"
+HASHTAGS = "#shorts #cidade2100 #futuro #animacao3d #curiosidades #brasil"
 
 
 class CotaEsgotada(Exception):
@@ -110,8 +133,8 @@ def _descricao(c: dict) -> str:
     cred = ""
     if c.get("_creditos_musica"):
         cred = "\n\nMúsica:\n" + "\n".join(dict.fromkeys(c["_creditos_musica"]))
-    return (topo + (f"{fixo}\n\n" if fixo else "") + f"{c['descricao']}\n\nSe inscreva no Plano B da História: toda semana, um \"e se...\" que muda o mundo.\n"
-            f"Comente qual história alternativa você quer ver no próximo vídeo!\n\n"
+    return (topo + (f"{fixo}\n\n" if fixo else "") + f"{c['descricao']}\n\nSe inscreva: na CIDADE 2100, toda lei é votada por VOCÊ e o resultado sai no canal.\n"
+            f"Comente qual lei absurda o Prefeito Robô vai inventar agora!\n\n"
             f"Conteúdo especulativo e educativo: os fatos citados são históricos, as hipóteses são imaginação.{cred}\n\n{HASHTAGS}")
 
 
@@ -142,8 +165,8 @@ def registrar(c: dict, video_id: str, estilo: str, agora_iso: str, ig_id=None, a
 
 
 def _legenda_ig(c: dict) -> str:
-    return (f"{c['titulo']}\n\nSegue @planobdahistoria pra mais histórias alternativas! Comenta qual quer ver.\n\n"
-            f"#historia #historiaalternativa #eseo #curiosidades #brasil")
+    return (f"{c['titulo']}\n\nVota nos comentários e segue @planobdahistoria pra ver quem ganhou!\n\n"
+            f"#cidade2100 #futuro #animacao3d #robo #curiosidades")
 
 
 def _so_instagram(fila: list, a) -> int:
@@ -264,7 +287,9 @@ def main() -> int:
         try:
             import thumb
             import upload as _up
-            th = thumb.gerar(c, estilo, config.OUT_DIR / f"{c['id']}_thumb.jpg", video=saida)  # fundo = quadro do proprio video
+            th = config.OUT_DIR / f"{c['id']}_pronto.jpg"
+            if not th.exists():
+                th = thumb.gerar(c, estilo, config.OUT_DIR / f"{c['id']}_thumb.jpg", video=saida)  # fundo = quadro do proprio video
             _up.set_thumbnail(vid, th)
             print("[publish] thumbnail customizada enviada", flush=True)
         except Exception as exc:
