@@ -1,0 +1,64 @@
+name: Elenco 2.0 (vozes extremas, sotaque do Brasil)
+
+on:
+  workflow_dispatch:
+    inputs:
+      quem:
+        description: "Lista JSON de personagens"
+        required: false
+        default: '["tomate", "queijo", "ovo", "pudim", "leite", "pimenta", "brocolis", "cenoura", "pinguim", "narrador_gel", "robo", "mae", "narrador_ma", "narradora_ma"]'
+      pacote:
+        description: "Nome do arquivo de saida"
+        required: false
+        default: "elenco2"
+
+permissions:
+  contents: write
+
+jobs:
+  voz:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        quem: ${{ fromJson(github.event.inputs.quem) }}
+    defaults:
+      run:
+        working-directory: palco3d/vozes2
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main, persist-credentials: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg sox >/dev/null; pip install -q uv
+      - name: Desenhar a voz
+        run: uv venv -q q && . q/bin/activate && uv pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu && uv pip install -q qwen-tts==0.1.1 soundfile faster-whisper && python p1_desenho.py ${{ matrix.quem }}
+      - name: Motor A (portugues do Brasil)
+        continue-on-error: true
+        run: uv venv -q c && . c/bin/activate && uv pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu && uv pip install -q chatterbox-tts==0.1.7 "setuptools<81" && python p2_chatter.py ${{ matrix.quem }}
+      - name: Motor B
+        continue-on-error: true
+        run: uv venv -q o && . o/bin/activate && uv pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu && uv pip install -q omnivoice soundfile && python p3_omni.py ${{ matrix.quem }}
+      - name: Medir sotaque e clareza
+        if: always()
+        run: . q/bin/activate && python p4_fones.py ${{ matrix.quem }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: "v-${{ matrix.quem }}", path: palco3d/vozes2/v, retention-days: 7}
+
+  juntar:
+    needs: voz
+    if: always()
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      P: ${{ github.event.inputs.pacote }}
+    steps:
+      - uses: actions/download-artifact@v4
+        with: {pattern: "v-*", path: v, merge-multiple: true}
+      - run: |
+          cd v && zip -q ../$P.zip * && cd ..
+          gh release view vozes >/dev/null 2>&1 || gh release create vozes --prerelease --title "Teste de vozes" --notes "Amostras do elenco"
+          gh release upload vozes $P.zip --clobber
