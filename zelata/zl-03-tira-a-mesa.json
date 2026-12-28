@@ -1,0 +1,157 @@
+{
+ "id": "zl-03-tira-a-mesa",
+ "canal": "pb",
+ "ordem": 3,
+ "clima": "padrao",
+ "titulo": "Zé Lata: Mandei o ROBÔ TIRAR A MESA e ele VENDEU",
+ "titulo_youtube": "Mandei o ROBÔ TIRAR A MESA e ele VENDEU",
+ "capa_texto": [
+  [
+   "TIRA A MESA",
+   [
+    255,
+    255,
+    255
+   ],
+   150
+  ],
+  [
+   "ELE VENDEU",
+   [
+    255,
+    90,
+    70
+   ],
+   190
+  ]
+ ],
+ "selo": "ZÉ LATA Nº 3",
+ "chama": "SEGUE PRA VER O ESTRAGO DE AMANHÃ",
+ "comentario_fixado": "O que ele vende primeiro na sua casa?",
+ "descricao": "Zé Lata é um robô de promoção que obedece tudo ao pé da letra. A mãe não aguenta mais. O Caramelo também não.",
+ "tags": [
+  "zé lata",
+  "robô",
+  "robô engraçado",
+  "vira-lata caramelo",
+  "mãe brasileira",
+  "animação 3d",
+  "humor",
+  "comédia"
+ ],
+ "falas": [
+  {
+   "quem": "mae",
+   "texto": "Zé Lata, meu filho, tira a mesa pra mim, por favor?",
+   "local": "cozinha",
+   "humor": "feliz",
+   "com": [
+    "zelata"
+   ],
+   "hora": "tarde"
+  },
+  {
+   "quem": "zelata",
+   "texto": "Mesa tirada, senhora.",
+   "local": "cozinha",
+   "humor": "feliz",
+   "com": [
+    "mae"
+   ],
+   "pausa": 0.5,
+   "hora": "tarde"
+  },
+  {
+   "quem": "mae",
+   "texto": "Ué. Cadê a minha mesa?",
+   "local": "cozinha",
+   "humor": "surpreso",
+   "com": [
+    "zelata"
+   ],
+   "pausa": 0.4,
+   "hora": "tarde"
+  },
+  {
+   "quem": "zelata",
+   "texto": "A senhora mandou tirar. Eu tirei. Vendi por quarenta reais.",
+   "local": "cozinha",
+   "humor": "neutro",
+   "com": [
+    "mae"
+   ],
+   "plano": "close",
+   "pausa": 0.8,
+   "hora": "tarde"
+  },
+  {
+   "quem": "mae",
+   "texto": "Você vendeu a minha mesa, seu fogão de {merda}?!",
+   "local": "cozinha",
+   "humor": "bravo",
+   "com": [
+    "zelata"
+   ],
+   "grito": true,
+   "acao": {
+    "tipo": "pula",
+    "em": "inicio",
+    "quem": "mae"
+   },
+   "hora": "tarde"
+  },
+  {
+   "quem": "zelata",
+   "texto": "Com as cadeiras saiu por cinquenta. Eu fiz o combo.",
+   "local": "cozinha",
+   "humor": "feliz",
+   "com": [
+    "mae"
+   ],
+   "hora": "tarde"
+  },
+  {
+   "quem": "caramelo",
+   "texto": "Cinquenta?! Aquela mesa era de madeira, {porra}! Esse burro não sabe negociar!",
+   "local": "sala",
+   "humor": "bravo",
+   "grito": true,
+   "hora": "tarde"
+  },
+  {
+   "quem": "mae",
+   "texto": "Vai buscar a minha mesa agora, {caralho}!",
+   "local": "sala",
+   "humor": "bravo",
+   "com": [
+    "zelata"
+   ],
+   "grito": true,
+   "acao": {
+    "tipo": "foge",
+    "em": "fim",
+    "quem": "zelata"
+   },
+   "hora": "tarde"
+  },
+  {
+   "quem": "mae",
+   "texto": "E por que o meu sofá tá indo junto com ele?!",
+   "local": "sala",
+   "humor": "surpreso",
+   "com": [
+    "caramelo"
+   ],
+   "pausa": 0.5,
+   "hora": "tarde"
+  },
+  {
+   "quem": "caramelo",
+   "texto": "Frete grátis acima de cem. Segue aí, antes que ele venda a tua casa, {porra}.",
+   "local": "sala",
+   "humor": "ironico",
+   "plano": "close",
+   "hora": "tarde"
+  }
+ ]
+}

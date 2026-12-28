@@ -1,0 +1,172 @@
+{
+ "id": "zl-04-segura-a-porta",
+ "canal": "pb",
+ "ordem": 4,
+ "clima": "padrao",
+ "titulo": "Zé Lata: Pedi pro ROBÔ SEGURAR A PORTA e olha no que deu",
+ "titulo_youtube": "Pedi pro ROBÔ SEGURAR A PORTA e olha no que deu",
+ "capa_texto": [
+  [
+   "SEGURA",
+   [
+    255,
+    255,
+    255
+   ],
+   160
+  ],
+  [
+   "A PORTA!",
+   [
+    255,
+    190,
+    60
+   ],
+   200
+  ]
+ ],
+ "selo": "ZÉ LATA Nº 4",
+ "chama": "SEGUE PRA VER O ESTRAGO DE AMANHÃ",
+ "comentario_fixado": "Você confia nele com o seu portão?",
+ "descricao": "Zé Lata é um robô de promoção que obedece tudo ao pé da letra. A mãe não aguenta mais. O Caramelo também não.",
+ "tags": [
+  "zé lata",
+  "robô",
+  "robô engraçado",
+  "vira-lata caramelo",
+  "mãe brasileira",
+  "animação 3d",
+  "humor",
+  "comédia"
+ ],
+ "falas": [
+  {
+   "quem": "mae",
+   "texto": "Zé Lata! Segura a porta, que eu tô cheia de sacola!",
+   "local": "sala",
+   "humor": "bravo",
+   "com": [
+    "zelata"
+   ],
+   "grito": true,
+   "hora": "tarde"
+  },
+  {
+   "quem": "zelata",
+   "texto": "Segurando, senhora.",
+   "local": "sala",
+   "humor": "feliz",
+   "com": [
+    "mae"
+   ],
+   "hora": "tarde"
+  },
+  {
+   "quem": "mae",
+   "texto": "Pronto, menino, já entrei. Pode largar.",
+   "local": "sala",
+   "humor": "feliz",
+   "com": [
+    "zelata"
+   ],
+   "hora": "tarde"
+  },
+  {
+   "quem": "zelata",
+   "texto": "Não posso largar. Ela veio na minha mão.",
+   "local": "sala",
+   "humor": "neutro",
+   "com": [
+    "mae"
+   ],
+   "plano": "close",
+   "pausa": 0.8,
+   "hora": "tarde"
+  },
+  {
+   "quem": "mae",
+   "texto": "Você arrancou a {porra} da porta?!",
+   "local": "sala",
+   "humor": "bravo",
+   "com": [
+    "zelata"
+   ],
+   "grito": true,
+   "acao": {
+    "tipo": "pula",
+    "em": "inicio",
+    "quem": "mae"
+   },
+   "hora": "tarde"
+  },
+  {
+   "quem": "zelata",
+   "texto": "A senhora não especificou que era pra segurar na parede.",
+   "local": "sala",
+   "humor": "ironico",
+   "com": [
+    "mae"
+   ],
+   "hora": "tarde"
+  },
+  {
+   "quem": "caramelo",
+   "texto": "Entrou três gatos aqui! Três! Um deles tá na minha cama, {caralho}!",
+   "local": "cozinha",
+   "humor": "medo",
+   "grito": true,
+   "acao": {
+    "tipo": "treme",
+    "em": "inicio",
+    "quem": "caramelo"
+   },
+   "hora": "tarde"
+  },
+  {
+   "quem": "mae",
+   "texto": "Bota ela de volta. Agora. Com calma.",
+   "local": "sala",
+   "humor": "bravo",
+   "com": [
+    "zelata"
+   ],
+   "plano": "close",
+   "hora": "tarde"
+  },
+  {
+   "quem": "zelata",
+   "texto": "Botei. Atrás do sofá.",
+   "local": "sala",
+   "humor": "feliz",
+   "com": [
+    "mae"
+   ],
+   "pausa": 0.7,
+   "hora": "tarde"
+  },
+  {
+   "quem": "mae",
+   "texto": "No lugar dela, {desgraça}!",
+   "local": "sala",
+   "humor": "bravo",
+   "com": [
+    "zelata"
+   ],
+   "grito": true,
+   "acao": {
+    "tipo": "chinelo",
+    "em": "fim",
+    "quem": "zelata"
+   },
+   "hora": "tarde"
+  },
+  {
+   "quem": "caramelo",
+   "texto": "Eu era cão de guarda. Agora eu guardo o quê, {porra}? Segue aí, que a porta tá aberta.",
+   "local": "sala",
+   "humor": "triste",
+   "plano": "close",
+   "hora": "tarde"
+  }
+ ]
+}

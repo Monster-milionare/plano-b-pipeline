@@ -1,0 +1,159 @@
+{
+ "id": "zl-02-olho-no-feijao",
+ "canal": "pb",
+ "ordem": 2,
+ "clima": "padrao",
+ "titulo": "Zé Lata: Pedi pro ROBÔ jogar um OLHO no FEIJÃO",
+ "titulo_youtube": "Pedi pro ROBÔ jogar um OLHO no FEIJÃO",
+ "capa_texto": [
+  [
+   "JOGA UM",
+   [
+    255,
+    255,
+    255
+   ],
+   140
+  ],
+  [
+   "OLHO NO FEIJÃO",
+   [
+    255,
+    190,
+    60
+   ],
+   170
+  ]
+ ],
+ "selo": "ZÉ LATA Nº 2",
+ "chama": "SEGUE PRA VER O ESTRAGO DE AMANHÃ",
+ "comentario_fixado": "Qual parte ele joga da próxima vez?",
+ "descricao": "Zé Lata é um robô de promoção que obedece tudo ao pé da letra. A mãe não aguenta mais. O Caramelo também não.",
+ "tags": [
+  "zé lata",
+  "robô",
+  "robô engraçado",
+  "vira-lata caramelo",
+  "mãe brasileira",
+  "animação 3d",
+  "humor",
+  "comédia"
+ ],
+ "falas": [
+  {
+   "quem": "mae",
+   "texto": "Zé Lata, joga um olho no feijão pra mim?",
+   "local": "cozinha",
+   "humor": "feliz",
+   "com": [
+    "zelata"
+   ],
+   "hora": "manha"
+  },
+  {
+   "quem": "zelata",
+   "texto": "Entendido, senhora. Qual olho?",
+   "local": "cozinha",
+   "humor": "neutro",
+   "com": [
+    "mae"
+   ],
+   "plano": "close",
+   "pausa": 0.6,
+   "hora": "manha"
+  },
+  {
+   "quem": "mae",
+   "texto": "Qualquer um, menino! Eu vou tomar meu banho.",
+   "local": "cozinha",
+   "humor": "ironico",
+   "com": [
+    "zelata"
+   ],
+   "hora": "manha"
+  },
+  {
+   "quem": "caramelo",
+   "texto": "Ela não devia ter falado isso.",
+   "local": "sala",
+   "humor": "surpreso",
+   "plano": "close",
+   "pausa": 0.7,
+   "hora": "manha"
+  },
+  {
+   "quem": "mae",
+   "texto": "Zé Lata! Que {porra} é essa boiando no meu feijão?!",
+   "local": "cozinha",
+   "humor": "bravo",
+   "com": [
+    "zelata"
+   ],
+   "grito": true,
+   "acao": {
+    "tipo": "pula",
+    "em": "inicio",
+    "quem": "mae"
+   },
+   "hora": "manha"
+  },
+  {
+   "quem": "zelata",
+   "texto": "Meu olho esquerdo. Eu joguei, como a senhora pediu.",
+   "local": "cozinha",
+   "humor": "feliz",
+   "com": [
+    "mae"
+   ],
+   "plano": "close",
+   "pausa": 0.6,
+   "hora": "manha"
+  },
+  {
+   "quem": "mae",
+   "texto": "Era pra ficar de olho, sua torradeira do {caralho}!",
+   "local": "cozinha",
+   "humor": "bravo",
+   "com": [
+    "zelata"
+   ],
+   "grito": true,
+   "hora": "manha"
+  },
+  {
+   "quem": "zelata",
+   "texto": "Ele ficou de olho. Ele viu tudo. O feijão queimou.",
+   "local": "cozinha",
+   "humor": "neutro",
+   "com": [
+    "mae"
+   ],
+   "pausa": 0.8,
+   "hora": "manha"
+  },
+  {
+   "quem": "mae",
+   "texto": "Eu vou te vender no ferro velho, {desgraça}!",
+   "local": "cozinha",
+   "humor": "bravo",
+   "com": [
+    "zelata"
+   ],
+   "grito": true,
+   "acao": {
+    "tipo": "chinelo",
+    "em": "fim",
+    "quem": "zelata"
+   },
+   "hora": "manha"
+  },
+  {
+   "quem": "caramelo",
+   "texto": "Eu comi o olho. Tava bom pra {caralho}. Segue aí, que amanhã tem mais.",
+   "local": "sala",
+   "humor": "ironico",
+   "plano": "close",
+   "hora": "manha"
+  }
+ ]
+}

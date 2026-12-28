@@ -1,0 +1,175 @@
+{
+ "id": "zl-05-abaixa-o-fogo",
+ "canal": "pb",
+ "ordem": 5,
+ "clima": "padrao",
+ "titulo": "Zé Lata: Mandei o ROBÔ ABAIXAR O FOGO e ele abaixou MESMO",
+ "titulo_youtube": "Mandei o ROBÔ ABAIXAR O FOGO e ele abaixou MESMO",
+ "capa_texto": [
+  [
+   "ABAIXA",
+   [
+    255,
+    255,
+    255
+   ],
+   160
+  ],
+  [
+   "O FOGO!",
+   [
+    255,
+    90,
+    40
+   ],
+   210
+  ]
+ ],
+ "selo": "ZÉ LATA Nº 5",
+ "chama": "SEGUE PRA VER O ESTRAGO DE AMANHÃ",
+ "comentario_fixado": "Qual ordem você NUNCA daria pra ele?",
+ "descricao": "Zé Lata é um robô de promoção que obedece tudo ao pé da letra. A mãe não aguenta mais. O Caramelo também não.",
+ "tags": [
+  "zé lata",
+  "robô",
+  "robô engraçado",
+  "vira-lata caramelo",
+  "mãe brasileira",
+  "animação 3d",
+  "humor",
+  "comédia"
+ ],
+ "falas": [
+  {
+   "quem": "mae",
+   "texto": "Zé Lata, abaixa o fogo, que o arroz tá queimando!",
+   "local": "cozinha",
+   "humor": "bravo",
+   "com": [
+    "zelata"
+   ],
+   "grito": true,
+   "hora": "manha"
+  },
+  {
+   "quem": "zelata",
+   "texto": "Abaixei, senhora.",
+   "local": "cozinha",
+   "humor": "feliz",
+   "com": [
+    "mae"
+   ],
+   "pausa": 0.5,
+   "hora": "manha"
+  },
+  {
+   "quem": "mae",
+   "texto": "Então por que ainda tá cheirando a queimado?",
+   "local": "cozinha",
+   "humor": "surpreso",
+   "com": [
+    "zelata"
+   ],
+   "hora": "manha"
+  },
+  {
+   "quem": "zelata",
+   "texto": "Eu abaixei o fogo até o chão. Agora é o tapete.",
+   "local": "cozinha",
+   "humor": "neutro",
+   "com": [
+    "mae"
+   ],
+   "plano": "close",
+   "pausa": 0.8,
+   "hora": "manha"
+  },
+  {
+   "quem": "mae",
+   "texto": "Tá pegando fogo na minha casa, seu {merda}!",
+   "local": "cozinha",
+   "humor": "medo",
+   "com": [
+    "zelata"
+   ],
+   "grito": true,
+   "acao": {
+    "tipo": "pula",
+    "em": "inicio",
+    "quem": "mae"
+   },
+   "hora": "manha"
+  },
+  {
+   "quem": "zelata",
+   "texto": "Tecnicamente, só na sala.",
+   "local": "cozinha",
+   "humor": "feliz",
+   "com": [
+    "mae"
+   ],
+   "plano": "close",
+   "hora": "manha"
+  },
+  {
+   "quem": "caramelo",
+   "texto": "Era o meu tapete, {caralho}! Eu dormia ali!",
+   "local": "sala",
+   "humor": "medo",
+   "grito": true,
+   "acao": {
+    "tipo": "foge",
+    "em": "fim",
+    "quem": "caramelo"
+   },
+   "hora": "manha"
+  },
+  {
+   "quem": "mae",
+   "texto": "Joga água, Zé! Joga água!",
+   "local": "cozinha",
+   "humor": "medo",
+   "com": [
+    "zelata"
+   ],
+   "grito": true,
+   "hora": "manha"
+  },
+  {
+   "quem": "zelata",
+   "texto": "Com gás ou sem gás?",
+   "local": "cozinha",
+   "humor": "feliz",
+   "com": [
+    "mae"
+   ],
+   "plano": "close",
+   "pausa": 0.8,
+   "hora": "manha"
+  },
+  {
+   "quem": "mae",
+   "texto": "{Puta} que {pariu}!",
+   "local": "cozinha",
+   "humor": "bravo",
+   "com": [
+    "zelata"
+   ],
+   "grito": true,
+   "acao": {
+    "tipo": "panela",
+    "em": "fim",
+    "quem": "zelata"
+   },
+   "hora": "manha"
+  },
+  {
+   "quem": "caramelo",
+   "texto": "Hoje eu durmo no vizinho. Segue aí, se tiver casa amanhã.",
+   "local": "sala",
+   "humor": "ironico",
+   "plano": "close",
+   "hora": "manha"
+  }
+ ]
+}

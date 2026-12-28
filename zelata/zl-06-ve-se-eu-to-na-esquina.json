@@ -1,0 +1,169 @@
+{
+ "id": "zl-06-ve-se-eu-to-na-esquina",
+ "canal": "pb",
+ "ordem": 6,
+ "clima": "padrao",
+ "titulo": "Zé Lata: Falei pro ROBÔ: vai ver se eu tô na ESQUINA",
+ "titulo_youtube": "Falei pro ROBÔ: vai ver se eu tô na ESQUINA",
+ "capa_texto": [
+  [
+   "VÊ SE EU TÔ",
+   [
+    255,
+    255,
+    255
+   ],
+   150
+  ],
+  [
+   "NA ESQUINA",
+   [
+    255,
+    190,
+    60
+   ],
+   190
+  ]
+ ],
+ "selo": "ZÉ LATA Nº 6",
+ "chama": "SEGUE PRA VER O ESTRAGO DE AMANHÃ",
+ "comentario_fixado": "Qual expressão a gente testa nele amanhã?",
+ "descricao": "Zé Lata é um robô de promoção que obedece tudo ao pé da letra. A mãe não aguenta mais. O Caramelo também não.",
+ "tags": [
+  "zé lata",
+  "robô",
+  "robô engraçado",
+  "vira-lata caramelo",
+  "mãe brasileira",
+  "animação 3d",
+  "humor",
+  "comédia"
+ ],
+ "falas": [
+  {
+   "quem": "mae",
+   "texto": "Some da minha frente, Zé Lata! Vai ver se eu tô na esquina!",
+   "local": "sala",
+   "humor": "bravo",
+   "com": [
+    "zelata"
+   ],
+   "grito": true,
+   "hora": "tarde"
+  },
+  {
+   "quem": "zelata",
+   "texto": "Entendido. Volto já.",
+   "local": "sala",
+   "humor": "feliz",
+   "com": [
+    "mae"
+   ],
+   "acao": {
+    "tipo": "foge",
+    "em": "fim",
+    "quem": "zelata"
+   },
+   "hora": "tarde"
+  },
+  {
+   "quem": "caramelo",
+   "texto": "Ele foi mesmo. Ele foi na {porra} da esquina.",
+   "local": "sala",
+   "humor": "surpreso",
+   "com": [
+    "mae"
+   ],
+   "plano": "close",
+   "pausa": 0.6,
+   "hora": "tarde"
+  },
+  {
+   "quem": "zelata",
+   "texto": "Voltei. A senhora não está na esquina.",
+   "local": "sala",
+   "humor": "neutro",
+   "com": [
+    "mae"
+   ],
+   "hora": "tarde"
+  },
+  {
+   "quem": "mae",
+   "texto": "Eu sei que eu não tô na esquina, sua lata de sardinha!",
+   "local": "sala",
+   "humor": "bravo",
+   "com": [
+    "zelata"
+   ],
+   "grito": true,
+   "hora": "tarde"
+  },
+  {
+   "quem": "zelata",
+   "texto": "Fiquei preocupado. A polícia já está procurando a senhora.",
+   "local": "sala",
+   "humor": "triste",
+   "com": [
+    "mae"
+   ],
+   "plano": "close",
+   "pausa": 0.8,
+   "hora": "tarde"
+  },
+  {
+   "quem": "mae",
+   "texto": "Você chamou a polícia pra me procurar, {caralho}?!",
+   "local": "sala",
+   "humor": "bravo",
+   "com": [
+    "zelata"
+   ],
+   "grito": true,
+   "acao": {
+    "tipo": "pula",
+    "em": "inicio",
+    "quem": "mae"
+   },
+   "hora": "tarde"
+  },
+  {
+   "quem": "zelata",
+   "texto": "E colei cartaz no poste. Usei a foto do seu documento.",
+   "local": "sala",
+   "humor": "feliz",
+   "com": [
+    "mae"
+   ],
+   "pausa": 0.8,
+   "hora": "tarde"
+  },
+  {
+   "quem": "mae",
+   "texto": "A foto do documento não, {desgraça}! Tudo menos a foto!",
+   "local": "sala",
+   "humor": "medo",
+   "com": [
+    "zelata"
+   ],
+   "grito": true,
+   "acao": {
+    "tipo": "chinelo",
+    "em": "fim",
+    "quem": "zelata"
+   },
+   "hora": "tarde"
+  },
+  {
+   "quem": "caramelo",
+   "texto": "Tão dando dez reais de recompensa. Eu vou te entregar, {porra}. Segue aí.",
+   "local": "sala",
+   "humor": "ironico",
+   "com": [
+    "mae"
+   ],
+   "plano": "close",
+   "hora": "tarde"
+  }
+ ]
+}

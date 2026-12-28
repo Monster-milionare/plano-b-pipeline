@@ -2,7 +2,7 @@
  "id": "zl-01-banho-no-caramelo",
  "canal": "pb",
  "clima": "padrao",
- "titulo": "ZÉ LATA: dá um banho no Caramelo",
+ "titulo": "Zé Lata: Mandei o ROBÔ dar banho no CARAMELO",
  "local": "sala",
  "hora": "tarde",
  "falas": [
@@ -171,5 +171,7 @@
   "humor",
   "comédia",
   "família brasileira"
- ]
+ ],
+ "ordem": 1,
+ "comentario_fixado": "Qual ordem você daria pro Zé Lata?"
 }
