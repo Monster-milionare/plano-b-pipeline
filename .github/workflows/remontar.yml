@@ -1,0 +1,36 @@
+name: Remontar episodio 3D (reaproveita os quadros ja feitos)
+
+# Refaz so som, legenda e capa usando os quadros guardados de uma rodada antiga da Fabrica 3D (ficam 7 dias). Nao entra na fila da fabrica.
+on:
+  workflow_dispatch:
+    inputs:
+      rodada:
+        description: "Numero da rodada (final do link /actions/runs/NUMERO)"
+        required: true
+
+permissions:
+  contents: write
+  actions: read
+
+jobs:
+  remontar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      TZ: America/Sao_Paulo
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main, persist-credentials: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - uses: actions/download-artifact@v4
+        with: {name: ep, path: ep, run-id: "${{ github.event.inputs.rodada }}", github-token: "${{ github.token }}"}
+      - uses: actions/download-artifact@v4
+        with: {pattern: "q-*", path: q, merge-multiple: true, run-id: "${{ github.event.inputs.rodada }}", github-token: "${{ github.token }}"}
+      - run: which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+      - run: pip install -q numpy pillow requests opencv-python-headless python-dotenv && python palco3d/montar.py ep q final.mp4
+      - run: |
+          ID=$(python -c "import json;print(json.load(open('ep/ep.json'))['id'])"); mkdir f
+          mv final.mp4 "f/$ID.mp4"; mv capa.jpg "f/$ID.jpg"; mv creditos.txt "f/$ID.txt"; cp ep/ep.json "f/$ID.json"
+          gh release upload prontos3d f/* --clobber
