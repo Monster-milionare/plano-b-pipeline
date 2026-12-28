@@ -29,34 +29,53 @@
  "falas": [
   {
    "quem": "pudim",
-   "texto": "Eu tô fedendo a cebola! A cebola, gente!",
+   "texto": "Que {merda} é essa?! Eu tô fedendo a cebola! A cebola, gente!",
    "local": "prateleira",
    "humor": "medo",
    "grito": true
   },
   {
    "quem": "pudim",
-   "texto": "Você me largou descoberta a noite inteira! Eu absorvo tudo, amor, eu sou sensível!",
+   "texto": "Você me largou descoberta a noite inteira, {caralho}! Eu absorvo tudo, amor, eu sou sensível!",
    "local": "prateleira",
    "humor": "bravo",
    "com": [
     "queijo"
-   ]
+   ],
+   "humor_com": {
+    "queijo": "ironico"
+   }
   },
   {
    "quem": "queijo",
-   "texto": "A cebola disse que foi você que se jogou nela.",
+   "texto": "Agora você sabe o que eu passo, sua {bosta} caramelizada.",
    "local": "prateleira",
    "humor": "ironico",
    "com": [
     "pudim"
-   ]
+   ],
+   "humor_com": {
+    "pudim": "bravo"
+   }
   },
   {
    "quem": "pudim",
    "texto": "Doce na geladeira é com tampa, seu mão de vaca! Eu mereço um pote decente, {porra}!",
    "local": "confessionario",
    "humor": "bravo",
+   "grito": true
+  },
+  {
+   "quem": "tomate",
+   "texto": "Blogueira de {merda}! Nem a cebola te segue!",
+   "local": "prateleira",
+   "humor": "bravo",
+   "com": [
+    "pudim"
+   ],
+   "humor_com": {
+    "pudim": "surpreso"
+   },
    "grito": true
   },
   {

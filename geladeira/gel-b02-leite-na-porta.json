@@ -29,7 +29,7 @@
  "falas": [
   {
    "quem": "leite",
-   "texto": "Quem foi o jumento que me botou na porta?!",
+   "texto": "Quem foi o filho da {puta} que me botou na porta?!",
    "local": "prateleira",
    "humor": "bravo",
    "grito": true
@@ -45,7 +45,7 @@
   },
   {
    "quem": "cenoura",
-   "texto": "Quinze vezes por dia! Abre, olha, fecha! Vai fazer um agachamento, criatura!",
+   "texto": "Quinze vezes por dia, {caralho}! Abre, olha, fecha! Vai fazer um agachamento, criatura!",
    "local": "prateleira",
    "humor": "bravo",
    "com": [
@@ -55,9 +55,21 @@
   },
   {
    "quem": "leite",
-   "texto": "Leite aberto fica lá dentro, no fundo, no friozinho. E lê o meu rótulo, analfabeto!",
+   "texto": "Leite aberto fica lá dentro, no fundo, no friozinho. Tá no rótulo, {porra}! Aprende a ler, jumento!",
    "local": "confessionario",
-   "humor": "ironico"
+   "humor": "bravo"
+  },
+  {
+   "quem": "queijo",
+   "texto": "Deixa ele azedar. Aí vira {bosta} de coalhada e para de gritar.",
+   "local": "prateleira",
+   "humor": "ironico",
+   "com": [
+    "leite"
+   ],
+   "humor_com": {
+    "leite": "bravo"
+   }
   },
   {
    "quem": "narrador",

@@ -29,34 +29,47 @@
  "falas": [
   {
    "quem": "brocolis",
-   "texto": "Você jogou metade de mim no lixo. Metade. Que nem a minha ex.",
+   "texto": "Você jogou metade de mim no lixo. Metade, {porra}. Que nem a minha ex.",
    "local": "prateleira",
    "humor": "triste"
   },
   {
    "quem": "brocolis",
-   "texto": "O talo se come, seu monstro! É só tirar a casca dura e cortar fininho!",
+   "texto": "O talo se come, seu {merda}! É só tirar a casca dura e cortar fininho, {caralho}!",
    "local": "prateleira",
    "humor": "bravo",
-   "com": [
-    "pudim"
-   ],
    "grito": true
   },
   {
    "quem": "pudim",
-   "texto": "Amor, ninguém come nem a parte bonita. Imagina o talo.",
+   "texto": "Amor, ninguém come nem a parte bonita. Imagina essa {bosta} de talo.",
    "local": "prateleira",
    "humor": "ironico",
    "com": [
     "brocolis"
-   ]
+   ],
+   "humor_com": {
+    "brocolis": "triste"
+   }
   },
   {
    "quem": "brocolis",
-   "texto": "Vai no refogado, na sopa, no arroz. Eu sirvo pra tudo e ninguém me chama, {merda}!",
+   "texto": "Vai no refogado, na sopa, no arroz. Eu sirvo pra tudo e ninguém me chama pra {porra} nenhuma!",
    "local": "confessionario",
    "humor": "triste"
+  },
+  {
+   "quem": "pimenta",
+   "texto": "Para de chorar, {cacete}! Tá molhando a gaveta inteira!",
+   "local": "prateleira",
+   "humor": "bravo",
+   "com": [
+    "brocolis"
+   ],
+   "humor_com": {
+    "brocolis": "medo"
+   },
+   "grito": true
   },
   {
    "quem": "narrador",

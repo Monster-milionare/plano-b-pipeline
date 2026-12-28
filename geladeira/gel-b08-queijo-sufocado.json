@@ -29,28 +29,34 @@
  "falas": [
   {
    "quem": "queijo",
-   "texto": "Socorro! Me embrulharam em plástico! De novo!",
+   "texto": "Socorro, {porra}! Me embrulharam em plástico! De novo!",
    "local": "prateleira",
    "humor": "medo",
    "grito": true
   },
   {
    "quem": "queijo",
-   "texto": "Queijo respira, sua besta. No plástico apertado eu suo, e aí sim eu fico podre.",
+   "texto": "Queijo respira, sua besta. No plástico apertado eu suo pra {caralho}, e aí sim eu fico podre.",
    "local": "prateleira",
    "humor": "ironico",
    "com": [
     "ovo"
-   ]
+   ],
+   "humor_com": {
+    "ovo": "surpreso"
+   }
   },
   {
    "quem": "ovo",
-   "texto": "Pera, então isso aí ainda não era podre?!",
+   "texto": "Pera, então essa {merda} de cheiro ainda não era podre?!",
    "local": "prateleira",
    "humor": "surpreso",
    "com": [
     "queijo"
    ],
+   "humor_com": {
+    "queijo": "bravo"
+   },
    "grito": true
   },
   {
@@ -58,6 +64,19 @@
    "texto": "Papel manteiga primeiro. Depois um pote, sem apertar. Mais respeito com um senhor, {cacete}.",
    "local": "confessionario",
    "humor": "ironico"
+  },
+  {
+   "quem": "pimenta",
+   "texto": "Senhor é o {caralho}! Tu fede desde o Natal passado!",
+   "local": "prateleira",
+   "humor": "bravo",
+   "com": [
+    "queijo"
+   ],
+   "humor_com": {
+    "queijo": "bravo"
+   },
+   "grito": true
   },
   {
    "quem": "narrador",

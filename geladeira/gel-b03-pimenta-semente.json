@@ -29,34 +29,51 @@
  "falas": [
   {
    "quem": "pimenta",
-   "texto": "Tirou a minha semente e achou que eu amansei, otário?",
+   "texto": "Tirou a minha semente e achou que eu amansei? Se {fodeu}, otário!",
    "local": "prateleira",
-   "humor": "ironico"
+   "humor": "ironico",
+   "grito": true
   },
   {
    "quem": "pimenta",
-   "texto": "A ardência mora na parte branca, aqui dentro! A semente só leva a fama, coitada!",
+   "texto": "A ardência mora na parte branca, aqui dentro, {porra}! A semente só leva a fama, coitada!",
    "local": "prateleira",
    "humor": "feliz",
    "com": [
     "tomate"
-   ]
+   ],
+   "humor_com": {
+    "tomate": "medo"
+   }
   },
   {
    "quem": "tomate",
-   "texto": "Eu encostei nessa doida e tô chorando desde terça!",
+   "texto": "Eu encostei nessa {desgraça} e tô chorando desde terça, {caralho}!",
    "local": "prateleira",
    "humor": "medo",
    "com": [
     "pimenta"
    ],
+   "humor_com": {
+    "pimenta": "feliz"
+   },
    "grito": true
   },
   {
    "quem": "pimenta",
-   "texto": "E não adianta beber água, seu burro! Toma leite, que ele carrega a ardência embora.",
+   "texto": "E não adianta beber água, seu burro! Toma leite, que ele carrega essa {merda} embora.",
    "local": "confessionario",
    "humor": "ironico"
+  },
+  {
+   "quem": "leite",
+   "texto": "Agora eu presto, né? Bando de filho da {puta}!",
+   "local": "prateleira",
+   "humor": "bravo",
+   "com": [
+    "pimenta"
+   ],
+   "grito": true
   },
   {
    "quem": "narrador",

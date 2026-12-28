@@ -29,33 +29,46 @@
  "falas": [
   {
    "quem": "tomate",
-   "texto": "Que frio do cão! Quem me botou nesse inferno gelado?!",
+   "texto": "Que frio da {porra}! Quem foi o corno que me botou nesse inferno gelado?!",
    "local": "prateleira",
    "humor": "bravo",
    "grito": true
   },
   {
    "quem": "tomate",
-   "texto": "Verde e gelado eu não amadureço direito! Fico sem gosto, com textura de esponja velha!",
+   "texto": "Verde e gelado eu não amadureço direito, {caralho}! Fico com gosto de {porra} nenhuma e textura de esponja velha!",
    "local": "prateleira",
-   "humor": "triste",
+   "humor": "bravo",
    "com": [
     "leite"
-   ]
+   ],
+   "humor_com": {
+    "leite": "ironico"
+   }
   },
   {
    "quem": "leite",
-   "texto": "Você já veio sem gosto da feira, querido.",
+   "texto": "Você já veio essa {bosta} da feira, querido.",
    "local": "prateleira",
    "humor": "ironico",
    "com": [
     "tomate"
-   ]
+   ],
+   "humor_com": {
+    "tomate": "bravo"
+   }
   },
   {
    "quem": "tomate",
    "texto": "Me larga na fruteira até eu ficar vermelho! Maduro demais, aí sim, geladeira. E me come logo, {porra}!",
    "local": "confessionario",
+   "humor": "bravo",
+   "grito": true
+  },
+  {
+   "quem": "pinguim",
+   "texto": "Vai pra {puta} que {pariu} com esse drama, molho! Fecha a porta, que tá gelando a cozinha!",
+   "local": "porta",
    "humor": "bravo",
    "grito": true
   },

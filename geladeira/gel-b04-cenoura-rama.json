@@ -29,35 +29,53 @@
  "falas": [
   {
    "quem": "cenoura",
-   "texto": "Olha o meu shape! Olha o que você fez com o meu shape!",
+   "texto": "Olha o meu shape, {caralho}! Olha a {merda} que você fez com o meu shape!",
    "local": "prateleira",
    "humor": "bravo",
    "grito": true
   },
   {
    "quem": "cenoura",
-   "texto": "Me guardou com a rama, sua anta! Esse matagal bebe a minha água toda!",
+   "texto": "Me guardou com a rama, sua anta! Esse matagal bebe a minha água toda, {porra}!",
    "local": "prateleira",
    "humor": "bravo",
    "com": [
     "brocolis"
-   ]
+   ],
+   "humor_com": {
+    "brocolis": "triste"
+   }
   },
   {
    "quem": "brocolis",
-   "texto": "Pelo menos te guardaram. Eu tô na gaveta desde terça. Ninguém me ama.",
+   "texto": "Pelo menos te guardaram. Eu tô na gaveta desde terça, na {bosta}, e ninguém me ama.",
    "local": "prateleira",
    "humor": "triste",
    "com": [
     "cenoura"
-   ]
+   ],
+   "humor_com": {
+    "cenoura": "bravo"
+   }
   },
   {
    "quem": "cenoura",
-   "texto": "Corta a rama antes de guardar, {porra}! E refoga ela, que rama também é comida!",
+   "texto": "Corta a rama antes de guardar, {cacete}! E refoga ela, que rama também é comida!",
    "local": "confessionario",
    "humor": "bravo",
    "grito": true
+  },
+  {
+   "quem": "tomate",
+   "texto": "Treinou tanto pra virar salada. Se {fodeu}, maromba!",
+   "local": "prateleira",
+   "humor": "ironico",
+   "com": [
+    "cenoura"
+   ],
+   "humor_com": {
+    "cenoura": "bravo"
+   }
   },
   {
    "quem": "narrador",

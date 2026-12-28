@@ -4,7 +4,7 @@ from pathlib import Path
 B = Path(__file__).resolve().parent
 COMIDAS = {"tomate", "queijo", "ovo", "pudim", "leite", "pimenta", "brocolis", "cenoura", "pinguim"}
 LOCAIS = {"prateleira", "confessionario", "paredao", "porta"}; HUMORES = {"neutro", "feliz", "bravo", "medo", "triste", "surpreso", "ironico"}
-FEIAS = r"\b(porra|caralho|merda|cacete|puta|fod\w+|foda|cu|bosta|buceta|viado|arrombad\w+)\b"
+FEIAS = r"\b(porra|caralho|merda|cacete|puta|fod\w+|foda|cu|bosta|buceta|viado|arrombad\w+|pariu|desgraça)\b"
 
 
 def erros(p):
@@ -19,6 +19,7 @@ def erros(p):
     for i, f in enumerate(F, 1):
         ok(f.get("quem") in COMIDAS | {"narrador"}, f"fala {i}: quem"); ok(f.get("local") in LOCAIS, f"fala {i}: local"); ok(f.get("humor", "neutro") in HUMORES, f"fala {i}: humor"); ok(set(f.get("com", [])) <= COMIDAS and len(f.get("com", [])) <= 2, f"fala {i}: com")
         ok(set(f.get("humor_com", {}).values()) <= HUMORES, f"fala {i}: humor_com"); t = f.get("texto", ""); ok(t.strip() and t.count("{") == t.count("}"), f"fala {i}: texto ou chaves"); ok(not re.search(FEIAS, re.sub(r"\{.*?\}", "", t).lower()), f"fala {i}: palavrao sem chaves")
+    k = sum(len(re.findall(r"\{.*?\}", f.get("texto", ""))) for f in F); ok(4 <= k <= 9, f"{k} palavroes com bipe (o Andre quer de 5 a 7)") if c.get("ordem", 0) > 1 or c.get("tipo") == "bronca" else None
     P = c.get("pergunta") or []; ok(len(P) == 2 and P[0].startswith("A: ") and P[1].startswith("B: ") and all(len(x) <= 26 for x in P), "pergunta: ['A: ...', 'B: ...'] curtas")
     if F: ok(F[-1].get("quem") == "narrador" and "segue" in F[-1].get("texto", "").lower(), "a ultima fala e do narrador e pede pra seguir")
     return E

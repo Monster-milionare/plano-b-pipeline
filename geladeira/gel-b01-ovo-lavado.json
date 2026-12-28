@@ -29,14 +29,14 @@
  "falas": [
   {
    "quem": "ovo",
-   "texto": "Tira a mão de mim, seu maníaco da esponja!",
+   "texto": "Tira a mão de mim, {porra}! Seu maníaco da esponja!",
    "local": "prateleira",
    "humor": "bravo",
    "grito": true
   },
   {
    "quem": "ovo",
-   "texto": "Você me lavou, animal! Minha casca tem uma proteção! Agora a sujeira entra pelos furinhos!",
+   "texto": "Você me lavou, animal! Minha casca tem uma proteção! Agora toda a {merda} da sujeira entra pelos furinhos!",
    "local": "prateleira",
    "humor": "medo",
    "com": [
@@ -45,17 +45,27 @@
   },
   {
    "quem": "queijo",
-   "texto": "Furinho? Bem-vindo ao clube, garoto.",
+   "texto": "Furinho? Grande {bosta}. Bem-vindo ao clube, garoto.",
    "local": "prateleira",
    "humor": "ironico",
    "com": [
     "ovo"
-   ]
+   ],
+   "humor_com": {
+    "ovo": "medo"
+   }
   },
   {
    "quem": "ovo",
-   "texto": "Lava só na hora de usar, {cacete}! E me tira da porta, que aqui eu chacoalho igual maraca!",
+   "texto": "Lava só na hora de usar, {caralho}! E me tira dessa porta, que eu chacoalho igual maraca!",
    "local": "confessionario",
+   "humor": "bravo",
+   "grito": true
+  },
+  {
+   "quem": "pinguim",
+   "texto": "Cala a boca, omelete! Tem comida querendo dormir nessa {porra}!",
+   "local": "porta",
    "humor": "bravo",
    "grito": true
   },
