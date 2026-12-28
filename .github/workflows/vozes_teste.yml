@@ -1,0 +1,43 @@
+name: Teste de elenco (vozes)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  teste:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        quem: ["tomate queijo", "ovo pudim", "leite pimenta", "brocolis cenoura", "pinguim narrador_gel", "estudante robo", "mae cientista", "entregador narrador_pb", "narrador_ma narradora_ma"]
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main, persist-credentials: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg sox >/dev/null
+      - run: pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu && pip install -q qwen-tts soundfile faster-whisper
+      - run: python palco3d/vozes_teste.py v ${{ matrix.quem }}
+      - id: n
+        run: echo "n=$(echo '${{ matrix.quem }}' | tr ' ' '-')" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v4
+        with: {name: "v-${{ steps.n.outputs.n }}", path: v, retention-days: 7}
+
+  juntar:
+    needs: teste
+    if: always()
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/download-artifact@v4
+        with: {pattern: "v-*", path: v, merge-multiple: true}
+      - run: |
+          cd v && zip -q ../vozes.zip * && cd ..
+          gh release view vozes >/dev/null 2>&1 || gh release create vozes --prerelease --title "Teste de vozes" --notes "Amostras do elenco"
+          gh release upload vozes vozes.zip --clobber
