@@ -24,7 +24,7 @@ Premissa: comidas malcriadas presas na mesma geladeira. O publico vota, e o resu
 ## Tom
 - Linguagem chucra de cozinha de familia brasileira. Frase curta (ate 18 palavras). Um grito do nada por episodio, no minimo.
 - Xingamento criativo, com comida: "seu molho de cachorro-quente", "sua anta", "projeto de omelete".
-- Palavrao SEMPRE entre chaves: `{porra}`. Ele vira bipe no audio e #$%@! na legenda. O Andre quer MUITO palavrao (pedido de 27/12/2026): de 5 a 7 por episodio, um em quase toda fala, ja na 1a, variando (porra, caralho, merda, bosta, cacete, puta, fodeu, desgraca). Uma palavra por chave: `filho da {puta}`, `{puta} que {pariu}`. Nunca no titulo, na capa nem na descricao, e nunca sem chaves: sem o bipe o video perde anuncio.
+- Palavrao SEMPRE entre chaves: `{porra}`. O bipe e curtinho e so no comeco da palavra: da pra ouvir o resto do palavrao (pedido do Andre). Na legenda sai com um # no lugar da 1a vogal: P#RRA. O Andre quer MUITO palavrao (pedido de 27/12/2026): de 5 a 7 por episodio, um em quase toda fala, ja na 1a, variando (porra, caralho, merda, bosta, cacete, puta, fodeu, desgraca). Uma palavra por chave: `filho da {puta}`, `{puta} que {pariu}`. Nunca no titulo, na capa nem na descricao, e nunca sem chaves. Patrocinio e anuncio ficam pra depois: o Andre avisa quando for hora de segurar.
 - PROIBIDO: sexo ou insinuacao, droga, violencia sangrenta, preconceito, politica, religiao, marca de verdade, personagem famoso, pessoa real, corpo de alguem como piada, dizer que e para crianca.
 
 ## Estrutura (28 a 45 s, 6 a 9 falas, 70 a 120 palavras)
