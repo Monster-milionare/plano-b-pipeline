@@ -21,6 +21,6 @@ def ouvir(p):
 for r in R:
     r["ouvido"] = ouvir(S / f"{r['n']}.wav"); r["clareza"] = round(difflib.SequenceMatcher(None, L(r["texto"]), L(r["ouvido"])).ratio(), 2)
 for n in sys.argv[2:]:
-    b = max((r for r in R if r["n"][:-2] == n), key=lambda r: r["clareza"]); shutil.copy(S / f"{b['n']}.wav", V / f"{n}.wav"); (V / f"{n}.txt").write_text(ELENCO[n][1], encoding="utf-8")
+    b = max((r for r in R if r["n"][:-2] == n), key=lambda r: r["clareza"]); shutil.copy(S / f"{b['n']}.wav", V / f"{n}.mp3"); (V / f"{n}.txt").write_text(ELENCO[n][1], encoding="utf-8")
     a = time.time(); t = "Que {porra} é essa? Você não vai acreditar no que aconteceu hoje!"; P = voz_ia.falar(t, n, S / f"{n}_nova.mp3", 1.06); R.append(dict(n=f"{n}_nova", texto=t, levou=round(time.time() - a, 1), palavras=P))
 (S / f"{sys.argv[2]}.json").write_text(json.dumps(R, ensure_ascii=False, indent=1), encoding="utf-8"); print(json.dumps(R, ensure_ascii=False, indent=1))

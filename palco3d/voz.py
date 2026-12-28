@@ -2,10 +2,14 @@
 import asyncio, json, re, subprocess, sys, wave
 from pathlib import Path
 import numpy as np, edge_tts
+import voz_ia
 A, F, T = "pt-BR-AntonioNeural", "pt-BR-FranciscaNeural", "pt-BR-ThalitaMultilingualNeural"
 VOZES = dict(estudante=(T, "+22Hz", "+20%"), robo=(A, "-22Hz", "+8%"), mae=(F, "-4Hz", "+18%"), cientista=(A, "+16Hz", "+22%"), entregador=(A, "+4Hz", "+20%"), dino=(T, "+40Hz", "+15%"), narrador=(A, "-2Hz", "+20%"),
              pinguim=(A, "+6Hz", "+24%"), tomate=(A, "+24Hz", "+24%"), queijo=(A, "-20Hz", "+4%"), ovo=(A, "+38Hz", "+30%"), pudim=(T, "+8Hz", "+18%"), leite=(A, "-6Hz", "+14%"), pimenta=(F, "+24Hz", "+28%"), brocolis=(A, "+34Hz", "+12%"), cenoura=(F, "+6Hz", "+22%"))
 ep, S = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8")), Path(sys.argv[2]); S.mkdir(parents=True, exist_ok=True)
+
+
+NARRA = "narrador_gel" if ep.get("canal") == "gel" else "narrador_pb"      # vozes proprias: palco3d/vozes/<nome>.wav (ver elenco_vozes.py); a do edge-tts fica de reserva
 
 
 def limpo(t): return t.replace("{", "").replace("}", "")
@@ -28,7 +32,7 @@ async def fala(txt, arq, voz, tom, rit, vol="+0%"):
 
 t, falas, ent, PI = .12, [], [], []
 for i, f in enumerate(ep["falas"]):
-    a = S / f"f{i}.mp3"; v, tom, rit = VOZES[f["quem"]]; g = f.get("grito"); p = asyncio.run(fala(limpo(f["texto"]), a, v, hz(tom, 14) if g else tom, rit, "+40%" if g else "+0%")); fim = max(x[2] for x in p) + .08
+    a = S / f"f{i}.mp3"; v, tom, rit = VOZES[f["quem"]]; g = f.get("grito"); q = NARRA if f["quem"] == "narrador" else f["quem"]; p = voz_ia.falar(f["texto"], q, a, None, bool(g)) or asyncio.run(fala(limpo(f["texto"]), a, v, hz(tom, 14) if g else tom, rit, "+40%" if g else "+0%")); fim = max(x[2] for x in p) + .08
     falas.append(dict(i=i, quem=f["quem"], texto=f["texto"], ini=round(t, 3), fim=round(t + fim, 3), palavras=[[w, round(t + x, 3), round(t + y, 3)] for w, x, y in p])); ent.append((a, t, fim, bool(g)))
     feias = {w.strip(".,!?").lower() for x in re.findall(r"\{(.*?)\}", f["texto"]) for w in x.split()}
     # pedido do Andre (27/12/2026): bipe curtinho so no comeco da palavra, o resto do palavrao da pra ouvir

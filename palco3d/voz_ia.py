@@ -1,5 +1,5 @@
 """Vozes proprias dos canais (Qwen3-TTS, Apache 2.0, roda de graca no GitHub). Serve pra todos os motores.
-Cada personagem tem vozes/<nome>.wav + .txt (amostra aprovada, voz inventada por descricao); aqui a mesma voz fala qualquer texto.
+Cada personagem tem vozes/<nome>.mp3 + .txt (amostra aprovada, voz inventada por descricao); aqui a mesma voz fala qualquer texto.
 falar(texto, nome, arq) -> [[palavra, ini, fim], ...] no mesmo formato do edge-tts, ou None se nao ficou bom (ai o motor usa a voz antiga)."""
 import difflib, os, re, subprocess, unicodedata
 from pathlib import Path
@@ -7,7 +7,7 @@ B = Path(__file__).resolve().parent; PASTA = next((p for p in (B / "vozes", B.pa
 MODELO = os.environ.get("VOZ_IA_MODELO", "Qwen/Qwen3-TTS-12Hz-1.7B-Base"); _m = _w = None; _p = {}
 
 
-def tem(nome): return bool(nome) and (PASTA / f"{nome}.wav").exists() and (PASTA / f"{nome}.txt").exists() and not os.environ.get("SEM_VOZ_IA")
+def tem(nome): return bool(nome) and (PASTA / f"{nome}.mp3").exists() and (PASTA / f"{nome}.txt").exists() and not os.environ.get("SEM_VOZ_IA")
 def _n(s): return re.sub(r"[^a-z0-9]", "", unicodedata.normalize("NFD", s.lower()).encode("ascii", "ignore").decode())
 
 
@@ -45,12 +45,16 @@ def _tempos(texto, x, sr, w):
     return P, ok / max(1, len(toks)), float(a0), float(b0)
 
 
-def falar(texto, nome, arq, ritmo=1.0, forca=False, tentativas=3):
+# letras por segundo de cada personagem (o resto usa 15.5): o Andre nao gosta de fala arrastada
+PASSO = dict(queijo=12.5, brocolis=12, leite=13.5, robo=13, criatura=12.5, vovo=14, iara=13.5, pescador=14, cenoura=16.5, ovo=16.5)
+
+
+def falar(texto, nome, arq, ritmo=None, forca=False, tentativas=3):
     if not tem(nome): return None
     try:
         import numpy as np, soundfile as sf, torch
         m, w = _motor()
-        if nome not in _p: _p[nome] = m.create_voice_clone_prompt(ref_audio=str(PASTA / f"{nome}.wav"), ref_text=(PASTA / f"{nome}.txt").read_text(encoding="utf-8").strip())
+        if nome not in _p: _p[nome] = m.create_voice_clone_prompt(ref_audio=str(PASTA / f"{nome}.mp3"), ref_text=(PASTA / f"{nome}.txt").read_text(encoding="utf-8").strip())
         limpo = re.sub(r"\s+", " ", texto.replace("{", "").replace("}", "")).strip(); fala = limpo[:-1] + "!" if forca and limpo[-1] == "." else limpo; esperado = .35 + len(limpo) / 15; melhor = None
         for k in range(tentativas):
             torch.manual_seed(7 + 31 * k + sum(map(ord, limpo)) % 999); o, sr = m.generate_voice_clone(text=fala, language="Portuguese", voice_clone_prompt=_p[nome], max_new_tokens=int(12.5 * esperado * 2.6) + 30, temperature=.9 if k == 0 else .75)
@@ -60,6 +64,6 @@ def falar(texto, nome, arq, ritmo=1.0, forca=False, tentativas=3):
             if melhor is None or nota > melhor[0]: melhor = (nota, x[int(a * sr):int(b * sr)], sr, P)
             if nota >= .85: break
         if melhor is None or melhor[0] < .55: print(f"[voz_ia] {nome}: nao ficou claro, vai a voz antiga: {limpo[:50]}", flush=True); return None
-        nota, x, sr, P = melhor; tmp = str(arq) + ".tmp.wav"; sf.write(tmp, x, sr); subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", tmp, "-af", f"atempo={ritmo},apad=pad_dur=0.15", "-ac", "1", "-ar", "24000", "-b:a", "128k", str(arq)], check=True); os.unlink(tmp)
+        nota, x, sr, P = melhor; ritmo = ritmo or min(1.3, max(.95, (len(x) / sr) * PASSO.get(nome, 15.5) / max(12, len(limpo)))); tmp = str(arq) + ".tmp.wav"; sf.write(tmp, x, sr); subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", tmp, "-af", f"atempo={ritmo:.4f},apad=pad_dur=0.15", "-ac", "1", "-ar", "24000", "-b:a", "128k", str(arq)], check=True); os.unlink(tmp)
         print(f"[voz_ia] {nome}: {nota:.2f} {len(x)/sr/ritmo:.1f}s (tentativa {k+1})", flush=True); return [[p, round(i / ritmo, 3), round(f / ritmo, 3)] for p, i, f in P]
     except Exception as e: print("[voz_ia] falhou, voz antiga:", str(e)[:200], flush=True); return None
