@@ -32,7 +32,11 @@
    "texto": "Que frio da {porra}! Quem foi o corno que me botou nesse inferno gelado?!",
    "local": "prateleira",
    "humor": "bravo",
-   "grito": true
+   "grito": true,
+   "acao": {
+    "tipo": "treme",
+    "em": "inicio"
+   }
   },
   {
    "quem": "tomate",
@@ -56,6 +60,11 @@
    ],
    "humor_com": {
     "tomate": "bravo"
+   },
+   "acao": {
+    "tipo": "achata",
+    "quem": "tomate",
+    "em": "fim"
    }
   },
   {
@@ -70,7 +79,11 @@
    "texto": "Vai pra {puta} que {pariu} com esse drama, molho! Fecha a porta, que tá gelando a cozinha!",
    "local": "porta",
    "humor": "bravo",
-   "grito": true
+   "grito": true,
+   "acao": {
+    "tipo": "pula",
+    "em": "inicio"
+   }
   },
   {
    "quem": "narrador",

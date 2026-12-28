@@ -38,7 +38,11 @@
    "texto": "O talo se come, seu {merda}! É só tirar a casca dura e cortar fininho, {caralho}!",
    "local": "prateleira",
    "humor": "bravo",
-   "grito": true
+   "grito": true,
+   "acao": {
+    "tipo": "pula",
+    "em": "inicio"
+   }
   },
   {
    "quem": "pudim",
@@ -69,7 +73,12 @@
    "humor_com": {
     "brocolis": "medo"
    },
-   "grito": true
+   "grito": true,
+   "acao": {
+    "tipo": "voa",
+    "quem": "brocolis",
+    "em": "fim"
+   }
   },
   {
    "quem": "narrador",

@@ -32,7 +32,11 @@
    "texto": "Que {merda} é essa?! Eu tô fedendo a cebola! A cebola, gente!",
    "local": "prateleira",
    "humor": "medo",
-   "grito": true
+   "grito": true,
+   "acao": {
+    "tipo": "treme",
+    "em": "inicio"
+   }
   },
   {
    "quem": "pudim",
@@ -76,7 +80,12 @@
    "humor_com": {
     "pudim": "surpreso"
    },
-   "grito": true
+   "grito": true,
+   "acao": {
+    "tipo": "achata",
+    "quem": "pudim",
+    "em": "fim"
+   }
   },
   {
    "quem": "narrador",

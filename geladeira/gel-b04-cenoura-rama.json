@@ -32,7 +32,11 @@
    "texto": "Olha o meu shape, {caralho}! Olha a {merda} que você fez com o meu shape!",
    "local": "prateleira",
    "humor": "bravo",
-   "grito": true
+   "grito": true,
+   "acao": {
+    "tipo": "pula",
+    "em": "inicio"
+   }
   },
   {
    "quem": "cenoura",
@@ -63,7 +67,11 @@
    "texto": "Corta a rama antes de guardar, {cacete}! E refoga ela, que rama também é comida!",
    "local": "confessionario",
    "humor": "bravo",
-   "grito": true
+   "grito": true,
+   "acao": {
+    "tipo": "pula",
+    "em": "inicio"
+   }
   },
   {
    "quem": "tomate",
@@ -75,6 +83,11 @@
    ],
    "humor_com": {
     "cenoura": "bravo"
+   },
+   "acao": {
+    "tipo": "voa",
+    "quem": "tomate",
+    "em": "fim"
    }
   },
   {

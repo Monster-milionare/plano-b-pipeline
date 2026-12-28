@@ -17,7 +17,7 @@ Premissa: comidas malcriadas presas na mesma geladeira. O publico vota, e o resu
 | leite | Seu Leite | vence amanha, ranzinza, tem pressa de viver |
 | pimenta | Pimenta | sem filtro, ameaca todo mundo, a mais perigosa |
 | brocolis | Brocolis | deprimido, ninguem gosta dele, piada triste |
-| cenoura | Cenoura | coach fitness, grita motivacao, passivo-agressiva |
+| cenoura | Cenoura | sargento da academia, voz de homem, grita motivacao, passivo-agressivo |
 | pinguim | Pinguim da geladeira | apresentador sem paciencia, manda calar a boca |
 | narrador | Narrador | so na votacao final |
 
@@ -33,6 +33,12 @@ Premissa: comidas malcriadas presas na mesma geladeira. O publico vota, e o resu
 3. Escalada, com uma fala no confessionario.
 4. Virada ou dica verdadeira.
 5. Narrador: "... A: fulano. B: beltrano. Comenta a letra e segue, que o resultado abre o proximo."
+
+## Comedia que prende (28/12/2026, o Andre quer no nivel de desenho de pancadaria)
+- UMA situacao besta que so piora ate o absurdo. Uma calma demais contra uma histerica.
+- Silencio antes do grito: na fala anterior ao grito use `"pausa": 0.7`.
+- Pancada: 2 ou 3 por episodio, no campo `acao` da fala: `{"tipo": "voa", "quem": "tomate", "em": "fim"}`. `quem` = quem apanha (tem que estar na cena). `em`: "inicio", "fim" ou 0 a 1.
+- tipos: voa, cai, achata, treme, pula, explode, foge, chinelo (chinelada), panela (panelada). `treme` e `pula` no inicio de um grito; `voa`, `cai`, `achata` no fim da fala de quem xingou.
 
 ## Arquivo
 Copie a forma de `gel-r01-a-porta-abriu.json` (reality) ou `gel-b04-cenoura-rama.json` (bronca).

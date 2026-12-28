@@ -32,7 +32,11 @@
    "texto": "Socorro, {porra}! Me embrulharam em plástico! De novo!",
    "local": "prateleira",
    "humor": "medo",
-   "grito": true
+   "grito": true,
+   "acao": {
+    "tipo": "treme",
+    "em": "inicio"
+   }
   },
   {
    "quem": "queijo",
@@ -57,7 +61,12 @@
    "humor_com": {
     "queijo": "bravo"
    },
-   "grito": true
+   "grito": true,
+   "acao": {
+    "tipo": "cai",
+    "quem": "ovo",
+    "em": "fim"
+   }
   },
   {
    "quem": "queijo",
@@ -76,7 +85,12 @@
    "humor_com": {
     "queijo": "bravo"
    },
-   "grito": true
+   "grito": true,
+   "acao": {
+    "tipo": "voa",
+    "quem": "queijo",
+    "em": "fim"
+   }
   },
   {
    "quem": "narrador",
