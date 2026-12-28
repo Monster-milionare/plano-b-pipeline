@@ -51,7 +51,7 @@ def blocos():
         feias = {w.strip(".,!?").lower() for x in re.findall(r"\{(.*?)\}", fala["texto"]) for w in x.split()}; toks = fala["texto"].replace("{", "").replace("}", "").split()
         ps = fala["palavras"]; cur = []
         for i, (w, a, b) in enumerate(ps):
-            tx = toks[i] if len(toks) == len(ps) else w; tx = "#$%@!&#"[:max(3, min(7, len(w)))] + (tx[-1] if tx[-1] in ".,?" else "") if w.strip(".,!?").lower() in feias else tx; cur.append((tx.strip(".,?!:").upper() + ("?" if tx.endswith("?") else "!" if tx.endswith("!") else ""), a, b, fala["quem"]))
+            tx = toks[i] if len(toks) == len(ps) else w; tx = re.sub(r"[aeiouáéíóú]", "#", tx, count=1, flags=re.I) if w.strip(".,!?").lower() in feias else tx; cur.append((tx.strip(".,?!:").upper() + ("?" if tx.endswith("?") else "!" if tx.endswith("!") else ""), a, b, fala["quem"]))
             if len(cur) == 3 or sum(len(x[0]) for x in cur) >= 13 or tx[-1] in ".,?!:" or i == len(ps) - 1: out.append(cur); cur = []
     r = []
     for i, bl in enumerate(out): prox = out[i + 1][0][1] if i + 1 < len(out) else total; r.append((bl[0][1] - .04, min(bl[-1][2] + .35, prox - .04), bl))
