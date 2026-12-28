@@ -6,11 +6,11 @@ on:
       quem:
         description: "Lista JSON de grupos"
         required: false
-        default: '["vovo menino", "moca caipira", "ribeirinha pescador", "saci criatura", "iara explorador"]'
+        default: '["tomate queijo", "ovo pudim", "leite pimenta", "brocolis cenoura", "pinguim narrador_gel", "estudante robo", "mae cientista", "entregador narrador_pb", "narrador_ma narradora_ma", "vovo menino", "moca caipira", "ribeirinha pescador", "saci criatura", "iara explorador"]'
       pacote:
         description: "Nome do arquivo de saida"
         required: false
-        default: "vozes2"
+        default: "vozes"
 
 permissions:
   contents: write
@@ -32,8 +32,10 @@ jobs:
       - run: pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu && pip install -q qwen-tts soundfile faster-whisper
       - run: python palco3d/vozes_teste.py v ${{ matrix.quem }}
       - id: n
+        if: always()
         run: echo "n=$(echo '${{ matrix.quem }}' | tr ' ' '-')" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-artifact@v4
+        if: always()
         with: {name: "v-${{ steps.n.outputs.n }}", path: v, retention-days: 7}
 
   juntar:
