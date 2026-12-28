@@ -1,10 +1,12 @@
-"""Vozes proprias dos canais (Qwen3-TTS, Apache 2.0, roda de graca no GitHub). Serve pra todos os motores.
-Cada personagem tem vozes/<nome>.mp3 + .txt (amostra aprovada, voz inventada por descricao); aqui a mesma voz fala qualquer texto.
+"""Vozes proprias dos canais (OmniVoice, Apache 2.0, roda de graca no GitHub). Serve pra todos os motores.
+Cada personagem tem vozes/<nome>.mp3 + .txt (voz calma) e, se tiver, <nome>_grito.mp3 + .txt (a MESMA pessoa gritando); aqui a voz fala qualquer texto.
+vozes/efeitos.json: {"nome": filtro do ffmpeg, "nome_grito": filtro} deixa a voz mais de desenho. Vozes inventadas por descricao, sotaque do Brasil.
 falar(texto, nome, arq) -> [[palavra, ini, fim], ...] no mesmo formato do edge-tts, ou None se nao ficou bom (ai o motor usa a voz antiga)."""
-import difflib, os, re, subprocess, unicodedata
+import difflib, json, os, re, subprocess, unicodedata
 from pathlib import Path
 B = Path(__file__).resolve().parent; PASTA = next((p for p in (B / "vozes", B.parent / "vozes_ia", B / "vozes_ia") if p.is_dir()), B / "vozes")
-MODELO = os.environ.get("VOZ_IA_MODELO", "Qwen/Qwen3-TTS-12Hz-1.7B-Base"); _m = _w = None; _p = {}
+MODELO = os.environ.get("VOZ_IA_MODELO", "k2-fsa/OmniVoice"); _m = _w = None
+EFEITO = json.loads((PASTA / "efeitos.json").read_text(encoding="utf-8")) if (PASTA / "efeitos.json").exists() else {}
 
 
 def tem(nome): return bool(nome) and (PASTA / f"{nome}.mp3").exists() and (PASTA / f"{nome}.txt").exists() and not os.environ.get("SEM_VOZ_IA")
@@ -15,9 +17,9 @@ def _motor():
     global _m, _w
     if _m is None:
         import torch
-        from qwen_tts import Qwen3TTSModel
+        from omnivoice import OmniVoice
         from faster_whisper import WhisperModel
-        torch.set_num_threads(os.cpu_count() or 4); _m = Qwen3TTSModel.from_pretrained(MODELO, device_map="cpu", dtype=torch.float32); _w = WhisperModel("small", device="cpu", compute_type="int8")
+        torch.set_num_threads(os.cpu_count() or 4); _m = OmniVoice.from_pretrained(MODELO, device_map="cpu", dtype=torch.float32); _w = WhisperModel("small", device="cpu", compute_type="int8")
     return _m, _w
 
 
@@ -54,16 +56,17 @@ def falar(texto, nome, arq, ritmo=None, forca=False, tentativas=3):
     try:
         import numpy as np, soundfile as sf, torch
         m, w = _motor()
-        if nome not in _p: _p[nome] = m.create_voice_clone_prompt(ref_audio=str(PASTA / f"{nome}.mp3"), ref_text=(PASTA / f"{nome}.txt").read_text(encoding="utf-8").strip())
-        limpo = re.sub(r"\s+", " ", texto.replace("{", "").replace("}", "")).strip(); fala = limpo[:-1] + "!" if forca and limpo[-1] == "." else limpo; esperado = .35 + len(limpo) / 15; melhor = None
+        ref = f"{nome}_grito" if forca and (PASTA / f"{nome}_grito.mp3").exists() else nome; dito = (PASTA / f"{ref}.txt").read_text(encoding="utf-8").strip(); fx = EFEITO.get(ref, EFEITO.get(nome, "") if ref == nome else ""); sr = int(getattr(m, "sampling_rate", 24000)); tmp = str(arq) + ".tmp.wav"
+        limpo = re.sub(r"\s+", " ", texto.replace("{", "").replace("}", "")).strip(); fala = limpo[:-1] + "!" if forca and limpo[-1] == "." else limpo; fala = ". ".join(z[:1].upper() + z[1:] for z in fala.lower().split(". ")) if sum(z.isupper() for z in fala) > len(fala) * .4 else fala; esperado = .35 + len(limpo) / 15; melhor = None
         for k in range(tentativas):
-            torch.manual_seed(7 + 31 * k + sum(map(ord, limpo)) % 999); o, sr = m.generate_voice_clone(text=fala, language="Portuguese", voice_clone_prompt=_p[nome], max_new_tokens=int(12.5 * esperado * 2.6) + 30, temperature=.9 if k == 0 else .75)
-            x = np.asarray(o[0], dtype=np.float32); P, nota, a, b = _tempos(limpo, x, sr, w)
+            torch.manual_seed(7 + 31 * k + sum(map(ord, limpo)) % 999); o = m.generate(text=fala, language="pt", ref_audio=str(PASTA / f"{ref}.mp3"), ref_text=dito); x = np.asarray(o[0], dtype=np.float32).squeeze()
+            if fx: sf.write(tmp, x, sr); subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", tmp, "-af", f"aresample={sr}," + fx + f",aresample={sr}", "-ac", "1", tmp + "2.wav"], check=True); x, _ = sf.read(tmp + "2.wav", dtype="float32"); os.unlink(tmp + "2.wav")
+            P, nota, a, b = _tempos(limpo, x, sr, w)
             if P is None: continue
             dur = b - a; nota -= .4 * (dur > esperado * 2.1 or dur < esperado * .4)
             if melhor is None or nota > melhor[0]: melhor = (nota, x[int(a * sr):int(b * sr)], sr, P)
             if nota >= .85: break
         if melhor is None or melhor[0] < .55: print(f"[voz_ia] {nome}: nao ficou claro, vai a voz antiga: {limpo[:50]}", flush=True); return None
-        nota, x, sr, P = melhor; ritmo = ritmo or min(1.3, max(.95, (len(x) / sr) * PASSO.get(nome, 15.5) / max(12, len(limpo)))); tmp = str(arq) + ".tmp.wav"; sf.write(tmp, x, sr); subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", tmp, "-af", f"atempo={ritmo:.4f},apad=pad_dur=0.15", "-ac", "1", "-ar", "24000", "-b:a", "128k", str(arq)], check=True); os.unlink(tmp)
+        nota, x, sr, P = melhor; ritmo = ritmo or min(1.3, max(.95, (len(x) / sr) * PASSO.get(nome, 15.5) / max(12, len(limpo)))); sf.write(tmp, x, sr); subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", tmp, "-af", f"atempo={ritmo:.4f},apad=pad_dur=0.15", "-ac", "1", "-ar", "24000", "-b:a", "128k", str(arq)], check=True); os.unlink(tmp)
         print(f"[voz_ia] {nome}: {nota:.2f} {len(x)/sr/ritmo:.1f}s (tentativa {k+1})", flush=True); return [[p, round(i / ritmo, 3), round(f / ritmo, 3)] for p, i, f in P]
     except Exception as e: print("[voz_ia] falhou, voz antiga:", str(e)[:200], flush=True); return None

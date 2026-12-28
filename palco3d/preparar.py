@@ -2,7 +2,7 @@
 import json, subprocess, sys
 from pathlib import Path
 B = Path(__file__).resolve().parent; RAIZ = B.parent; sys.path.insert(0, str(B)); id_, D = sys.argv[1], Path(sys.argv[2]); D.mkdir(parents=True, exist_ok=True)
-g = RAIZ / "geladeira" / f"{id_}.json"
+g = next((x for x in (RAIZ / "geladeira" / f"{id_}.json", RAIZ / "zelata" / f"{id_}.json") if x.exists()), RAIZ / "nada")
 if g.exists(): ep = json.loads(g.read_text(encoding="utf-8"))
 else:
     import pb

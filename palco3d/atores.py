@@ -221,16 +221,24 @@ def entregador(loc=(0, 0, 0), giro=0, esc=1.15):
 class Robo:
     """Prefeito Robo: cabeca de tela, cartola, faixa, uma roda so."""
 
-    def __init__(s, loc=(0, 0, 0), giro=0, esc=1):
-        s.nome = "robo"; s.raiz = vazio(loc); s.raiz.rotation_euler = (0, 0, giro); s.raiz.scale = (esc,) * 3; s.loc = Vector(loc); s.esc = esc; s.altura = 1.62; s.larg = .55; s.giro = giro
+    def __init__(s, loc=(0, 0, 0), giro=0, esc=1, casa=False):
+        s.nome = "zelata" if casa else "robo"; s.raiz = vazio(loc); s.raiz.rotation_euler = (0, 0, giro); s.raiz.scale = (esc,) * 3; s.loc = Vector(loc); s.esc = esc; s.altura = 1.62; s.larg = .55; s.giro = giro
         a = mat("rmetal", (.62, .66, .72), .22, spec=.8); a.node_tree.nodes["Principled BSDF"].inputs["Metallic"].default_value = .55; o = mat("rouro", (.85, .5, .08), .2); o.node_tree.nodes["Principled BSDF"].inputs["Metallic"].default_value = .85; p = mat("rpreto", (.01, .012, .018), .06, liso=True); bo = mat("rborra", (.02, .02, .024), .8)
         s.roda = vazio((0, 0, .24), s.raiz); disco(bo, (0, 0, 0), (.24, .24, .2), (0, pi / 2, 0), s.roda); disco(o, (0, 0, 0), (.13, .13, .22), (0, pi / 2, 0), s.roda); [caixa(a, (0, .16 * cos(i * pi / 3), .16 * sin(i * pi / 3)), (.21, .04, .04), (i * pi / 3, 0, 0), s.roda) for i in range(6)]
         for k in (-1, 1): tubo(a, [(k * .16, 0, .24), (k * .17, 0, .42), (k * .08, 0, .56)], [.035, .04, .05], s.raiz)
         s.corpo = vazio((0, 0, .55), s.raiz); C = s.corpo; caixa(a, (0, 0, .3), (.74, .5, .62), pai=C); caixa(p, (.0, -.245, .38), (.36, .04, .2), pai=C); s.graf = [caixa(neonm("ambar", (1, .55, .06), 2), (-.13 + i * .052, -.268, .38), (.034, .012, .1), pai=C) for i in range(6)]
-        fx = mat("rfaixa", (.34, .03, .5), .6, bump=.3, escala=40); tubo(fx, [(-.36, -.2, .6), (-.12, -.285, .4), (.14, -.285, .2), (.37, -.2, .02)], [.055] * 4, C, 4); bola(o, (.2, -.31, .15), (.07, .03, .07), pai=C, seg=20); tubo(a, [(0, 0, .6), (0, 0, .76)], [.075, .075], C)
+        fx = mat("rfaixa", (.34, .03, .5), .6, bump=.3, escala=40)
+        if casa:
+            av = mat("avental", (.9, .22, .3), .85, bump=.35, escala=40); caixa(av, (0, -.262, .06), (.62, .03, .42), pai=C); caixa(av, (0, -.29, -.15), (.7, .05, .06), (.25, 0, 0), C); [tubo(av, [(k * .29, -.27, .26), (k * .33, -.2, .5), (k * .2, 0, .66)], [.022] * 3, C, 4) for k in (-1, 1)]; pt = mat("petala", (.95, .92, .85), .8); mi = mat("miolof", (.95, .65, .08), .7)
+            for x, z in ((-.2, .14), (.02, .04), (.22, .15), (-.1, -.08), (.18, -.07), (-.24, -.03)): [disco(pt, (x + .034 * cos(q), -.282, z + .034 * sin(q)), (.024, .024, .01), (pi / 2, 0, 0), C) for q in [j * 2 * pi / 5 for j in range(5)]]; disco(mi, (x, -.286, z), (.018, .018, .014), (pi / 2, 0, 0), C)
+            fe = mat("ferrugem", (.33, .12, .03), .95, bump=.9, escala=18, cor2=(.5, .22, .06)); [bola(fe, q, e, pai=C, seg=16) for q, e in (((.33, -.25, .53), (.05, .012, .06)), ((-.35, -.25, .02), (.03, .012, .08)))]; caixa(mat("fitaiso", (.03, .03, .035), .5), (-.27, -.255, .5), (.2, .012, .045), (0, .6, 0), C); caixa(mat("fitaiso2", (.8, .75, .1), .6), (.3, -.255, .42), (.13, .012, .04), (0, -.5, 0), C)
+        else: tubo(fx, [(-.36, -.2, .6), (-.12, -.285, .4), (.14, -.285, .2), (.37, -.2, .02)], [.055] * 4, C, 4); bola(o, (.2, -.31, .15), (.07, .03, .07), pai=C, seg=20)
+        tubo(a, [(0, 0, .6), (0, 0, .76)], [.075, .075], C)
         s.cab = vazio((0, 0, 1.0), C); H = s.cab; caixa(a, (0, 0, 0), (.82, .56, .6), pai=H); caixa(p, (0, -.262, 0), (.7, .07, .48), pai=H)
         for k in (-1, 1): disco(o, (k * .43, 0, 0), (.1, .1, .07), (0, pi / 2, 0), H)
-        ca = mat("cartola", (.02, .02, .03), .5, bump=.2, escala=50); s.car = vazio((0, .02, .3), H); disco(ca, (0, 0, .02), (.4, .36, .035), pai=s.car); disco(ca, (0, 0, .2), (.26, .24, .36), pai=s.car); disco(fx, (0, 0, .08), (.267, .247, .07), pai=s.car)
+        ca = mat("cartola", (.02, .02, .03), .5, bump=.2, escala=50); s.car = vazio((0, .02, .3), H)
+        if casa: al = mat("aluminio", (.75, .77, .8), .18, bump=.1); disco(al, (.03, 0, .13), (.33, .3, .24), (0, .1, 0), s.car); disco(al, (0, 0, .02), (.36, .33, .03), (0, .1, 0), s.car); tubo(mat("cabo", (.03, .03, .03), .4), [(.33, -.03, .06), (.5, -.08, .05), (.72, -.12, .09)], [.03, .038, .042], s.car); tubo(a, [(-.12, 0, .25), (-.12, 0, .42)], [.012, .01], s.car); bola(neonm("antena", (1, .15, .1), 2), (-.12, 0, .45), .04, pai=s.car, seg=14)
+        else: disco(ca, (0, 0, .02), (.4, .36, .035), pai=s.car); disco(ca, (0, 0, .2), (.26, .24, .36), pai=s.car); disco(fx, (0, 0, .08), (.267, .247, .07), pai=s.car)
         s.mo = bpy.data.materials.new("rolho"); s.mo.use_nodes = True; b = next(x for x in s.mo.node_tree.nodes if x.type == "BSDF_PRINCIPLED"); s.b = b; b.inputs["Base Color"].default_value = (0, 0, 0, 1); b.inputs["Emission Strength"].default_value = 1.15
         s.olhos = [bola(s.mo, (k * .17, -.3, .07), (.085, .012, .105), pai=H, seg=28) for k in (-1, 1)]; s.palp = [caixa(p, (k * .17, -.312, .19), (.24, .02, .1), pai=H) for k in (-1, 1)]; s.led = [caixa(s.mo, (-.18 + i * .06, -.3, -.13), (.04, .014, .03), pai=H) for i in range(7)]
         s.bracos, s.cotov = [], []
@@ -256,4 +264,24 @@ def dino(loc=(0, 0, 0), giro=0, esc=1):
     bola(m, (0, -.05, .78), (.32, .33, .27), pai=C, seg=40); bola(m, (0, -.32, .7), (.25, .24, .16), pai=C, seg=36); ro = mat("dinoc", (.85, .3, .05), .6); [gota(ro, (0, .1 + i * .13, .98 - i * .16), (.06, .05, .15), (-.5, 0, 0), C) for i in range(5)]; s.rosto = Rosto(C, (0, -.32, .92), .72, .19, (.7, .4, .02), (.1, .42, .17), nome="dino"); s.rosto.b.location = (0, -.27, -.33); return s
 
 
-ELENCO = dict(tomate=tomate, queijo=queijo, ovo=ovo, pudim=pudim, leite=leite, pimenta=pimenta, brocolis=brocolis, cenoura=cenoura, pinguim=pinguim, estudante=estudante, mae=mae, cientista=cientista, entregador=entregador, robo=Robo, dino=dino)
+def caramelo(loc=(0, 0, 0), giro=0, esc=.92):
+    """Vira-lata caramelo, de pe: o unico inteligente da casa."""
+    c = (.55, .25, .06); s = Ator(loc, giro, esc, "caramelo", c, c, .3, .6, .3, 1.12); C = s.corpo; m = mat("caramelo", c, .85, bump=.7, escala=38, sss=.12, cor2=(.66, .33, .1)); b = mat("caramelob", (.85, .68, .45), .85, bump=.6, escala=38, sss=.12); e = mat("carameloe", (.24, .1, .03), .85, bump=.6, escala=30)
+    bola(m, (0, .06, .2), (.31, .31, .35), pai=C, seg=40); bola(b, (0, -.13, .2), (.22, .16, .27), pai=C, seg=32); tubo(m, [(0, .02, .4), (0, -.02, .62)], [.19, .18], C); s.rabo = vazio((0, .3, .12), C); tubo(m, [(0, 0, 0), (.02, .2, .1), (.05, .26, .32), (.02, .16, .46)], [.075, .07, .055, .02], s.rabo)
+    bola(m, (0, -.02, .82), (.36, .33, .3), pai=C, seg=44); bola(b, (0, -.3, .7), (.21, .2, .14), pai=C, seg=36); bola(mat("focinhoc", (.02, .015, .015), .15), (0, -.49, .78), (.075, .05, .055), pai=C, seg=24); s.orelha = []
+    for k in (-1, 1): o = vazio((k * .27, 0, 1.0), C); s.orelha.append(o); _molda(e, lambda v, k=k: (k * (.1 + .1 * v.z * -.4) + v.x * .1, v.y * .05 - .06 * max(0, -v.z), v.z * .19 - .13), o)
+    tubo(mat("coleira", (.75, .04, .03), .5), [(.19 * cos(a), -.01 + .19 * sin(a), .5) for a in [i * pi / 8 for i in range(17)]], [.028] * 17, C, 5); disco(mat("medalha", (.95, .7, .15), .15), (0, -.23, .45), (.05, .05, .02), (pi / 2, 0, 0), C)
+    s.rosto = Rosto(C, (0, -.3, .95), .74, .17, (.12, .05, .01), c, sobr=(.2, .08, .02), nome="caramelo"); s.rosto.b.location = (0, -.22, -.36); g0 = s.gesto
+    def gesto(t, tipo="parado", k=0, fala=0):
+        g0(t, tipo, k, fala); s.rabo.rotation_euler = (0, .5 * sin(t * (16 if tipo == "festa" else 5)), 0)
+        for q, o in zip((-1, 1), s.orelha): o.rotation_euler = (0, -q * (.12 + .1 * abs(sin(t * 3 + q)) + (.9 if tipo == "medo" else 0) + .25 * fala), 0)
+    s.olhar = lambda x=0, z=0, abre=1, raiva=0, susto=0: s.rosto.olhar(x, z, 1.15 if abre > .9 else abre, raiva, susto)      # palpebra nao aparece por cima da cabeca
+    s.gesto = gesto; return s
+
+
+def zelata(loc=(0, 0, 0), giro=0, esc=.98):
+    """Ze Lata, o robo domestico de promocao: panela na cabeca, avental florido, ferrugem e fita isolante."""
+    s = Robo(loc, giro, esc, casa=True); return s
+
+
+ELENCO = dict(tomate=tomate, queijo=queijo, ovo=ovo, pudim=pudim, leite=leite, pimenta=pimenta, brocolis=brocolis, cenoura=cenoura, pinguim=pinguim, estudante=estudante, mae=mae, cientista=cientista, entregador=entregador, robo=Robo, dino=dino, caramelo=caramelo, zelata=zelata)

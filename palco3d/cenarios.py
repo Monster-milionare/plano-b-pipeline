@@ -175,3 +175,43 @@ def porta(hora="", semente=4, objeto=None):
 
 
 CENARIOS = dict(praca=praca, gabinete=gabinete, escola=escola, prateleira=prateleira, confessionario=confessionario, paredao=paredao, porta=porta)
+
+
+# ================================================================= CASA BRASILEIRA (sala e cozinha)
+def _casa_base(par, rod, chao, ceu_):
+    NEVOA.update(cor=(.3, .22, .16), k=.004); w = bpy.data.worlds.new("w"); bpy.context.scene.world = w; w.use_nodes = True; cinema.degrade(ceu_, (.16, .12, .1), .3); pa = mat("paredec%d" % int(par[0] * 99), par, .8, bump=.18, escala=26); ro = mat("rodape", rod, .5)
+    caixa(pa, (0, 3.1, 2), (9, .2, 4.4)); caixa(pa, (-4, 0, 2), (.2, 7, 4.4)); caixa(pa, (4, 0, 2), (.2, 7, 4.4)); caixa(ro, (0, 2.97, .1), (9, .06, .2)); [caixa(ro, (k * 3.88, 0, .1), (.06, 6, .2)) for k in (-1, 1)]; caixa(mat("tetoc", (.93, .9, .85), .9), (0, 0, 4.2), (9, 8, .1)); return pa
+
+
+def sala(hora="tarde", semente=1, objeto=None):
+    """Sala de casa de familia: sofa, TV, tapete, santo na estante, janela, porta."""
+    R = random.Random(semente); _casa_base((.72, .36, .1), (.93, .88, .78), None, (.9, .7, .5)); ma = mat("tacoc", (.36, .17, .07), .28, bump=.25, escala=5, estica=(1, 9, 1), cor2=(.46, .24, .1)); caixa(ma, (0, 0, -.05), (9, 8, .1)); ta = mat("tapetec", (.62, .07, .1), .95, bump=.8, escala=40); caixa(ta, (0, -.1, .012), (3.9, 2.7, .024)); tb = mat("tapeteb", (.93, .85, .7), .95, bump=.8, escala=40); [caixa(tb, (0, -.1 + k * 1.18, .017), (3.7, .12, .024)) for k in (-1, 1)]; [caixa(tb, (k * 1.78, -.1, .017), (.12, 2.4, .024)) for k in (-1, 1)]
+    so = mat("sofac", (.06, .42, .42), .8, bump=.5, escala=30, sss=.05); bx = lambda l, e, a=.35: _molda(so, lambda v: tuple(math.copysign(abs(c) ** a, c) * q / 2 + o for c, q, o in zip(v, e, l)), None)
+    bx((-1.15, 2.2, .35), (2.5, 1.0, .5)); bx((-1.15, 2.6, .85), (2.5, .35, .95)); [bx((-1.15 + k * 1.28, 2.2, .52), (.32, 1.0, .75)) for k in (-1, 1)]; [bx((-1.15 + k * .55, 2.1, .66), (1.02, .8, .22)) for k in (-1, 1)]; al = mat("almof", (.95, .68, .1), .8, bump=.4, escala=30); _molda(al, lambda v: (math.copysign(abs(v.x) ** .5, v.x) * .24 - 1.95, v.y * .12 + 2.28, math.copysign(abs(v.z) ** .5, v.z) * .24 + 1.0), None)
+    es = mat("estante", (.3, .14, .06), .35, bump=.2, escala=5, estica=(1, 8, 8)); caixa(es, (2.55, 2.65, .35), (1.9, .55, .7)); caixa(mat("tvm", (.02, .02, .025), .2), (2.5, 2.7, 1.32), (1.6, .08, .95)); tv = mat("tvt", (.04, .32, .12), .3, emis=.9, nevoa=False); caixa(tv, (2.5, 2.65, 1.32), (1.48, .03, .84)); li = neonm("linhatv", (.9, 1, .9), .8); caixa(li, (2.5, 2.63, 1.32), (.02, .01, .8)); disco(li, (2.5, 2.632, 1.32), (.17, .17, .005), (pi / 2, 0, 0)); disco(tv, (2.5, 2.628, 1.32), (.15, .15, .005), (pi / 2, 0, 0))
+    v = mat("vasoc", (.75, .28, .1), .7, bump=.3); disco(v, (-3.2, 2.3, .28), (.3, .3, .56)); fo = mat("plantac", (.05, .3, .07), .45, luz_dentro=.4, cor2=(.14, .42, .1)); [folha(fo, (-3.2, 2.3, .55), (1.9, .9, 2.0), (R.uniform(.35, 1.1), 0, R.uniform(0, 6.28))) for _ in range(18)]
+    jan = mat("ceuj", {"noite": (.03, .06, .2)}.get(hora, (.45, .75, 1)), 1, emis=.5 if hora == "noite" else .75, nevoa=False); caixa(jan, (.55, 3.0, 2.35), (1.1, .05, 1.25)); mo = mat("moldj", (.95, .93, .88), .4); [caixa(mo, q, e) for q, e in (((.55, 2.96, 1.7), (1.3, .1, .1)), ((.55, 2.96, 3.0), (1.3, .1, .1)), ((-.05, 2.96, 2.35), (.1, .1, 1.35)), ((1.15, 2.96, 2.35), (.1, .1, 1.35)), ((.55, 2.96, 2.35), (.05, .08, 1.25)))]; co = mat("cortina", (.8, .1, .1), .85, bump=.3, escala=10, estica=(9, 1, 1), luz_dentro=.3); [_molda(co, lambda v, k=k: (.55 + k * .82 + v.x * .2, 2.86 + .05 * sin(v.x * 9), 2.3 + math.copysign(abs(v.z) ** .3, v.z) * .85), None) for k in (-1, 1)]
+    for x, z, a, b, c in ((-1.75, 2.35, .62, .5, (.9, .8, .6)), (-.95, 2.6, .42, .52, (.5, .7, .85)), (-2.55, 2.6, .4, .4, (.9, .5, .4))): caixa(es, (x, 2.98, z), (a, .06, b)); caixa(mat("foto%d" % int(c[0] * 99 + c[2] * 9), c, .6), (x, 2.94, z), (a - .1, .03, b - .1)); bola(mat("pelef", (.35, .16, .08), .6), (x, 2.93, z + .03), (.07, .02, .08)); bola(mat("roupaf", (.8, .2, .2), .7), (x, 2.93, z - .1), (.11, .02, .08))
+    if objeto: pass
+    luz("AREA", (-2.4, -3.4, 3), 65, (1, .92, .82), 2.4, (0, 0, .8)); luz("AREA", (2.8, -1.6, 2.6), 30, (1, .75, .5), 1.4, (0, 0, .8)); luz("AREA", (.55, 2.6, 2.4), 30 if hora != "noite" else 22, (.75, .88, 1) if hora != "noite" else (.4, .5, 1), 1, (0, -.5, .3)); luz("AREA", (0, .8, 4), 28, (1, .88, .7), 1.6, (0, .4, 0)); facho((.55, 2.9, 2.9), (-.4, -.2, 0), .3, .9, (1, .9, .7), .1 if hora != "noite" else .03)
+    return dict(piso=.025, anda=[particulas("poeira", 50, (-2.2, 2.2, -2, 2, .1, 3)), lambda t: None])
+
+
+def cozinha(hora="manha", semente=1, objeto=None):
+    """Cozinha de casa: azulejo, fogao, geladeira vermelha, pia, panela."""
+    R = random.Random(semente); _casa_base((.8, .62, .3), (.5, .3, .2), None, (.95, .9, .8))
+    for i in range(12):
+        for j in range(8): caixa(mat("piso%d" % ((i + j) % 2), ((.7, .67, .6), (.5, .08, .05))[(i + j) % 2], .16, bump=.05, escala=3), (-4.1 + i * .75, -3 + j * .75, -.05), (.735, .735, .1))
+    for i in range(16):
+        for j in range(4): caixa(mat("azc%d" % ((i * 3 + j) % 3), ((.08, .36, .42), (.75, .76, .72), (.12, .42, .46))[(i * 3 + j) % 3], .12, bump=.04, escala=3), (-3.6 + i * .48, 2.98, 1.2 + j * .42), (.465, .05, .405))
+    br = mat("armario", (.12, .42, .4), .35, bump=.1); ta = mat("tampoc", (.83, .8, .75), .15, bump=.05); caixa(br, (-.2, 2.55, .45), (4.2, .8, .9)); caixa(ta, (-.2, 2.5, .94), (4.3, .95, .08)); pu = mat("puxador", (.9, .75, .35), .2); [(caixa(mat("arm2", (.15, .5, .47), .35), (-1.9 + i * .85, 2.13, .45), (.76, .04, .74)), bola(pu, (-1.62 + i * .85, 2.09, .62), .045)) for i in range(5)]; caixa(br, (-1.2, 2.8, 3.05), (2.4, .5, .8)); [caixa(mat("arm2", (.15, .5, .47), .35), (-1.78 + i * 1.16, 2.53, 3.05), (1.08, .04, .7)) for i in range(2)]
+    g = mat("gelv", (.62, .05, .05), .16, spec=.8); _molda(g, lambda v: tuple(math.copysign(abs(c) ** .22, c) * q / 2 + o for c, q, o in zip(v, (1.25, .95, 2.4), (2.85, 2.4, 1.2))), None); caixa(mat("junta", (.75, .72, .66), .7), (2.85, 1.92, 1.62), (1.2, .02, .03)); [caixa(pu, (2.38, 1.89, z), (.06, .06, .4)) for z in (1.25, 2.0)]; [caixa(mat("ima%d" % i, c, .5), (2.7 + .2 * i, 1.91, 2.0 - .12 * i), (.12, .02, .12)) for i, c in enumerate(((1, .8, .1), (.1, .6, .9), (.2, .7, .2)))]
+    f = mat("fogao", (.9, .9, .88), .2); caixa(f, (.55, 2.42, .5), (1.0, .95, 1.0)); caixa(mat("vidf", (.03, .03, .04), .08), (.55, 1.93, .45), (.75, .03, .45)); [disco(mat("boca", (.05, .05, .05), .4), (.55 + k * .24, 2.42 + j * .2, 1.02), (.15, .15, .04)) for k in (-1, 1) for j in (-1, 1)]; al = mat("aluminio", (.75, .77, .8), .18, bump=.1); disco(al, (.31, 2.3, 1.18), (.25, .25, .28)); disco(al, (.31, 2.3, 1.33), (.26, .26, .04)); bola(mat("cabo", (.03, .03, .03), .4), (.31, 2.3, 1.38), .05); [disco(pu, (.2 + i * .23, 1.92, .85), (.05, .05, .04), (pi / 2, 0, 0)) for i in range(4)]
+    jan = mat("ceuj", {"noite": (.03, .06, .2)}.get(hora, (.45, .75, 1)), 1, emis=.5 if hora == "noite" else .75, nevoa=False); caixa(jan, (.9, 2.98, 3.0), (1.3, .05, .9)); mo = mat("moldj", (.95, .93, .88), .4); [caixa(mo, q, e) for q, e in (((.9, 2.94, 2.52), (1.5, .1, .1)), ((.9, 2.94, 3.48), (1.5, .1, .1)), ((.2, 2.94, 3), (.1, .1, 1.05)), ((1.6, 2.94, 3), (.1, .1, 1.05)))]
+    luz("AREA", (-2.4, -3.4, 3), 60, (1, .95, .88), 2.4, (0, 0, .8)); luz("AREA", (2.8, -1.6, 2.6), 28, (1, .82, .6), 1.4, (0, 0, .8)); luz("AREA", (.9, 2.6, 3), 28, (.8, .9, 1), 1, (0, -.5, .3)); luz("AREA", (0, .8, 4), 25, (1, .92, .8), 1.6, (0, .4, 0)); fu = [bola(mat("vaporc", (.95, .95, .95), 1, sss=.3), (.31, 2.3, 1.5), .06, seg=14) for _ in range(6)]
+    def anda(t):
+        for i, b in enumerate(fu): q = (t * .6 + i / 6) % 1; b.location = (.31 + .08 * sin(q * 7 + i), 2.3, 1.42 + q * .9); b.scale = (.04 + .09 * q,) * 3 if q < .9 else (.001,) * 3
+    return dict(piso=0, anda=[particulas("poeira", 40, (-2.2, 2.2, -2, 2, .1, 3)), anda])
+
+
+CENARIOS.update(sala=sala, cozinha=cozinha)

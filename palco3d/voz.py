@@ -4,7 +4,7 @@ from pathlib import Path
 import numpy as np, edge_tts
 import voz_ia
 A, F, T = "pt-BR-AntonioNeural", "pt-BR-FranciscaNeural", "pt-BR-ThalitaMultilingualNeural"
-VOZES = dict(estudante=(T, "+22Hz", "+20%"), robo=(A, "-22Hz", "+8%"), mae=(F, "-4Hz", "+18%"), cientista=(A, "+16Hz", "+22%"), entregador=(A, "+4Hz", "+20%"), dino=(T, "+40Hz", "+15%"), narrador=(A, "-2Hz", "+20%"),
+VOZES = dict(estudante=(T, "+22Hz", "+20%"), robo=(A, "-22Hz", "+8%"), mae=(F, "-4Hz", "+18%"), cientista=(A, "+16Hz", "+22%"), entregador=(A, "+4Hz", "+20%"), dino=(T, "+40Hz", "+15%"), zelata=(A, "-10Hz", "+8%"), caramelo=(A, "+0Hz", "+16%"), narrador=(A, "-2Hz", "+20%"),
              pinguim=(A, "+6Hz", "+24%"), tomate=(A, "+24Hz", "+24%"), queijo=(A, "-20Hz", "+4%"), ovo=(A, "+38Hz", "+30%"), pudim=(T, "+8Hz", "+18%"), leite=(A, "-6Hz", "+14%"), pimenta=(F, "+24Hz", "+28%"), brocolis=(A, "+34Hz", "+12%"), cenoura=(F, "+6Hz", "+22%"))
 ep, S = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8")), Path(sys.argv[2]); S.mkdir(parents=True, exist_ok=True)
 
@@ -37,7 +37,7 @@ for i, f in enumerate(ep["falas"]):
     feias = {w.strip(".,!?").lower() for x in re.findall(r"\{(.*?)\}", f["texto"]) for w in x.split()}
     # pedido do Andre (27/12/2026): bipe curtinho so no comeco da palavra, o resto do palavrao da pra ouvir
     PI += [[round(t + a1, 3), round(t + a1 + max(.09, min(.15, (b1 - a1) * .36)), 3)] for w, a1, b1 in p if w.strip(".,!?").lower() in feias]
-    t += fim + f.get("pausa", .1)
+    fimac = any(z.get("em", "fim") == "fim" for z in (f.get("acao") if isinstance(f.get("acao"), list) else [f["acao"]] if f.get("acao") else [])); t += fim + f.get("pausa", .95 if fimac else .1)
 total = round(t + ep.get("cauda", .9), 3); cmd = ["ffmpeg", "-y", "-v", "error"]; fl = ""
 for i, (a, ini, d, g) in enumerate(ent): cmd += ["-i", str(a)]; fl += f"[{i}]atrim=0:{d:.3f},afade=t=out:st={d-.05:.3f}:d=0.05,dynaudnorm=f=200:g=5:m=6{",volume=9dB,asoftclip=type=atan,volume=-1dB,aecho=0.8:0.6:38:0.18" if g else ""},adelay={int(ini*1000)}:all=1[a{i}];"
 mudo = "+".join(f"between(t,{x},{y})" for x, y in PI) or "0"

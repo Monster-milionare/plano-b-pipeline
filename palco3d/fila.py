@@ -5,7 +5,7 @@ B = Path(__file__).resolve().parent; RAIZ = B.parent; sys.path[:0] = [str(B), st
 def ler(p, d):
     try: return json.loads(Path(p).read_text(encoding="utf-8"))
     except Exception: return d
-VOZES_NOVAS = "2026-12-28T06:00:00Z"
+VOZES_NOVAS = "2026-12-28T18:40:00Z"
 def guardados():
     # so conta o que foi feito depois das vozes novas: o que e mais velho entra de novo na fila e e refeito
     r = subprocess.run(["gh", "release", "view", "prontos3d", "--json", "assets"], capture_output=True, text=True)

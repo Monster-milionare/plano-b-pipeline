@@ -10,6 +10,8 @@ D, pasta, saida = Path(sys.argv[1]), Path(sys.argv[2]), Path(sys.argv[3]); FPS, 
 ep = json.loads((D / "ep.json").read_text(encoding="utf-8")); T = json.loads((D / "tempos.json").read_text(encoding="utf-8")); total = T["total"]; N = round(total * FPS); FONTE = str(RAIZ / "assets" / "fontes" / "Anton-Regular.ttf"); P = palco.planos(ep, T); gel = ep["canal"] == "gel"
 SOM = dict(bravo=("impacto", .2), medo=("susto", .14), surpreso=("susto", .12), feliz=("sino", .1), triste=("vento", .14), ironico=("tambor", .12))
 AMB = dict(paredao=("vento", .22), confessionario=("porta", .16), porta=("sino", .12), gabinete=("telefone", 0), praca=("whoosh", .1))
+def gags_lista(f): a = f.get("acao") or []; return a if isinstance(a, list) else [a]
+def gags_quando(ac, x): e = ac.get("em", "fim"); return x["ini"] + .05 if e == "inicio" else x["fim"] + .12 if e == "fim" else x["ini"] + (x["fim"] - x["ini"]) * float(e)
 def som():
     import sfx
     rng = np.random.default_rng(5); mix = np.zeros((int((total + 3) * SR), 2))
@@ -23,6 +25,9 @@ def som():
             s, v = SOM.get(f.get("humor"), (None, 0)); s and por(getattr(sfx, s)(rng), a + .02, v); l = f.get("local"); s, v = AMB.get(l, (None, 0))
             if s and v and l != ant: por(getattr(sfx, s)(rng), a, v)
             ant = l
+            for ac in gags_lista(f):
+                t0 = gags_quando(ac, T["falas"][i]); bate = {"chinelo": .16, "panela": .16, "cai": .22}.get(ac["tipo"], .03); sm = {"voa": "whoosh", "foge": "whoosh", "pula": "passos", "treme": "susto"}.get(ac["tipo"], "impacto"); por(sfx.whoosh(rng), t0 - .05, .3); por(getattr(sfx, sm)(rng), t0 + bate, .5)
+                if ac["tipo"] in ("panela",): por(sfx.sino(rng), t0 + bate, .45)
     if ep.get("pergunta"): por(sfx.tambor(rng), t_voto(), .32); por(sfx.impacto(rng), t_voto() + .05, .2)
     for c in ep.get("sons", []): por(getattr(sfx, c["som"])(rng), c["t"], c.get("vol", .3))
     p = np.abs(mix).max(); mix /= max(1, p / .9)
