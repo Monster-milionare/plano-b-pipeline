@@ -57,8 +57,11 @@ def horas_do_dia(d: date, qtd: int = config.SHORTS_POR_DIA) -> list:
 
 
 def _fila_valida():
-    import coerencia
     import publish
+    z = [c for c in publish.pendentes() if c.get("zelata")]
+    if z:
+        return z                 # Ze Lata: ja sai na ordem certa; so entra o que a fabrica 3D terminou
+    import coerencia
     ok = []
     for c in publish.pendentes():
         r = coerencia.validar(c)
@@ -115,6 +118,7 @@ def planejar(d: date, gravar: bool = True) -> dict:
     horas = horas_do_dia(d)
     fila = _fila_valida()
     cinema, refazendo = _prontos_cinema([c["id"] for c in fila])
+    print(f"[programador] prontos na fabrica 3D: {sorted(cinema)}")
     pedidos = (_ler(PEDIDOS, {}).get(d.isoformat()) or {})
     por_id = {c["id"]: c for c in fila}
     usados = {s["id"] for s in ag["shorts"]} | set(pedidos.values())
@@ -133,7 +137,7 @@ def planejar(d: date, gravar: bool = True) -> dict:
         if not novos_ok and refazendo and quando.astimezone(timezone.utc) - agora > timedelta(hours=2, minutes=30):
             print(f"[programador] slot {h:02d}h{m:02d}: esperando a fabrica terminar com as vozes novas")
             continue                       # a proxima rodada do dia tenta de novo
-        livres = novos_ok or livres        # render de cinema pronto sai antes; so sem nenhum pronto usa o motor antigo
+        livres = novos_ok or [c for c in livres if not c.get("zelata")]        # render de cinema pronto sai antes; so sem nenhum pronto usa o motor antigo
         pedido = por_id.get(pedidos.get(str(i)))
         if pedido and pedido["id"] not in pubs:
             escolha = pedido               # slot escolhido a mao (state/pedidos.json)

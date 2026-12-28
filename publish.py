@@ -44,6 +44,8 @@ def _renderizar(c, saida, estilo):
     r = _pronto_3d(c, saida)            # motor de cinema novo (palco3d): a fabrica ja deixou o video pronto na release
     if r:
         return r
+    if c.get("zelata"):
+        raise RuntimeError("Ze Lata: a fabrica 3D ainda nao terminou este episodio")
     if c.get("motor") != "classico":
         import render3d
         return render3d.render_pov3d(c, saida, estilo)
@@ -65,8 +67,28 @@ def _ler(p, padrao):
         return padrao
 
 
+def zelata() -> list:
+    """Desde 28/12/2026 o canal e o Ze Lata (o Andre aprovou): episodios em zelata/*.json, feitos pela fabrica do palco3d."""
+    L = []
+    for arq in sorted((config.BASE_DIR / "zelata").glob("zl-*.json")):
+        c = _ler(arq, {})
+        if c.get("id") == arq.stem and not c.get("desativado"):
+            c.update(zelata=True, motor="3d"); L.append(c)
+    return sorted(L, key=lambda c: (c.get("ordem", 999), c["id"]))
+
+
+def pronto(id_: str) -> bool:
+    try:
+        import requests
+        return requests.head(f"https://github.com/Monster-milionare/plano-b-pipeline/releases/download/prontos3d/{id_}.mp4", allow_redirects=True, timeout=20).status_code == 200
+    except Exception:
+        return False
+
+
 def pendentes() -> list:
     feitos = {d["id"] for d in _ler(PUB, [])}
+    if not os.environ.get("CIDADE_2100"):          # os roteiros antigos ficam guardados em conteudo/, sem publicar
+        return [c for c in zelata() if c["id"] not in feitos]
     itens = []
     for arq in sorted(config.CONTEUDO_DIR.glob("*.json")):
         try:
@@ -119,6 +141,10 @@ def alternar(fila: list) -> list:
 
 
 def _descricao(c: dict) -> str:
+    if c.get("zelata"):
+        cred = ("\n\nMúsica:\n" + "\n".join(dict.fromkeys(c["_creditos_musica"]))) if c.get("_creditos_musica") else ""
+        return (f"{c.get('comentario_fixado', '')}\n\n{c['descricao']}\n\nSe inscreve, que amanhã ele apronta outra.\n\n"
+                f"Animação 3D original, com personagens inventados. Humor para maiores de 16.{cred}\n\n#animacao3d #humor #caramelo #zelata #shorts").strip()
     import chamada_longo
     fixo = c.get("comentario_fixado")
     lg = chamada_longo.info(c)
@@ -165,6 +191,8 @@ def registrar(c: dict, video_id: str, estilo: str, agora_iso: str, ig_id=None, a
 
 
 def _legenda_ig(c: dict) -> str:
+    if c.get("zelata"):
+        return f"{c['titulo_youtube']}\n\n👇 {c.get('comentario_fixado', '')}\n\nSegue o Zé Lata, que amanhã ele apronta outra.\n\n#animacao3d #humor #caramelo #zelata #reels"
     return (f"{c['titulo']}\n\nVota nos comentários e segue @planobdahistoria pra ver quem ganhou!\n\n"
             f"#robo #futuro #animacao3d #humor #cidade2100")
 
@@ -222,7 +250,9 @@ def main() -> int:
             pass
 
     fila = pendentes()
-    if not a.id:
+    if not a.id and any(c.get("zelata") for c in fila):
+        fila = [c for c in fila if pronto(c["id"])]
+    elif not a.id:
         import coerencia
         validos = []
         for c in fila:
@@ -241,6 +271,7 @@ def main() -> int:
     if a.id:
         todos = {json.loads(p.read_text(encoding="utf-8"))["id"]: json.loads(p.read_text(encoding="utf-8"))
                  for p in config.CONTEUDO_DIR.glob("*.json")}
+        todos.update({c["id"]: c for c in zelata()})
         fila = [todos[a.id]] if a.id in todos else []
     if not fila:
         print("[publish] nada pendente - gere mais roteiros (roteirista.py).")
@@ -256,7 +287,7 @@ def main() -> int:
         estilo = c.get("estilo") or estilos.sortear(c["id"], evitar=ultimo_estilo)
         saida = config.OUT_DIR / f"{c['id']}.mp4"
         import coerencia
-        coerencia.exigir(c)          # mesmo com --id: nunca renderiza roteiro incoerente
+        c.get("zelata") or coerencia.exigir(c)          # mesmo com --id: nunca renderiza roteiro incoerente
         if a.publicar_em:
             c["_publicar_em"] = a.publicar_em
         print(f"[publish] {c['id']} | estilo={estilo}", flush=True)
