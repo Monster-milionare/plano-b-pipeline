@@ -1,0 +1,12 @@
+{
+ "queijo": "asetrate=24000*0.88,aresample=48000,atempo=1.1",
+ "leite": "asetrate=24000*1.04,aresample=48000,vibrato=f=6.5:d=0.25",
+ "brocolis": "asetrate=24000*0.95,aresample=48000",
+ "pinguim": "asetrate=24000*0.95,aresample=48000,highpass=f=260,lowpass=f=5200,aecho=0.8:0.5:60:0.2",
+ "robo": "aresample=48000,aecho=0.8:0.75:9|17:0.45|0.3,highpass=f=180,acrusher=bits=9:mix=0.25",
+ "zelata": "aresample=48000,aecho=0.8:0.75:9|17:0.45|0.3,highpass=f=180,acrusher=bits=9:mix=0.25",
+ "queijo_grito": "asetrate=24000*0.88,aresample=48000,atempo=1.1",
+ "leite_grito": "asetrate=24000*1.04,aresample=48000,vibrato=f=6.5:d=0.25",
+ "brocolis_grito": "asetrate=24000*0.95,aresample=48000",
+ "pinguim_grito": "asetrate=24000*0.95,aresample=48000,highpass=f=260,lowpass=f=5200,aecho=0.8:0.5:60:0.2"
+}
