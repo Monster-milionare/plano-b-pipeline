@@ -25,7 +25,7 @@ env:
 jobs:
   escolher:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 60
     outputs:
       id: ${{ steps.c.outputs.id }}
       partes: ${{ steps.c.outputs.partes }}
@@ -36,6 +36,9 @@ jobs:
         with: {python-version: "3.13"}
       - run: which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
       - run: pip install -q "edge-tts>=7" numpy
+      - name: Vozes proprias (se falhar, a voz antiga entra no lugar)
+        continue-on-error: true
+        run: sudo apt-get install -y -qq sox >/dev/null; pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu && pip install -q qwen-tts==0.1.1 soundfile faster-whisper
       - name: Escolher, gravar as vozes e dividir
         id: c
         env:
