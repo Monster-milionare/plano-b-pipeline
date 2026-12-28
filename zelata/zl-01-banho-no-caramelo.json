@@ -1,0 +1,175 @@
+{
+ "id": "zl-01-banho-no-caramelo",
+ "canal": "pb",
+ "clima": "padrao",
+ "titulo": "ZÉ LATA: dá um banho no Caramelo",
+ "local": "sala",
+ "hora": "tarde",
+ "falas": [
+  {
+   "quem": "mae",
+   "texto": "Zé Lata! Cadê o Caramelo?!",
+   "humor": "bravo",
+   "grito": true,
+   "com": [
+    "zelata"
+   ],
+   "local": "sala"
+  },
+  {
+   "quem": "zelata",
+   "texto": "A senhora mandou dar um banho nele. Ordem cumprida.",
+   "humor": "neutro",
+   "com": [
+    "mae"
+   ],
+   "local": "sala"
+  },
+  {
+   "quem": "mae",
+   "texto": "Ah, que bom! E cadê ele?",
+   "humor": "feliz",
+   "com": [
+    "zelata"
+   ],
+   "local": "sala"
+  },
+  {
+   "quem": "zelata",
+   "texto": "Na máquina de lavar. Ciclo delicado.",
+   "humor": "neutro",
+   "com": [
+    "mae"
+   ],
+   "plano": "close",
+   "pausa": 0.9,
+   "local": "sala"
+  },
+  {
+   "quem": "mae",
+   "texto": "NA MÁQUINA?! TU TÁ MALUCO, SUA LATA VELHA DO {CARALHO}?!",
+   "humor": "bravo",
+   "grito": true,
+   "com": [
+    "zelata"
+   ],
+   "acao": {
+    "tipo": "pula",
+    "quem": "mae",
+    "em": 0.1
+   },
+   "local": "sala"
+  },
+  {
+   "quem": "zelata",
+   "texto": "Fique calma. Falta só a centrifugação.",
+   "humor": "feliz",
+   "com": [
+    "mae"
+   ],
+   "pausa": 0.6,
+   "local": "sala"
+  },
+  {
+   "quem": "caramelo",
+   "local": "cozinha",
+   "texto": "SOCOOOOORRO!",
+   "humor": "medo",
+   "grito": true,
+   "acao": {
+    "tipo": "voa",
+    "quem": "caramelo",
+    "em": "fim",
+    "de": 1
+   },
+   "pausa": 0.6
+  },
+  {
+   "quem": "mae",
+   "texto": "Meu cachorro! Joga uma toalha nele, Zé! Rápido, {porra}!",
+   "humor": "medo",
+   "com": [
+    "zelata"
+   ],
+   "local": "sala"
+  },
+  {
+   "quem": "zelata",
+   "texto": "Jogar nele. Entendido.",
+   "humor": "neutro",
+   "com": [
+    "caramelo"
+   ],
+   "acao": {
+    "tipo": "panela",
+    "quem": "caramelo",
+    "em": "fim",
+    "de": 1
+   },
+   "local": "sala"
+  },
+  {
+   "quem": "mae",
+   "texto": "A TOALHA, {DESGRAÇA}! A TOALHA!",
+   "humor": "bravo",
+   "grito": true,
+   "com": [
+    "zelata"
+   ],
+   "acao": {
+    "tipo": "chinelo",
+    "quem": "zelata",
+    "em": "fim",
+    "de": 1
+   },
+   "local": "sala"
+  },
+  {
+   "quem": "zelata",
+   "texto": "Impacto de chinelo detectado. Eu sinto... respeito.",
+   "humor": "triste",
+   "plano": "close",
+   "local": "sala"
+  },
+  {
+   "quem": "caramelo",
+   "texto": "Da próxima vez eu tomo banho de língua, {caralho}. Segue aí, que esse doido ainda me mata.",
+   "humor": "bravo",
+   "plano": "close",
+   "local": "sala"
+  }
+ ],
+ "chama": "SEGUE PRA VER O ESTRAGO DE AMANHÃ",
+ "selo": "ZÉ LATA Nº 1",
+ "titulo_youtube": "Mandei o ROBÔ dar banho no CARAMELO",
+ "capa_texto": [
+  [
+   "BANHO NO",
+   [
+    255,
+    255,
+    255
+   ],
+   150
+  ],
+  [
+   "CARAMELO",
+   [
+    255,
+    190,
+    60
+   ],
+   200
+  ]
+ ],
+ "descricao": "Zé Lata é um robô de promoção que leva tudo ao pé da letra. Animação 3D original, humor para maiores de 16.",
+ "tags": [
+  "zé lata",
+  "robô",
+  "vira-lata caramelo",
+  "animação 3d",
+  "humor",
+  "comédia",
+  "família brasileira"
+ ]
+}
