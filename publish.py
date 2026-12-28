@@ -51,7 +51,7 @@ def _renderizar(c, saida, estilo):
 
 PUB = config.STATE_DIR / "publicados.json"
 VIDEOS = config.STATE_DIR / "videos.json"
-HASHTAGS = "#shorts #cidade2100 #futuro #animacao3d #curiosidades #brasil"
+HASHTAGS = "#robo #futuro #animacao3d #humor #shorts"
 
 
 class CotaEsgotada(Exception):
@@ -166,7 +166,7 @@ def registrar(c: dict, video_id: str, estilo: str, agora_iso: str, ig_id=None, a
 
 def _legenda_ig(c: dict) -> str:
     return (f"{c['titulo']}\n\nVota nos comentários e segue @planobdahistoria pra ver quem ganhou!\n\n"
-            f"#cidade2100 #futuro #animacao3d #robo #curiosidades")
+            f"#robo #futuro #animacao3d #humor #cidade2100")
 
 
 def _so_instagram(fila: list, a) -> int:
