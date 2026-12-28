@@ -46,7 +46,7 @@ def _tempos(texto, x, sr, w):
 
 
 # letras por segundo de cada personagem (o resto usa 15.5): o Andre nao gosta de fala arrastada
-PASSO = dict(queijo=12.5, brocolis=12, leite=13.5, robo=13, criatura=12.5, vovo=14, iara=13.5, pescador=14, cenoura=16.5, ovo=16.5)
+PASSO = dict(queijo=12.5, brocolis=12, leite=13.5, robo=13, criatura=12.5, vovo=14, iara=13.5, pescador=14, cenoura=16.5, ovo=16.5, narrador_ma=17, narradora_ma=17, narrador_pb=17, narrador_gel=17)
 
 
 def falar(texto, nome, arq, ritmo=None, forca=False, tentativas=3):
