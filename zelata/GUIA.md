@@ -19,6 +19,6 @@ Um arquivo por episodio: `zl-NN-nome.json`, `id` igual ao nome, `ordem` = NN. Co
 - 4 a 7 palavroes, sempre entre chaves, uma palavra por chave: `{porra}`. Nunca no titulo, capa ou descricao.
 - Titulo ate 90 letras, com a ordem em MAIUSCULAS. `capa_texto`: 2 linhas curtas. `comentario_fixado`: uma pergunta facil de responder.
 - Ideia boa pode vir de comentario ("qual ordem voce daria?"): use sem citar @ de ninguem.
-- Nao repita expressao. Ja usadas: da um banho, joga um olho, tira a mesa, segura a porta, abaixa o fogo, ve se eu to na esquina.
+- Nao repita expressao. Ja usadas: da um banho, joga um olho, tira a mesa, segura a porta, abaixa o fogo, ve se eu to na esquina, da uma mao, quebra esse galho.
 - PROIBIDO: sexo, droga, sangue, preconceito, politica, religiao, marca, pessoa real, crianca em perigo, maltratar bicho de verdade como piada (o Caramelo apanha so de desenho e sempre sai inteiro).
 - Mantenha 6 ou mais na fila. Saem 2 por dia.

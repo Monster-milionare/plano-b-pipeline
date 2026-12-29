@@ -1,0 +1,164 @@
+{
+ "id": "zl-07-da-uma-maozinha",
+ "canal": "pb",
+ "ordem": 7,
+ "clima": "padrao",
+ "titulo": "Zé Lata: Pedi pro ROBÔ me dar uma MÃOZINHA",
+ "titulo_youtube": "Pedi pro ROBÔ me dar uma MÃOZINHA",
+ "capa_texto": [
+  [
+   "DÁ UMA",
+   [
+    255,
+    255,
+    255
+   ],
+   140
+  ],
+  [
+   "MÃOZINHA",
+   [
+    255,
+    190,
+    60
+   ],
+   170
+  ]
+ ],
+ "selo": "ZÉ LATA Nº 7",
+ "chama": "SEGUE PRA VER O ESTRAGO DE AMANHÃ",
+ "comentario_fixado": "Qual parte do corpo ele dá da próxima vez?",
+ "descricao": "Zé Lata é um robô de promoção que obedece tudo ao pé da letra. A mãe não aguenta mais. O Caramelo também não.",
+ "tags": [
+  "zé lata",
+  "robô",
+  "robô engraçado",
+  "vira-lata caramelo",
+  "mãe brasileira",
+  "animação 3d",
+  "humor",
+  "comédia"
+ ],
+ "falas": [
+  {
+   "quem": "mae",
+   "texto": "Zé Lata, me dá uma mãozinha aqui com as compras?",
+   "local": "cozinha",
+   "humor": "feliz",
+   "com": [
+    "zelata"
+   ],
+   "hora": "manha"
+  },
+  {
+   "quem": "zelata",
+   "texto": "Entendido, senhora. Qual das duas?",
+   "local": "cozinha",
+   "humor": "neutro",
+   "com": [
+    "mae"
+   ],
+   "plano": "close",
+   "pausa": 0.6,
+   "hora": "manha"
+  },
+  {
+   "quem": "mae",
+   "texto": "Tanto faz, menino! Só anda logo.",
+   "local": "cozinha",
+   "humor": "ironico",
+   "com": [
+    "zelata"
+   ],
+   "hora": "manha"
+  },
+  {
+   "quem": "caramelo",
+   "texto": "Ele vai dar. Ele sempre dá.",
+   "local": "sala",
+   "humor": "surpreso",
+   "plano": "close",
+   "pausa": 0.7,
+   "hora": "manha"
+  },
+  {
+   "quem": "mae",
+   "texto": "Zé Lata! Que {porra} de mão é essa em cima da geladeira?!",
+   "local": "cozinha",
+   "humor": "bravo",
+   "com": [
+    "zelata"
+   ],
+   "grito": true,
+   "acao": {
+    "tipo": "pula",
+    "em": "inicio",
+    "quem": "mae"
+   },
+   "hora": "manha"
+  },
+  {
+   "quem": "zelata",
+   "texto": "A minha mão direita. Eu dei, como a senhora pediu.",
+   "local": "cozinha",
+   "humor": "feliz",
+   "com": [
+    "mae"
+   ],
+   "plano": "close",
+   "pausa": 0.6,
+   "hora": "manha"
+  },
+  {
+   "quem": "mae",
+   "texto": "Era pra ajudar, seu liquidificador do {caralho}! Que {merda}!",
+   "local": "cozinha",
+   "humor": "bravo",
+   "com": [
+    "zelata"
+   ],
+   "grito": true,
+   "acao": {
+    "tipo": "panela",
+    "em": "fim",
+    "quem": "zelata"
+   },
+   "hora": "manha"
+  },
+  {
+   "quem": "zelata",
+   "texto": "A mão está ajudando. Ela está apertando o tomate desde as oito. O tomate discorda.",
+   "local": "cozinha",
+   "humor": "neutro",
+   "com": [
+    "mae"
+   ],
+   "pausa": 0.8,
+   "hora": "manha"
+  },
+  {
+   "quem": "mae",
+   "texto": "Eu vou te desmontar parafuso por parafuso, {desgraça}!",
+   "local": "cozinha",
+   "humor": "bravo",
+   "com": [
+    "zelata"
+   ],
+   "grito": true,
+   "acao": {
+    "tipo": "chinelo",
+    "em": "fim",
+    "quem": "zelata"
+   },
+   "hora": "manha"
+  },
+  {
+   "quem": "caramelo",
+   "texto": "A mão me fez cafuné a manhã inteira. Foi o melhor serviço dele, {porra}. Segue aí, que amanhã tem mais.",
+   "local": "sala",
+   "humor": "ironico",
+   "plano": "close",
+   "hora": "manha"
+  }
+ ]
+}

@@ -1,0 +1,164 @@
+{
+ "id": "zl-08-quebra-esse-galho",
+ "canal": "pb",
+ "ordem": 8,
+ "clima": "padrao",
+ "titulo": "Zé Lata: Pedi pro ROBÔ QUEBRAR ESSE GALHO",
+ "titulo_youtube": "Pedi pro ROBÔ QUEBRAR ESSE GALHO",
+ "capa_texto": [
+  [
+   "QUEBRA ESSE",
+   [
+    255,
+    255,
+    255
+   ],
+   140
+  ],
+  [
+   "GALHO",
+   [
+    255,
+    190,
+    60
+   ],
+   170
+  ]
+ ],
+ "selo": "ZÉ LATA Nº 8",
+ "chama": "SEGUE PRA VER O ESTRAGO DE AMANHÃ",
+ "comentario_fixado": "Qual galho ele quebra da próxima vez?",
+ "descricao": "Zé Lata é um robô de promoção que obedece tudo ao pé da letra. A mãe não aguenta mais. O Caramelo também não.",
+ "tags": [
+  "zé lata",
+  "robô",
+  "robô engraçado",
+  "vira-lata caramelo",
+  "mãe brasileira",
+  "animação 3d",
+  "humor",
+  "comédia"
+ ],
+ "falas": [
+  {
+   "quem": "mae",
+   "texto": "Zé Lata, a visita chega em cinco minutos. Quebra esse galho pra mim?",
+   "local": "sala",
+   "humor": "feliz",
+   "com": [
+    "zelata"
+   ],
+   "hora": "manha"
+  },
+  {
+   "quem": "zelata",
+   "texto": "Entendido, senhora. Qual galho?",
+   "local": "sala",
+   "humor": "neutro",
+   "com": [
+    "mae"
+   ],
+   "plano": "close",
+   "pausa": 0.6,
+   "hora": "manha"
+  },
+  {
+   "quem": "mae",
+   "texto": "O que estiver mais perto, menino!",
+   "local": "sala",
+   "humor": "ironico",
+   "com": [
+    "zelata"
+   ],
+   "hora": "manha"
+  },
+  {
+   "quem": "caramelo",
+   "texto": "A samambaia dela. A de vinte anos.",
+   "local": "sala",
+   "humor": "surpreso",
+   "plano": "close",
+   "pausa": 0.7,
+   "hora": "manha"
+  },
+  {
+   "quem": "mae",
+   "texto": "Zé Lata! Que {porra} você fez com a minha samambaia?!",
+   "local": "sala",
+   "humor": "bravo",
+   "com": [
+    "zelata"
+   ],
+   "grito": true,
+   "acao": {
+    "tipo": "pula",
+    "em": "inicio",
+    "quem": "mae"
+   },
+   "hora": "manha"
+  },
+  {
+   "quem": "zelata",
+   "texto": "Quebrei o galho. Ele estava mais perto. Foi muito fácil.",
+   "local": "sala",
+   "humor": "feliz",
+   "com": [
+    "mae"
+   ],
+   "plano": "close",
+   "pausa": 0.6,
+   "hora": "manha"
+  },
+  {
+   "quem": "mae",
+   "texto": "Era pra me ajudar, seu fogão do {caralho}!",
+   "local": "sala",
+   "humor": "bravo",
+   "com": [
+    "zelata"
+   ],
+   "grito": true,
+   "acao": {
+    "tipo": "voa",
+    "em": "fim",
+    "quem": "zelata"
+   },
+   "hora": "manha"
+  },
+  {
+   "quem": "zelata",
+   "texto": "Quebrei também o galho do manjericão. A visita vai gostar do cheiro. Eu juro.",
+   "local": "sala",
+   "humor": "neutro",
+   "com": [
+    "mae"
+   ],
+   "pausa": 0.8,
+   "hora": "manha"
+  },
+  {
+   "quem": "mae",
+   "texto": "Eu vou te quebrar inteiro, seu {bosta}, {desgraça}!",
+   "local": "sala",
+   "humor": "bravo",
+   "com": [
+    "zelata"
+   ],
+   "grito": true,
+   "acao": {
+    "tipo": "panela",
+    "em": "fim",
+    "quem": "zelata"
+   },
+   "hora": "manha"
+  },
+  {
+   "quem": "caramelo",
+   "texto": "Comi o manjericão inteiro. Meu bafo agora é de pizzaria, {porra}. Segue aí, que amanhã tem mais.",
+   "local": "sala",
+   "humor": "ironico",
+   "plano": "close",
+   "hora": "manha"
+  }
+ ]
+}
