@@ -1,0 +1,158 @@
+{
+ "id": "zl-09-bate-um-bolo",
+ "canal": "pb",
+ "ordem": 9,
+ "clima": "padrao",
+ "titulo": "Zé Lata: Mandei o ROBÔ BATER UM BOLO e ele BATEU",
+ "titulo_youtube": "Mandei o ROBÔ BATER UM BOLO e ele BATEU",
+ "capa_texto": [
+  [
+   "BATE",
+   [
+    255,
+    255,
+    255
+   ],
+   160
+  ],
+  [
+   "UM BOLO!",
+   [
+    255,
+    190,
+    60
+   ],
+   200
+  ]
+ ],
+ "selo": "ZÉ LATA Nº 9",
+ "chama": "SEGUE PRA VER O ESTRAGO DE AMANHÃ",
+ "comentario_fixado": "Qual receita você daria pra ele estragar?",
+ "descricao": "Zé Lata é um robô de promoção que obedece tudo ao pé da letra. A mãe não aguenta mais. O Caramelo também não.",
+ "tags": [
+  "zé lata",
+  "robô",
+  "robô engraçado",
+  "vira-lata caramelo",
+  "mãe brasileira",
+  "animação 3d",
+  "humor",
+  "comédia"
+ ],
+ "falas": [
+  {
+   "quem": "mae",
+   "texto": "Zé Lata, bate um bolo pra mim, que a visita tá chegando!",
+   "local": "cozinha",
+   "humor": "feliz",
+   "com": [
+    "zelata"
+   ],
+   "hora": "manha"
+  },
+  {
+   "quem": "zelata",
+   "texto": "Com muita força ou com pouca força?",
+   "local": "cozinha",
+   "humor": "neutro",
+   "com": [
+    "mae"
+   ],
+   "plano": "close",
+   "hora": "manha"
+  },
+  {
+   "quem": "mae",
+   "texto": "Com força, menino, senão ele não cresce!",
+   "local": "cozinha",
+   "humor": "ironico",
+   "com": [
+    "zelata"
+   ],
+   "hora": "manha"
+  },
+  {
+   "quem": "caramelo",
+   "texto": "Por que ele tá se aquecendo?",
+   "local": "sala",
+   "humor": "surpreso",
+   "plano": "close",
+   "pausa": 0.7,
+   "hora": "manha"
+  },
+  {
+   "quem": "mae",
+   "texto": "Que {porra} aconteceu na minha cozinha?!",
+   "local": "cozinha",
+   "humor": "bravo",
+   "com": [
+    "zelata"
+   ],
+   "grito": true,
+   "acao": {
+    "tipo": "pula",
+    "quem": "mae",
+    "em": "inicio"
+   },
+   "hora": "manha"
+  },
+  {
+   "quem": "zelata",
+   "texto": "Eu bati no bolo. Ele não reagiu.",
+   "local": "cozinha",
+   "humor": "feliz",
+   "com": [
+    "mae"
+   ],
+   "plano": "close",
+   "pausa": 0.8,
+   "hora": "manha"
+  },
+  {
+   "quem": "mae",
+   "texto": "Tem massa até no teto, sua batedeira do {caralho}!",
+   "local": "cozinha",
+   "humor": "bravo",
+   "com": [
+    "zelata"
+   ],
+   "grito": true,
+   "hora": "manha"
+  },
+  {
+   "quem": "zelata",
+   "texto": "No terceiro soco ele desistiu. Eu venci.",
+   "local": "cozinha",
+   "humor": "feliz",
+   "com": [
+    "mae"
+   ],
+   "pausa": 0.6,
+   "hora": "manha"
+  },
+  {
+   "quem": "mae",
+   "texto": "{Puta} que {pariu}, Zé Lata!",
+   "local": "cozinha",
+   "humor": "bravo",
+   "com": [
+    "zelata"
+   ],
+   "grito": true,
+   "acao": {
+    "tipo": "panela",
+    "quem": "zelata",
+    "em": "fim"
+   },
+   "hora": "manha"
+  },
+  {
+   "quem": "caramelo",
+   "texto": "Eu lambi a parede inteira. Nota dez, {porra}. Segue aí.",
+   "local": "sala",
+   "humor": "feliz",
+   "plano": "close",
+   "hora": "manha"
+  }
+ ]
+}

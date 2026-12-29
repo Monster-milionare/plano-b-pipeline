@@ -1,0 +1,162 @@
+{
+ "id": "zl-10-bota-pra-fora",
+ "canal": "pb",
+ "ordem": 10,
+ "clima": "padrao",
+ "titulo": "Zé Lata: Mandei o ROBÔ jogar fora TUDO QUE NÃO PRESTA",
+ "titulo_youtube": "Mandei o ROBÔ jogar fora TUDO QUE NÃO PRESTA",
+ "capa_texto": [
+  [
+   "TUDO QUE",
+   [
+    255,
+    255,
+    255
+   ],
+   140
+  ],
+  [
+   "NÃO PRESTA",
+   [
+    255,
+    90,
+    70
+   ],
+   190
+  ]
+ ],
+ "selo": "ZÉ LATA Nº 10",
+ "chama": "SEGUE PRA VER O ESTRAGO DE AMANHÃ",
+ "comentario_fixado": "O que ele jogaria fora na sua casa?",
+ "descricao": "Zé Lata é um robô de promoção que obedece tudo ao pé da letra. A mãe não aguenta mais. O Caramelo também não.",
+ "tags": [
+  "zé lata",
+  "robô",
+  "robô engraçado",
+  "vira-lata caramelo",
+  "mãe brasileira",
+  "animação 3d",
+  "humor",
+  "comédia"
+ ],
+ "falas": [
+  {
+   "quem": "mae",
+   "texto": "Zé Lata! Bota pra fora tudo que não presta nessa casa!",
+   "local": "sala",
+   "humor": "bravo",
+   "com": [
+    "zelata"
+   ],
+   "grito": true,
+   "hora": "tarde"
+  },
+  {
+   "quem": "zelata",
+   "texto": "Tudo mesmo, senhora?",
+   "local": "sala",
+   "humor": "neutro",
+   "com": [
+    "mae"
+   ],
+   "plano": "close",
+   "hora": "tarde"
+  },
+  {
+   "quem": "mae",
+   "texto": "Tudo! Não quero ver mais nada inútil aqui!",
+   "local": "sala",
+   "humor": "bravo",
+   "com": [
+    "zelata"
+   ],
+   "hora": "tarde"
+  },
+  {
+   "quem": "caramelo",
+   "texto": "Ei! Me larga! Eu presto, {porra}! Eu presto!",
+   "local": "cozinha",
+   "humor": "medo",
+   "grito": true,
+   "acao": {
+    "tipo": "voa",
+    "quem": "caramelo",
+    "em": "fim"
+   },
+   "hora": "tarde"
+  },
+  {
+   "quem": "mae",
+   "texto": "Zé, cadê o cachorro?",
+   "local": "sala",
+   "humor": "surpreso",
+   "com": [
+    "zelata"
+   ],
+   "hora": "tarde"
+  },
+  {
+   "quem": "zelata",
+   "texto": "Lá fora. Com a balança e os seus potes sem tampa.",
+   "local": "sala",
+   "humor": "feliz",
+   "com": [
+    "mae"
+   ],
+   "plano": "close",
+   "pausa": 0.8,
+   "hora": "tarde"
+  },
+  {
+   "quem": "mae",
+   "texto": "Os meus potes não, {caralho}!",
+   "local": "sala",
+   "humor": "medo",
+   "com": [
+    "zelata"
+   ],
+   "grito": true,
+   "acao": {
+    "tipo": "pula",
+    "quem": "mae",
+    "em": "inicio"
+   },
+   "hora": "tarde"
+  },
+  {
+   "quem": "zelata",
+   "texto": "Nenhum tinha tampa. Eu conferi um por um.",
+   "local": "sala",
+   "humor": "neutro",
+   "com": [
+    "mae"
+   ],
+   "pausa": 0.5,
+   "hora": "tarde"
+  },
+  {
+   "quem": "mae",
+   "texto": "Pote não se joga fora nunca, {desgraça}!",
+   "local": "sala",
+   "humor": "bravo",
+   "com": [
+    "zelata"
+   ],
+   "grito": true,
+   "acao": {
+    "tipo": "chinelo",
+    "quem": "zelata",
+    "em": "fim"
+   },
+   "hora": "tarde"
+  },
+  {
+   "quem": "caramelo",
+   "texto": "Eu fui pro lixo e ela só perguntou do pote, {porra}. Segue aí.",
+   "local": "sala",
+   "humor": "triste",
+   "plano": "close",
+   "hora": "tarde"
+  }
+ ]
+}

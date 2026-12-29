@@ -1,0 +1,172 @@
+{
+ "id": "zl-11-esquece-o-que-eu-falei",
+ "canal": "pb",
+ "ordem": 11,
+ "clima": "padrao",
+ "titulo": "Zé Lata: Falei pro ROBÔ ESQUECER TUDO e ele ESQUECEU",
+ "titulo_youtube": "Falei pro ROBÔ ESQUECER TUDO e ele ESQUECEU",
+ "capa_texto": [
+  [
+   "ESQUECE",
+   [
+    255,
+    255,
+    255
+   ],
+   160
+  ],
+  [
+   "TUDO!",
+   [
+    120,
+    225,
+    255
+   ],
+   220
+  ]
+ ],
+ "selo": "ZÉ LATA Nº 11",
+ "chama": "SEGUE PRA VER O ESTRAGO DE AMANHÃ",
+ "comentario_fixado": "O que você queria que ele esquecesse?",
+ "descricao": "Zé Lata é um robô de promoção que obedece tudo ao pé da letra. A mãe não aguenta mais. O Caramelo também não.",
+ "tags": [
+  "zé lata",
+  "robô",
+  "robô engraçado",
+  "vira-lata caramelo",
+  "mãe brasileira",
+  "animação 3d",
+  "humor",
+  "comédia"
+ ],
+ "falas": [
+  {
+   "quem": "mae",
+   "texto": "Ai, Zé Lata! Esquece tudo que eu falei!",
+   "local": "sala",
+   "humor": "bravo",
+   "com": [
+    "zelata"
+   ],
+   "grito": true,
+   "hora": "tarde"
+  },
+  {
+   "quem": "zelata",
+   "texto": "Esquecendo. Três. Dois. Um.",
+   "local": "sala",
+   "humor": "neutro",
+   "com": [
+    "mae"
+   ],
+   "plano": "close",
+   "pausa": 0.8,
+   "hora": "tarde"
+  },
+  {
+   "quem": "zelata",
+   "texto": "Olá! Quem é a senhora?",
+   "local": "sala",
+   "humor": "feliz",
+   "com": [
+    "mae"
+   ],
+   "hora": "tarde"
+  },
+  {
+   "quem": "mae",
+   "texto": "Para de graça, menino.",
+   "local": "sala",
+   "humor": "ironico",
+   "com": [
+    "zelata"
+   ],
+   "hora": "tarde"
+  },
+  {
+   "quem": "zelata",
+   "texto": "Invasora na sala. Chamando a segurança.",
+   "local": "sala",
+   "humor": "neutro",
+   "com": [
+    "mae"
+   ],
+   "plano": "close",
+   "pausa": 0.7,
+   "hora": "tarde"
+  },
+  {
+   "quem": "mae",
+   "texto": "Invasora é a tua {bunda}! Essa casa é minha, {caralho}!",
+   "local": "sala",
+   "humor": "bravo",
+   "com": [
+    "zelata"
+   ],
+   "grito": true,
+   "acao": {
+    "tipo": "pula",
+    "quem": "mae",
+    "em": "inicio"
+   },
+   "hora": "tarde"
+  },
+  {
+   "quem": "caramelo",
+   "texto": "A segurança sou eu? Eu durmo dezoito horas por dia, {porra}!",
+   "local": "sala",
+   "humor": "surpreso",
+   "com": [
+    "zelata"
+   ],
+   "hora": "tarde"
+  },
+  {
+   "quem": "mae",
+   "texto": "Zé Lata, lembra de tudo agora!",
+   "local": "sala",
+   "humor": "bravo",
+   "com": [
+    "zelata"
+   ],
+   "grito": true,
+   "hora": "tarde"
+  },
+  {
+   "quem": "zelata",
+   "texto": "Lembrei. A senhora me deve três meses de óleo.",
+   "local": "sala",
+   "humor": "feliz",
+   "com": [
+    "mae"
+   ],
+   "plano": "close",
+   "pausa": 0.8,
+   "hora": "tarde"
+  },
+  {
+   "quem": "mae",
+   "texto": "Vai cobrar da {puta} que te {pariu}!",
+   "local": "sala",
+   "humor": "bravo",
+   "com": [
+    "zelata"
+   ],
+   "grito": true,
+   "acao": {
+    "tipo": "chinelo",
+    "quem": "zelata",
+    "em": "fim"
+   },
+   "hora": "tarde"
+  },
+  {
+   "quem": "caramelo",
+   "texto": "Ele esqueceu até o meu nome. Só não esqueceu a dívida. Segue aí.",
+   "local": "sala",
+   "humor": "triste",
+   "plano": "close",
+   "hora": "tarde"
+  }
+ ]
+}

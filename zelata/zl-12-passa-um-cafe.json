@@ -1,0 +1,174 @@
+{
+ "id": "zl-12-passa-um-cafe",
+ "canal": "pb",
+ "ordem": 12,
+ "clima": "padrao",
+ "titulo": "Zé Lata: Pedi pro ROBÔ PASSAR UM CAFÉ e ele PASSOU",
+ "titulo_youtube": "Pedi pro ROBÔ PASSAR UM CAFÉ e ele PASSOU",
+ "capa_texto": [
+  [
+   "PASSA",
+   [
+    255,
+    255,
+    255
+   ],
+   150
+  ],
+  [
+   "UM CAFÉ!",
+   [
+    255,
+    170,
+    80
+   ],
+   200
+  ]
+ ],
+ "selo": "ZÉ LATA Nº 12",
+ "chama": "SEGUE PRA VER O ESTRAGO DE AMANHÃ",
+ "comentario_fixado": "O que ele passaria a ferro na sua casa?",
+ "descricao": "Zé Lata é um robô de promoção que obedece tudo ao pé da letra. A mãe não aguenta mais. O Caramelo também não.",
+ "tags": [
+  "zé lata",
+  "robô",
+  "robô engraçado",
+  "vira-lata caramelo",
+  "mãe brasileira",
+  "animação 3d",
+  "humor",
+  "comédia"
+ ],
+ "falas": [
+  {
+   "quem": "mae",
+   "texto": "Zé Lata, passa um café pra mim, por favor?",
+   "local": "cozinha",
+   "humor": "feliz",
+   "com": [
+    "zelata"
+   ],
+   "hora": "manha"
+  },
+  {
+   "quem": "zelata",
+   "texto": "Passando, senhora.",
+   "local": "cozinha",
+   "humor": "feliz",
+   "com": [
+    "mae"
+   ],
+   "pausa": 0.4,
+   "hora": "manha"
+  },
+  {
+   "quem": "mae",
+   "texto": "Que cheiro de queimado é esse?",
+   "local": "cozinha",
+   "humor": "surpreso",
+   "com": [
+    "zelata"
+   ],
+   "hora": "manha"
+  },
+  {
+   "quem": "zelata",
+   "texto": "É o café. Passei dos dois lados. Ficou sem nenhuma ruga.",
+   "local": "cozinha",
+   "humor": "neutro",
+   "com": [
+    "mae"
+   ],
+   "plano": "close",
+   "pausa": 0.8,
+   "hora": "manha"
+  },
+  {
+   "quem": "mae",
+   "texto": "Você passou o café com o ferro, {caralho}?!",
+   "local": "cozinha",
+   "humor": "bravo",
+   "com": [
+    "zelata"
+   ],
+   "grito": true,
+   "acao": {
+    "tipo": "pula",
+    "quem": "mae",
+    "em": "inicio"
+   },
+   "hora": "manha"
+  },
+  {
+   "quem": "zelata",
+   "texto": "A senhora prefere com goma?",
+   "local": "cozinha",
+   "humor": "feliz",
+   "com": [
+    "mae"
+   ],
+   "plano": "close",
+   "pausa": 0.7,
+   "hora": "manha"
+  },
+  {
+   "quem": "mae",
+   "texto": "Eu prefiro numa xícara, sua tábua de {merda}!",
+   "local": "cozinha",
+   "humor": "bravo",
+   "com": [
+    "zelata"
+   ],
+   "grito": true,
+   "hora": "manha"
+  },
+  {
+   "quem": "caramelo",
+   "texto": "Eu cheirei esse café e tô vendo som, {porra}! Eu tô vendo som!",
+   "local": "sala",
+   "humor": "medo",
+   "grito": true,
+   "acao": {
+    "tipo": "treme",
+    "quem": "caramelo",
+    "em": "inicio"
+   },
+   "hora": "manha"
+  },
+  {
+   "quem": "zelata",
+   "texto": "Posso passar o pão também. Ele está todo amassado.",
+   "local": "cozinha",
+   "humor": "neutro",
+   "com": [
+    "mae"
+   ],
+   "pausa": 0.6,
+   "hora": "manha"
+  },
+  {
+   "quem": "mae",
+   "texto": "Me dá esse ferro aqui, {desgraça}!",
+   "local": "cozinha",
+   "humor": "bravo",
+   "com": [
+    "zelata"
+   ],
+   "grito": true,
+   "acao": {
+    "tipo": "panela",
+    "quem": "zelata",
+    "em": "fim"
+   },
+   "hora": "manha"
+  },
+  {
+   "quem": "caramelo",
+   "texto": "Faz três dias que eu não durmo. Segue aí, que hoje eu também não vou.",
+   "local": "sala",
+   "humor": "medo",
+   "plano": "close",
+   "hora": "manha"
+  }
+ ]
+}
