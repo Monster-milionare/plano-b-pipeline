@@ -1,0 +1,139 @@
+{
+ "canal": "gel",
+ "clima": "padrao",
+ "id": "gel-b10-pudim-furinhos",
+ "tipo": "bronca",
+ "ordem": 10,
+ "titulo": "Cadê meu rosto liso?",
+ "titulo_youtube": "O PUDIM saiu cheio de furinhos e quer saber quem foi o culpado",
+ "capa_texto": [
+  [
+   "QUEM FEZ",
+   [
+    255,
+    255,
+    255
+   ],
+   140
+  ],
+  [
+   "FURINHO?!",
+   [
+    255,
+    90,
+    70
+   ],
+   210
+  ]
+ ],
+ "falas": [
+  {
+   "quem": "pudim",
+   "texto": "Amor, olha esse furinho na minha cara, {caralho}! Meus fãs vão me cancelar!",
+   "local": "prateleira",
+   "humor": "bravo",
+   "grito": true,
+   "acao": {
+    "tipo": "pula",
+    "quem": "pudim",
+    "em": "inicio"
+   }
+  },
+  {
+   "quem": "tomate",
+   "texto": "Parece queijo suíço de {merda}. Só falta o rato.",
+   "local": "prateleira",
+   "humor": "ironico",
+   "com": [
+    "pudim"
+   ],
+   "humor_com": {
+    "pudim": "bravo"
+   },
+   "acao": {
+    "tipo": "voa",
+    "quem": "tomate",
+    "em": "fim"
+   }
+  },
+  {
+   "quem": "pudim",
+   "texto": "Foi o liquidificador, amor! Bateu minha massa até encher de ar, {porra}!",
+   "local": "prateleira",
+   "humor": "bravo",
+   "com": [
+    "tomate"
+   ]
+  },
+  {
+   "quem": "pinguim",
+   "texto": "Calem a boca e anotem! Mistura com o fuê, sem bater forte, e peneira antes de assar.",
+   "local": "porta",
+   "humor": "bravo",
+   "com": [
+    "pudim"
+   ],
+   "pausa": 0.7
+  },
+  {
+   "quem": "queijo",
+   "texto": "Querida, forno quente demais ferve a massa por dentro. Banho-maria, forno médio e papel-alumínio por cima.",
+   "local": "prateleira",
+   "humor": "ironico",
+   "com": [
+    "pudim"
+   ]
+  },
+  {
+   "quem": "pudim",
+   "texto": "Eu quero ser lisa e famosa, {fodeu}! Anota aí, {bosta}!",
+   "local": "confessionario",
+   "humor": "bravo",
+   "grito": true,
+   "acao": {
+    "tipo": "treme",
+    "quem": "pudim",
+    "em": "inicio"
+   }
+  },
+  {
+   "quem": "pinguim",
+   "texto": "E espera esfriar antes de desenformar. Pudim não tem pressa, ao contrário do Leite.",
+   "local": "porta",
+   "humor": "neutro",
+   "com": [
+    "pudim"
+   ]
+  },
+  {
+   "quem": "narrador",
+   "texto": "Como você bate o pudim? A: liquidificador. B: fuê. Comenta a letra e segue o barraco.",
+   "local": "prateleira",
+   "humor": "surpreso",
+   "com": [
+    "pudim",
+    "tomate"
+   ]
+  }
+ ],
+ "pergunta": [
+  "A: LIQUIDIFICADOR",
+  "B: NO FUÊ"
+ ],
+ "descricao": "Os furinhos do pudim vêm de ar na massa e de calor demais. Misture sem bater forte, peneire, asse em banho-maria em forno médio com a forma coberta e deixe esfriar antes de desenformar. Barraco na Geladeira: animação 3D original, humor para maiores de 16.",
+ "comentario_fixado": "A: liquidificador ou B: fuê? Conta aqui. Qual comida vai dar barraco no próximo?",
+ "chama": "COMENTA E SEGUE O BARRACO",
+ "selo": "BARRACO Nº 10",
+ "tags": [
+  "barraco na geladeira",
+  "festa das comidas",
+  "comida falante",
+  "alimentos falantes",
+  "animação 3d",
+  "humor",
+  "comédia",
+  "reality",
+  "dica de cozinha"
+ ],
+ "semente_musica": 37
+}

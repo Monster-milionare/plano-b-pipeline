@@ -1,0 +1,139 @@
+{
+ "canal": "gel",
+ "clima": "padrao",
+ "id": "gel-b09-ovo-boia",
+ "tipo": "bronca",
+ "ordem": 9,
+ "titulo": "Me testa na água!",
+ "titulo_youtube": "O OVO tá com medo de estar velho e pediu o teste do copo d'água",
+ "capa_texto": [
+  [
+   "ESTOU VELHO?",
+   [
+    255,
+    255,
+    255
+   ],
+   140
+  ],
+  [
+   "ME TESTA!",
+   [
+    255,
+    90,
+    70
+   ],
+   210
+  ]
+ ],
+ "falas": [
+  {
+   "quem": "ovo",
+   "texto": "Tô com medo, {caralho}! Faz o teste da água em mim! Eu tô velho? Eu vou morrer?!",
+   "local": "prateleira",
+   "humor": "medo",
+   "grito": true,
+   "acao": {
+    "tipo": "pula",
+    "quem": "ovo",
+    "em": "inicio"
+   }
+  },
+  {
+   "quem": "pinguim",
+   "texto": "Calma, {porra}! Copo com água fria, ovo dentro, e a gente vê. Se afundar deitado, tá fresco.",
+   "local": "porta",
+   "humor": "bravo",
+   "com": [
+    "ovo"
+   ],
+   "humor_com": {
+    "ovo": "medo"
+   }
+  },
+  {
+   "quem": "ovo",
+   "texto": "E se eu ficar em pé? E se eu boiar? Fala logo!",
+   "local": "prateleira",
+   "humor": "medo",
+   "com": [
+    "tomate"
+   ]
+  },
+  {
+   "quem": "tomate",
+   "texto": "Em pé, usa logo. Boiou, é lixo, seu projeto de omelete!",
+   "local": "prateleira",
+   "humor": "ironico",
+   "com": [
+    "ovo"
+   ],
+   "pausa": 0.7,
+   "acao": {
+    "tipo": "voa",
+    "quem": "tomate",
+    "em": "fim"
+   }
+  },
+  {
+   "quem": "ovo",
+   "texto": "Eu não quero ser omelete, {merda}! Eu quero ser ovo frito, com dignidade!",
+   "local": "confessionario",
+   "humor": "medo",
+   "grito": true,
+   "acao": {
+    "tipo": "treme",
+    "quem": "ovo",
+    "em": "inicio"
+   }
+  },
+  {
+   "quem": "pinguim",
+   "texto": "E na dúvida, quebra num prato antes de usar. Se cheirar mal, vai pro lixo, {cacete}.",
+   "local": "porta",
+   "humor": "neutro",
+   "com": [
+    "ovo"
+   ]
+  },
+  {
+   "quem": "queijo",
+   "texto": "Eu fedo há semanas e ninguém me faz teste, {bosta}. Injustiça.",
+   "local": "prateleira",
+   "humor": "ironico",
+   "com": [
+    "ovo"
+   ]
+  },
+  {
+   "quem": "narrador",
+   "texto": "Como você testa o ovo? A: copo d'água. B: quebro e cheiro. Comenta a letra e segue o barraco.",
+   "local": "prateleira",
+   "humor": "surpreso",
+   "com": [
+    "ovo",
+    "queijo"
+   ]
+  }
+ ],
+ "pergunta": [
+  "A: COPO D'ÁGUA",
+  "B: QUEBRO E CHEIRO"
+ ],
+ "descricao": "Ovo fresco afunda e fica deitado no copo d'água; em pé, já está mais velho e deve ser usado logo; boiando, a câmara de ar está grande e o melhor é descartar. O teste ajuda, mas não substitui quebrar num prato e checar o cheiro. Barraco na Geladeira: animação 3D original, humor para maiores de 16.",
+ "comentario_fixado": "A: copo d'água ou B: quebro e cheiro? Conta aqui. Qual comida vai dar barraco no próximo?",
+ "chama": "COMENTA E SEGUE O BARRACO",
+ "selo": "BARRACO Nº 9",
+ "tags": [
+  "barraco na geladeira",
+  "festa das comidas",
+  "comida falante",
+  "alimentos falantes",
+  "animação 3d",
+  "humor",
+  "comédia",
+  "reality",
+  "dica de cozinha"
+ ],
+ "semente_musica": 31
+}

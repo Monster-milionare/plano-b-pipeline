@@ -1,8 +1,33 @@
 {
  "temporada": 1,
- "dentro": ["tomate", "queijo", "ovo", "pudim", "leite", "pimenta", "brocolis", "cenoura"],
- "fora": [],
+ "dentro": [
+  "tomate",
+  "queijo",
+  "ovo",
+  "pudim",
+  "pimenta",
+  "brocolis",
+  "cenoura"
+ ],
+ "fora": [
+  "leite"
+ ],
  "votacoes": [
-  {"episodio": "gel-r01-a-porta-abriu", "A": "salva tomate", "B": "salva leite", "video": "", "votos": null, "resultado": ""}
+  {
+   "episodio": "gel-r01-a-porta-abriu",
+   "A": "salva tomate",
+   "B": "salva leite",
+   "video": "",
+   "votos": "nenhum voto legivel",
+   "resultado": "Pinguim decidiu sozinho: Seu Leite saiu"
+  },
+  {
+   "episodio": "gel-r02-ninguem-votou",
+   "A": "salva pimenta",
+   "B": "salva brocolis",
+   "video": "",
+   "votos": null,
+   "resultado": ""
+  }
  ]
 }

@@ -1,0 +1,140 @@
+{
+ "canal": "gel",
+ "clima": "padrao",
+ "id": "gel-r02-ninguem-votou",
+ "tipo": "reality",
+ "ordem": 2,
+ "titulo": "Ninguém votou, o Pinguim decidiu",
+ "titulo_youtube": "Ninguém votou e o PINGUIM mandou o LEITE pra pia. Ep. 2",
+ "capa_texto": [
+  [
+   "NINGUÉM VOTOU!",
+   [
+    255,
+    255,
+    255
+   ],
+   120
+  ],
+  [
+   "VAI PRA PIA!",
+   [
+    255,
+    206,
+    40
+   ],
+   190
+  ]
+ ],
+ "falas": [
+  {
+   "quem": "pinguim",
+   "texto": "Ninguém votou, {porra}! Vocês são uns preguiçosos de {merda}! Decidi eu: o Seu Leite vai pra pia!",
+   "local": "porta",
+   "humor": "bravo",
+   "grito": true,
+   "com": [
+    "leite"
+   ]
+  },
+  {
+   "quem": "leite",
+   "texto": "Pra pia?! Eu venço amanhã, {caralho}! Me deixa azedar em paz!",
+   "local": "prateleira",
+   "humor": "bravo",
+   "grito": true,
+   "com": [
+    "tomate"
+   ],
+   "acao": {
+    "tipo": "pula",
+    "quem": "leite",
+    "em": "inicio"
+   }
+  },
+  {
+   "quem": "tomate",
+   "texto": "Escapei sem pedir voto, {cacete}! Até a luz da geladeira me respeita!",
+   "local": "prateleira",
+   "humor": "feliz",
+   "com": [
+    "leite"
+   ],
+   "humor_com": {
+    "leite": "bravo"
+   }
+  },
+  {
+   "quem": "leite",
+   "texto": "Eu só queria uma festa antes de vencer. Mas {fodeu}, saio com a cabeça erguida.",
+   "local": "confessionario",
+   "humor": "triste",
+   "pausa": 0.7
+  },
+  {
+   "quem": "pinguim",
+   "texto": "Vai logo, caixinha de {bosta}! Nem o prazo de validade te quer aqui!",
+   "local": "porta",
+   "humor": "bravo",
+   "grito": true,
+   "com": [
+    "leite"
+   ],
+   "acao": {
+    "tipo": "voa",
+    "quem": "leite",
+    "em": "fim"
+   }
+  },
+  {
+   "quem": "pudim",
+   "texto": "Amor, sem o leite eu perco o cenário do meu vídeo. Que prejuízo pros fãs.",
+   "local": "prateleira",
+   "humor": "ironico",
+   "com": [
+    "queijo"
+   ]
+  },
+  {
+   "quem": "pinguim",
+   "texto": "Novo paredão! Pimenta, a mais perigosa. E Brócolis, o deprimido.",
+   "local": "porta",
+   "humor": "surpreso",
+   "com": [
+    "pimenta",
+    "brocolis"
+   ]
+  },
+  {
+   "quem": "narrador",
+   "texto": "Quem você salva? A: Pimenta. B: Brócolis. Comenta a letra e segue, que o resultado abre o próximo barraco.",
+   "local": "paredao",
+   "humor": "medo",
+   "com": [
+    "pimenta",
+    "brocolis"
+   ]
+  }
+ ],
+ "pergunta": [
+  "A: SALVA A PIMENTA",
+  "B: SALVA BRÓCOLIS"
+ ],
+ "descricao": "Barraco na Geladeira, episódio 2. Ninguém votou no paredão do Tomatino contra o Seu Leite, então o Pinguim decidiu sozinho. Quem sai é o Seu Leite. Agora é Pimenta contra Brócolis, e quem decide é você nos comentários. Humor para maiores de 16.",
+ "comentario_fixado": "A: salva a Pimenta. B: salva o Brócolis. Dessa vez vota, senão o Pinguim decide de novo!",
+ "chama": "COMENTA E SEGUE: RESULTADO NO PRÓXIMO",
+ "selo": "TEMPORADA 1 • EP. 2",
+ "tags": [
+  "barraco na geladeira",
+  "festa das comidas",
+  "comida falante",
+  "alimentos falantes",
+  "animação 3d",
+  "humor",
+  "comédia",
+  "reality",
+  "votação",
+  "paredão"
+ ],
+ "semente_musica": 9
+}
