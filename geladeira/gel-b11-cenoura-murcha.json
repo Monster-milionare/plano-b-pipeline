@@ -1,0 +1,137 @@
+{
+ "canal": "gel",
+ "clima": "padrao",
+ "id": "gel-b11-cenoura-murcha",
+ "tipo": "bronca",
+ "ordem": 11,
+ "titulo": "O sargento murchou",
+ "titulo_youtube": "A CENOURA murchou na gaveta e foi parar no GELO",
+ "capa_texto": [
+  [
+   "O SARGENTO",
+   [
+    255,
+    255,
+    255
+   ],
+   140
+  ],
+  [
+   "MURCHOU!",
+   [
+    255,
+    150,
+    40
+   ],
+   200
+  ]
+ ],
+ "falas": [
+  {
+   "quem": "cenoura",
+   "texto": "Socorro, {porra}! Eu tô dobrando! Sargento não dobra!",
+   "local": "prateleira",
+   "humor": "medo",
+   "grito": true,
+   "acao": {
+    "tipo": "treme",
+    "quem": "cenoura",
+    "em": "inicio"
+   }
+  },
+  {
+   "quem": "tomate",
+   "texto": "Olha lá, virou macarrão laranja, {caralho}!",
+   "local": "prateleira",
+   "humor": "ironico",
+   "com": [
+    "cenoura"
+   ]
+  },
+  {
+   "quem": "cenoura",
+   "texto": "Repete isso, sua bola de molho! Repete!",
+   "local": "prateleira",
+   "humor": "bravo",
+   "com": [
+    "tomate"
+   ],
+   "grito": true,
+   "acao": {
+    "tipo": "voa",
+    "quem": "tomate",
+    "em": "fim"
+   }
+  },
+  {
+   "quem": "pinguim",
+   "texto": "Chega! Tu não estragou, tu secou. Água bem gelada, uma hora, e volta duro.",
+   "local": "porta",
+   "humor": "bravo",
+   "com": [
+    "cenoura"
+   ],
+   "pausa": 0.7
+  },
+  {
+   "quem": "cenoura",
+   "texto": "Uma hora no gelo?! Tá frio pra {cacete}! Eu não sinto as minhas pontas!",
+   "local": "prateleira",
+   "humor": "medo",
+   "grito": true,
+   "acao": {
+    "tipo": "pula",
+    "quem": "cenoura",
+    "em": "inicio"
+   }
+  },
+  {
+   "quem": "pinguim",
+   "texto": "Mas se tiver melado ou com mofo, aí não tem água que salve. É lixo, {merda}.",
+   "local": "porta",
+   "humor": "neutro",
+   "com": [
+    "cenoura"
+   ]
+  },
+  {
+   "quem": "queijo",
+   "texto": "Eu tenho mofo e me chamam de chique, {bosta}.",
+   "local": "prateleira",
+   "humor": "ironico",
+   "com": [
+    "cenoura"
+   ]
+  },
+  {
+   "quem": "narrador",
+   "texto": "Cenoura murcha na sua casa: A: põe na água. B: vai pra sopa. Comenta a letra e segue o barraco.",
+   "local": "prateleira",
+   "humor": "surpreso",
+   "com": [
+    "cenoura",
+    "queijo"
+   ]
+  }
+ ],
+ "pergunta": [
+  "A: PÕE NA ÁGUA",
+  "B: VAI PRA SOPA"
+ ],
+ "descricao": "Cenoura murcha perdeu água, não necessariamente estragou: deixar em água bem gelada por cerca de uma hora costuma devolver a firmeza. Se estiver melada, com mofo ou cheiro ruim, descarte. Barraco na Geladeira: animação 3D original, humor para maiores de 16.",
+ "comentario_fixado": "Cenoura murcha: A: água gelada ou B: sopa? Conta aqui. Qual comida vai dar barraco no próximo?",
+ "chama": "COMENTA E SEGUE O BARRACO",
+ "selo": "BARRACO Nº 11",
+ "tags": [
+  "barraco na geladeira",
+  "festa das comidas",
+  "comida falante",
+  "alimentos falantes",
+  "animação 3d",
+  "humor",
+  "comédia",
+  "reality",
+  "dica de cozinha"
+ ],
+ "semente_musica": 33
+}
