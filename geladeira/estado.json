@@ -6,11 +6,11 @@
   "ovo",
   "pudim",
   "pimenta",
-  "brocolis",
   "cenoura"
  ],
  "fora": [
-  "leite"
+  "leite",
+  "brocolis"
  ],
  "votacoes": [
   {
@@ -25,6 +25,14 @@
    "episodio": "gel-r02-ninguem-votou",
    "A": "salva pimenta",
    "B": "salva brocolis",
+   "video": "lqKGXqYvtKs",
+   "votos": "nenhum (0 comentarios em 31/12/2026)",
+   "resultado": "Pinguim decidiu sozinho: Brocolis saiu"
+  },
+  {
+   "episodio": "gel-r03-de-novo-ninguem",
+   "A": "salva ovo",
+   "B": "salva pudim",
    "video": "",
    "votos": null,
    "resultado": ""
