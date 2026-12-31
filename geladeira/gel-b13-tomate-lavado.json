@@ -1,0 +1,30 @@
+{
+ "canal": "gel",
+ "clima": "padrao",
+ "id": "gel-b13-tomate-lavado",
+ "tipo": "bronca",
+ "ordem": 13,
+ "titulo": "Lavou e guardou molhado",
+ "titulo_youtube": "O TOMATE foi lavado e guardado MOLHADO. Deu ruim",
+ "capa_texto": [
+  ["LAVOU E", [255, 255, 255], 150],
+  ["GUARDOU MOLHADO!", [255, 70, 60], 150]
+ ],
+ "falas": [
+  {"quem": "tomate", "texto": "Me lavaram ontem e guardaram molhado, {caralho}! Tô todo mole!", "local": "prateleira", "humor": "bravo", "grito": true, "acao": {"tipo": "treme", "quem": "tomate", "em": "inicio"}},
+  {"quem": "ovo", "texto": "Mofo! Vai dar mofo! Eu sabia! Todo mundo vai morrer, {porra}!", "local": "prateleira", "humor": "medo", "com": ["tomate"]},
+  {"quem": "tomate", "texto": "Cala a boca, seu projeto de omelete! Eu sei sofrer sozinho!", "local": "prateleira", "humor": "bravo", "grito": true, "com": ["ovo"], "acao": {"tipo": "voa", "quem": "ovo", "em": "fim"}},
+  {"quem": "pinguim", "texto": "Chega! Lavar antes de guardar deixa umidade e estraga mais rápido. Lava só na hora de usar.", "local": "porta", "humor": "bravo", "com": ["tomate"], "pausa": 0.7},
+  {"quem": "tomate", "texto": "Na hora de usar?! Então tô sujo desde segunda, {merda}?!", "local": "prateleira", "humor": "medo", "grito": true, "acao": {"tipo": "pula", "quem": "tomate", "em": "inicio"}},
+  {"quem": "pinguim", "texto": "Sujo nada, {bosta}. Se já lavou, seca bem antes de guardar. Papel toalha resolve.", "local": "porta", "humor": "neutro", "com": ["tomate"]},
+  {"quem": "pudim", "texto": "Amor, eu só molho se for calda. Sem calda, sem drama.", "local": "prateleira", "humor": "ironico", "com": ["tomate"]},
+  {"quem": "narrador", "texto": "Verdura na sua casa: A: lava só na hora. B: lava e guarda. Comenta a letra e segue o barraco.", "local": "prateleira", "humor": "surpreso", "com": ["tomate", "pudim"]}
+ ],
+ "pergunta": ["A: LAVA NA HORA", "B: LAVA E GUARDA"],
+ "descricao": "Lavar frutas e verduras só na hora de usar ajuda a evitar mofo e estrago. Se já lavou, seque bem antes de guardar. Barraco na Geladeira: animação 3D original, humor para maiores de 16.",
+ "comentario_fixado": "Verdura na geladeira: A: lava só na hora ou B: lava e guarda? Conta aqui. Qual comida vai dar barraco no próximo?",
+ "chama": "COMENTA E SEGUE O BARRACO",
+ "selo": "BARRACO Nº 13",
+ "tags": ["barraco na geladeira", "festa das comidas", "comida falante", "alimentos falantes", "animação 3d", "humor", "comédia", "dica de cozinha"],
+ "semente_musica": 35
+}
