@@ -1,0 +1,30 @@
+{
+ "canal": "gel",
+ "clima": "padrao",
+ "id": "gel-b12-pimenta-congelada",
+ "tipo": "bronca",
+ "ordem": 12,
+ "titulo": "A pimenta que sobrou",
+ "titulo_youtube": "A PIMENTA sobrou na gaveta e o Pinguim mandou pro FREEZER",
+ "capa_texto": [
+  ["PIMENTA", [255, 255, 255], 150],
+  ["NO FREEZER!", [255, 90, 40], 190]
+ ],
+ "falas": [
+  {"quem": "pimenta", "texto": "Tô sobrando há dez dias, {caralho}! Alguém me usa ou eu explodo!", "local": "prateleira", "humor": "bravo", "grito": true, "acao": {"tipo": "treme", "quem": "pimenta", "em": "inicio"}},
+  {"quem": "tomate", "texto": "Vira molho então, {merda}. Pimenta velha só serve pra isso.", "local": "prateleira", "humor": "ironico", "com": ["pimenta"]},
+  {"quem": "pimenta", "texto": "Repete, seu ketchup de {bosta}! Repete que eu te frito!", "local": "prateleira", "humor": "bravo", "grito": true, "com": ["tomate"], "acao": {"tipo": "voa", "quem": "tomate", "em": "fim"}},
+  {"quem": "pinguim", "texto": "Chega! Pimenta que sobrou vai pro freezer. Lavada, sem o cabinho, inteira.", "local": "porta", "humor": "bravo", "com": ["pimenta"], "pausa": 0.7},
+  {"quem": "pimenta", "texto": "Freezer?! Tá frio pra {cacete}! Eu perco o ardido?!", "local": "prateleira", "humor": "medo", "grito": true, "acao": {"tipo": "pula", "quem": "pimenta", "em": "inicio"}},
+  {"quem": "pinguim", "texto": "O ardido fica, {porra}. Só amolece. Usa cozida, não crua na salada.", "local": "porta", "humor": "neutro", "com": ["pimenta"]},
+  {"quem": "queijo", "texto": "Eu amoleço com a idade e me chamam de nobre.", "local": "prateleira", "humor": "ironico", "com": ["pimenta"]},
+  {"quem": "narrador", "texto": "Pimenta sobrando na sua casa: A: congela inteira. B: joga fora. Comenta a letra e segue o barraco.", "local": "prateleira", "humor": "surpreso", "com": ["pimenta", "queijo"]}
+ ],
+ "pergunta": ["A: CONGELA INTEIRA", "B: JOGA FORA"],
+ "descricao": "Pimenta que sobrou pode ir inteira para o freezer: lave, tire o cabinho e guarde em saco fechado, sem precisar escaldar. Depois de descongelar ela fica mais mole, então é melhor para cozinhar. Barraco na Geladeira: animação 3D original, humor para maiores de 16.",
+ "comentario_fixado": "Pimenta que sobrou: A: congela inteira ou B: joga fora? Conta aqui. Qual comida vai dar barraco no próximo?",
+ "chama": "COMENTA E SEGUE O BARRACO",
+ "selo": "BARRACO Nº 12",
+ "tags": ["barraco na geladeira", "festa das comidas", "comida falante", "alimentos falantes", "animação 3d", "humor", "comédia", "dica de cozinha"],
+ "semente_musica": 34
+}
