@@ -1,0 +1,30 @@
+{
+ "canal": "gel",
+ "clima": "padrao",
+ "id": "gel-r03-de-novo-ninguem",
+ "tipo": "reality",
+ "ordem": 3,
+ "titulo": "De novo ninguém votou, o Pinguim decidiu",
+ "titulo_youtube": "Ninguém votou DE NOVO e o PINGUIM mandou o BRÓCOLIS pra pia. Ep. 3",
+ "capa_texto": [
+  ["DE NOVO?!", [255, 255, 255], 120],
+  ["BRÓCOLIS NA PIA!", [255, 206, 40], 170]
+ ],
+ "falas": [
+  {"quem": "pinguim", "texto": "Ninguém votou de novo, {porra}! Decidi eu: o Brócolis vai pra pia!", "local": "porta", "humor": "bravo", "grito": true, "com": ["brocolis", "pimenta"]},
+  {"quem": "brocolis", "texto": "Ninguém nunca me escolheu. Já estou acostumado, {merda}.", "local": "paredao", "humor": "triste", "com": ["pimenta"]},
+  {"quem": "pimenta", "texto": "Escapei, {caralho}! Quem chorar por ele vira molho!", "local": "prateleira", "humor": "bravo", "grito": true, "com": ["brocolis"], "acao": {"tipo": "treme", "quem": "pimenta", "em": "inicio"}},
+  {"quem": "brocolis", "texto": "Eu só queria um abraço. Mas {fodeu}, vida de legume é assim.", "local": "confessionario", "humor": "triste", "pausa": 0.7},
+  {"quem": "pinguim", "texto": "Tchau, matinho de {bosta}! Nem a vitamina te salvou!", "local": "porta", "humor": "bravo", "grito": true, "com": ["brocolis"], "acao": {"tipo": "voa", "quem": "brocolis", "em": "fim"}},
+  {"quem": "ovo", "texto": "Paredão?! Eu sabia que ia morrer! Eu avisei, {cacete}!", "local": "prateleira", "humor": "medo", "grito": true, "com": ["pudim"], "acao": {"tipo": "pula", "quem": "ovo", "em": "inicio"}},
+  {"quem": "pudim", "texto": "Amor, relaxa. Meus fãs me salvam, e você vira omelete.", "local": "prateleira", "humor": "ironico", "com": ["ovo"], "humor_com": {"ovo": "medo"}},
+  {"quem": "narrador", "texto": "Quem você salva? A: Ovo. B: Pudim. Comenta a letra e segue, que o resultado abre o próximo barraco.", "local": "paredao", "humor": "medo", "com": ["ovo", "pudim"]}
+ ],
+ "pergunta": ["A: SALVA O OVO", "B: SALVA O PUDIM"],
+ "descricao": "Barraco na Geladeira, episódio 3. Ninguém votou no paredão da Pimenta contra o Brócolis, então o Pinguim decidiu sozinho. Quem sai é o Brócolis. Agora é Ovo contra Pudim, e quem decide é você nos comentários. Humor para maiores de 16.",
+ "comentario_fixado": "A: salva o Ovo. B: salva o Pudim. Vota aí, senão o Pinguim decide de novo!",
+ "chama": "COMENTA E SEGUE: RESULTADO NO PRÓXIMO",
+ "selo": "TEMPORADA 1 • EP. 3",
+ "tags": ["barraco na geladeira", "festa das comidas", "comida falante", "alimentos falantes", "animação 3d", "humor", "comédia", "reality", "votação", "paredão"],
+ "semente_musica": 10
+}
